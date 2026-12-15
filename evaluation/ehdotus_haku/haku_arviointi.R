@@ -1,8 +1,8 @@
 # =============================================================================
 # Hakulaadun mittaus (EI kutsu kielimallia; vain haku). Aja PAPERI-projektissa.
 #
-# HUOM: kirjoitettu Clauden kanssa, EI VIELÄ AJETTU. Ei muuta pakettia eikä
-# RAG-varastoa; vain lukee. Aja tuoreessa R-istunnossa (DuckDB-yhteysongelma).
+# Tila: ajettu artikkelia varten. Ei muuta pakettia eikä RAG-varastoa; vain lukee.
+# Aja tuoreessa R-istunnossa (DuckDB-yhteysongelma).
 #
 # Kysymys: palauttaako haku muuttujalle sen omaa dokumentaatiota? Vertailtavat
 # strategiat (jokaisella palautetaan enintään 2 pätkää, kuten arvioinnissa):
@@ -20,10 +20,10 @@
 # Huom: kansallisissa kyselylomakkeissa muuttujilla on kohtakoodi (esim. B6),
 # ei muuttujanimeä, joten nämä mittarit koskevat lähinnä A7-liitettä.
 # =============================================================================
-devtools::load_all("C:/Users/maria/TEMP/SurveyDokum")
+devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
 library(ragnar)
 
-STORE_POLKU <- "C:/Users/maria/TEMP/RAG_testaus/ess11_prototyyppi.ragnar.duckdb"
+STORE_POLKU <- "path/to/ess11_prototyyppi.ragnar.duckdb"   # MUOKKAA: RAG-tietokannan polku
 KANSIO <- "tulokset_haku"
 dir.create(KANSIO, showWarnings = FALSE)
 

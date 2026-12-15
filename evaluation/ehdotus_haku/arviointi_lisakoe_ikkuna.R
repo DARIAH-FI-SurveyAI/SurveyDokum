@@ -3,8 +3,7 @@
 # ehdotus_haku/hakuikkuna.R:n konteksti_ikkuna()-funktiolla (vain RAG-ehto).
 # Lisäkoe: muuttujakohtainen generointi + laajennettu yhteenveto (ESS11 FI)
 #
-# HUOM: kirjoitettu Clauden kanssa, EI VIELÄ AJETTU. Aja ensin savutesti
-#       (ks. alla), sitten koko ajo.
+# Tila: ajettu artikkelia varten. Aja ensin savutesti (ks. alla), sitten koko ajo.
 #
 # Miksi: ensimmäisessä arvioinnissa (koko dokumentaatio yhdellä kehotteella)
 #   - RAG-ajoissa malli kuvasi vain 12-18 muuttujaa 44:stä,
@@ -20,7 +19,7 @@
 # Käynnistä R uudelleen ennen ajoa. Malli: gemma3-12b-16k (Ollama).
 # Savutesti: MUUTTUJAT_RAJAUS <- 3; KIELET <- "fi"; EHDOT <- c("ei_rag","rag")
 # =============================================================================
-devtools::load_all("C:/Users/maria/TEMP/SurveyDokum")
+devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
 source("ehdotus_haku/hakuikkuna.R", encoding = "UTF-8")
 library(ellmer)
 
@@ -33,7 +32,7 @@ LAMPOTILA   <- 0.3
 NUM_CTX     <- 16384
 SIEMEN      <- 2026
 TOP_K       <- 2
-STORE_POLKU <- "C:/Users/maria/TEMP/RAG_testaus/ess11_prototyyppi.ragnar.duckdb"
+STORE_POLKU <- "path/to/ess11_prototyyppi.ragnar.duckdb"   # MUOKKAA: RAG-tietokannan polku
 KANSIO      <- "tulokset_lisakoe_ikkuna"
 MUUTTUJAT_RAJAUS <- NA            # esim. 3 = vain kolme ensimmäistä (savutesti)
 #MUUTTUJAT_RAJAUS <- 3

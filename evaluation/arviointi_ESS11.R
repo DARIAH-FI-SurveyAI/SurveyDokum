@@ -1,8 +1,8 @@
 # =============================================================================
 # SurveyDokum-arviointi ESS11 Suomi -aineistolla (pieni arviointi artikkeliin)
 #
-# HUOM: Tama skripti on kirjoitettu Clauden kanssa EIKA OLE VIELA AJETTU.
-#       Aja ensin savutesti: N_AJOT <- 1; KIELET <- "fi"; EHDOT <- "ei_rag"
+# Tila: ajettu artikkelia varten; tulokset kansiossa tulokset_ESS11.
+#       Savutesti: N_AJOT <- 1; KIELET <- "fi"; EHDOT <- "ei_rag"
 #       Tallenna ja avaa UTF-8-koodauksella.
 #
 # Ajo: avaa PAPERI.Rproj ja source("arviointi_ESS11.R", encoding = "UTF-8")
@@ -18,8 +18,8 @@
 #   4. Toistettavuus: sama siemen + sama malli -> sama teksti? (toistotesti.txt)
 #   5. Ihmisarviointilomake -> arviointilomake.csv (kaksi arvioijaa)
 # =============================================================================
-devtools::load_all("C:/Users/maria/TEMP/SurveyDokum")
-library(SurveyDokum)   # tai devtools::load_all("C:/Users/maria/TEMP/SurveyDokum")
+devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
+library(SurveyDokum)   # tai devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
 library(ellmer)
 
 # --- 1. Asetukset ---------------------------------------------------------------
@@ -36,7 +36,7 @@ LAMPOTILA   <- 0.3      # >0, jotta toistojen vaihtelu on mitattavissa
 NUM_CTX     <- 16384    # Ollaman kontekstikoko (tokenit); oletus ~2048 katkaisee kehotteen
 SIEMEN      <- 2026     # ajon i siemen = SIEMEN + i (tallennetaan lokiin)
 TOP_K       <- 2
-STORE_POLKU <- "C:/Users/maria/TEMP/RAG_testaus/ess11_prototyyppi.ragnar.duckdb"
+STORE_POLKU <- "path/to/ess11_prototyyppi.ragnar.duckdb"   # MUOKKAA: RAG-tietokannan polku
 KANSIO      <- "tulokset_ESS11"
 TOISTOTESTI <- TRUE
 

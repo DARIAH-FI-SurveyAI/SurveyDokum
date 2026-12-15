@@ -2,7 +2,7 @@
 # Vertaa sd_detect_roles()-tulosta ESS11_muuttujat.csv:n odotettuihin rooleihin
 # parannetulla R/roles.R-versiolla. Aja RStudiossa, työhakemisto PAPERI,
 # ja käynnistä R uudelleen ennen ajoa.
-devtools::load_all("C:/Users/maria/TEMP/SurveyDokum")
+devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
 
 muuttujat <- read.csv("ESS11_muuttujat.csv", stringsAsFactors = FALSE, encoding = "UTF-8")
 load("ESS11_FI.Rda")                                   # -> ESS11_FI (haven-labelled)

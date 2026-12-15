@@ -8,7 +8,7 @@
 # Tämä funktio: (1) hakee top_k_haku pätkää kyselyllä "nimi - label", (2) etsii
 # pätkästä rivin "nimi - ..." ja ottaa tekstin sieltä seuraavan muuttujan otsikkoon
 # asti (enintään max_chars), (3) palauttaa enintään top_k merkintää. Ei kielimallia.
-# EI VIELÄ AJETTU. Rajoitus: merkintä voi katketa pätkän loppuun.
+# Rajoitus: merkintä voi katketa pätkän loppuun.
 
 konteksti_ikkuna <- function(x, store, top_k_haku = 10, top_k = 2, max_chars = 1500) {
   stopifnot(inherits(x, "sd_summary"))

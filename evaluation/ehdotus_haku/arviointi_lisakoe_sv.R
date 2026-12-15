@@ -10,8 +10,7 @@
 # Savutesti prtvtdat-tapaukselle: MUUTTUJAT_VALINTA <- c("prtvtdat", "trstprl", "rlgblg")
 # Lisäkoe: muuttujakohtainen generointi + laajennettu yhteenveto (ESS11 FI)
 #
-# HUOM: kirjoitettu Clauden kanssa, EI VIELÄ AJETTU. Aja ensin savutesti
-#       (ks. alla), sitten koko ajo.
+# Tila: ajettu artikkelia varten. Aja ensin savutesti (ks. alla), sitten koko ajo.
 #
 # Miksi: ensimmäisessä arvioinnissa (koko dokumentaatio yhdellä kehotteella)
 #   - RAG-ajoissa malli kuvasi vain 12-18 muuttujaa 44:stä,
@@ -27,7 +26,7 @@
 # Käynnistä R uudelleen ennen ajoa. Malli: gemma3-12b-16k (Ollama).
 # Savutesti: MUUTTUJAT_RAJAUS <- 3; KIELET <- "fi"; EHDOT <- c("ei_rag","rag")
 # =============================================================================
-devtools::load_all("D:/Stuff/HY/SurveyDokum")
+devtools::load_all("path/to/SurveyDokum")   # MUOKKAA: paketin polku
 library(ellmer)
 
 # --- Asetukset -----------------------------------------------------------------
@@ -40,7 +39,7 @@ NUM_CTX     <- 16384
 #NUM_CTX <- 4096
 SIEMEN      <- 2026
 TOP_K       <- 2
-STORE_POLKU <- "D:/Stuff/HY/RAG_testaus/ess11_prototyyppi.ragnar.duckdb"
+STORE_POLKU <- "path/to/ess11_prototyyppi.ragnar.duckdb"   # MUOKKAA: RAG-tietokannan polku
 KANSIO      <- "tulokset_lisakoe_sv"
 MUUTTUJAT_RAJAUS  <- NA            # esim. 3 = vain kolme ensimmäistä (savutesti)
 MUUTTUJAT_VALINTA <- NULL          # esim. c("prtvtdat", "trstprl", "rlgblg") savutestiin

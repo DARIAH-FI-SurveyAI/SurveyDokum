@@ -10,9 +10,11 @@ that has a 16,384-token context window).
 
 The folder keeps the layout in which the scripts were run: each script writes
 to a results folder next to it, named in the script (`KANSIO`). Script and
-folder names are in Finnish; comments are mostly in Finnish. Header comments
-that say a script "has not yet been run" are historical: all scripts listed
-below were run for the article.
+folder names are in Finnish; comments are mostly in Finnish. After the runs,
+local file paths in the scripts were replaced by placeholders (`path/to/...`,
+marked `MUOKKAA`) and outdated header comments were corrected; the code itself
+is unchanged. The scripts were written with the help of Claude (Anthropic)
+and were reviewed and run by the authors.
 
 ## What is where
 
