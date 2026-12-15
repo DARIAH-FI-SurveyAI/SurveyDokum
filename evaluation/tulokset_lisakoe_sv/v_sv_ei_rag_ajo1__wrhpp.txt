@@ -1,0 +1,1 @@
+Variabeln "wrhpp" mäter hur ofta respondenterna har varit glada under den senaste veckan, och är en Likert-skala. Svarsalternativen är "None or almost none of the time" (kod 1), "Some of the time" (kod 2), "Most of the time" (kod 3) och "All or almost all of the time" (kod 4), som fördelar sig med 3.8%, 23.3%, 58.4% respektive 14.5%. Det saknas svar för 4 individer.

@@ -1,0 +1,6 @@
+"strategia","muuttujia","nimi_osuma","kysymys_osuma","osuus_nimi","osuus_kysymys","keskim_osumia","keskim_merkkeja"
+"bm25_nimi",43,43,37,1,0.86,2,3216
+"nimi",43,43,39,1,0.91,2.35,4585
+"nykyinen",43,43,39,1,0.91,1.49,3235
+"suodatus",43,43,40,1,0.93,1.95,7276
+"suodatus_a7",43,43,41,1,0.95,1.95,7311

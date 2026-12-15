@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[rlgblg (Belonging to particular religion or denomination)] rooli: nominal
+Puuttuvia: 5 / 1563
+Kategorinen muuttuja (2 luokkaa). Voimassa olevia vastauksia: 1558. Jakauma (koodi: lukumäärä, osuus): 1 = Yes: 764 (49 %); 2 = No: 794 (51 %)

@@ -1,0 +1,1 @@
+Muuttuja "anweight" on jatkuva analyysipainotus, jonka arvoilla on keskiarvo 0.30, keskihajonta 0.13, mediaani 0.27 ja vaihteluväli 0.16–1.21. Muuttujan arvot ovat puuttuvina 0 analyysiyksiköstä 1563:sta. Koska muuttujan arvoselitteitä ei ole annettu, sen tarkempi merkitys aineistossa ei ilmene tästä dokumentaatiosta.

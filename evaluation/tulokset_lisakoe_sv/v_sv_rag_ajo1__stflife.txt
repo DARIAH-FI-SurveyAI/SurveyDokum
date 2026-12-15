@@ -1,0 +1,1 @@
+Variabeln "stflife" mäter respondentens livstillfredsställelse. Svarsalternativen sträcker sig från 0, vilket indikerar "Extremt missnöjd", till 10, vilket indikerar "Extremt nöjd". Av de 1562 giltiga svaren fördelades svaren ojämnt, där flest (33,3 %) angav 8 och minst (0,3 %) angav 0. Ett giltigt svar saknades (1/1563).

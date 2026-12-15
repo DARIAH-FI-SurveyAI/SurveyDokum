@@ -1,0 +1,1 @@
+Muuttuja "trstprl" mittaa vastaajien luottamusta maan parlamentiin. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Voimassa olevista vastauksista (1559) suurin osuus (23.6 %) edustaa arvoa 8, ja pienin osuus (1.7 %) arvoa 0. Aineistossa on 4 puuttuvaa arvoa.

@@ -1,0 +1,1 @@
+Muuttuja `rlgdnafi` (Religion or denomination belonging to at present, Finland) kuvaa vastaajan nykyistä uskonnollista tai kirkollista kuuluvuutta. Muuttuja on jatkuva, ja sen arvot vaihtelevat välillä 1.00–14.00. Aineistossa on 799 puuttuvaa arvoa, mikä vastaa noin 51 prosenttia (799/1563) kaikista vastaajista.

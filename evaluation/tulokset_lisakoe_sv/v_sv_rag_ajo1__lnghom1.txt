@@ -1,0 +1,1 @@
+Variabeln `lnghom1` avser det språk som oftast talas hemma, vilket anges som det första språket. De möjliga svarsalternativen är bland annat albanska, arabiska, finska, engelska, svenska och ryska, med finska som det dominerande svaret (91,2%). Av de totalt 1563 respondenterna saknades värdet för 10 individer.

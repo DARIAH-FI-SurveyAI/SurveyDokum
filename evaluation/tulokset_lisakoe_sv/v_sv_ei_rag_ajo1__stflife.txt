@@ -1,0 +1,1 @@
+Variabeln "stflife" mäter den totala livstillfredsställelsen. Respondenter har fått ange sin livstillfredsställelse på en skala från 0 till 10, där 0 representerar "Extremt missnöjd" och 10 representerar "Extremt nöjd". Fördelningen visar att den vanligaste svarsnivån är 8 (33,3 %), följt av 9 (30,2 %) och 7 (13,6 %). Ett saknat värde identifierades i datasetet.

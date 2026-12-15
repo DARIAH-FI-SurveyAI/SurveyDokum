@@ -1,0 +1,1 @@
+Muuttuja "stfgov" (How satisfied with the national government) mittaa vastaajien tyytyväisyyttä maan hallituksen toimintaan. Vastausvaihtoehdot asteikolla 0–10 vaihtelevat "Äärimmäisen tyytymätön" (0) ja "Äärimmäisen tyytyväinen" (10) välillä. Voimassa olevista vastauksista (1531) suurin osuus edustaa arvoa 7 (15.8 %) ja pienin arvoa 10 (0.6 %). Aineistossa on 32 puuttuvaa arvoa.

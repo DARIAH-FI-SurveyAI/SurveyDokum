@@ -1,0 +1,50 @@
+## ESS-11 Survey Data Documentation
+
+This document provides an overview and description of the ESS-11 (European Social Survey, Round 11) dataset. The dataset contains responses from 1563 respondents.
+
+**1. Overview**
+
+The ESS-11 dataset comprises a range of variables covering demographic characteristics, attitudes, behaviors, and opinions. The dataset includes administrative variables (identifiers and weights), categorical/demographic variables, and Likert-type scales measuring attitudes and beliefs.
+
+**2. Categorical/Demographic Variables**
+
+The following are key categorical variables included in the dataset, along with their distributions:
+
+*   **Country of Birth (mbrncntc):**  Indicates the country of birth of the respondent's mother.
+    *   1 = Yes (Born in country)
+    *   2 = No (Not born in country)
+*   **Gender (gndr):**  Indicates the respondent's gender.
+    *   1 = Male (770 respondents)
+    *   2 = Female (793 respondents)
+*   **Language Most Often Spoken at Home (lnghom1):**  Indicates the language most frequently spoken at home.  The distribution is heavily skewed towards Finnish.
+    *   FIN (Finnish): 1417 respondents (91.2%)
+    *   Other languages (e.g., English, Albanian, Arabic) represent a small proportion of the sample.
+*   **Voted in Last National Election (vote):** Indicates whether the respondent voted in the last national election.
+    *   1 = Yes (1295 respondents)
+    *   2 = No (200 respondents)
+    *   3 = Not eligible to vote (52 respondents)
+
+**3. Likert-Type Variables**
+
+The dataset includes several Likert-type variables, typically measured on a scale of 0 to 10, where 0 represents one extreme and 10 represents the opposite.
+
+*   **Trust in Country's Parliament (trstprl):**  Measures trust in the country's parliament. Mean = 6.48, Median = 7.00.
+*   **Trust in the Legal System (trstlgl):** Measures trust in the legal system. Mean = 7.42, Median = 8.00.
+*   **Trust in the Police (trstplc):** Measures trust in the police. Mean = 8.27, Median = 9.00.
+*   **Trust in Politicians (trstplt):** Measures trust in politicians. Mean = 5.31, Median = 6.00.
+*   **Trust in Political Parties (trstprt):** Measures trust in political parties. Mean = 5.37, Median = 6.00.
+*   **Trust in the European Parliament (trstep):** Measures trust in the European Parliament. Mean = 5.77, Median = 6.00.
+*   **Satisfaction with Life as a Whole (stflife):** Measures overall life satisfaction. Mean = 7.94, Median = 8.00.
+*   **Satisfaction with the State of the Economy (stfeco):** Measures satisfaction with the state of the economy. Mean = 5.55, Median = 6.00.
+*   **Satisfaction with the National Government (stfgov):** Measures satisfaction with the national government. Mean = 4.82, Median = 5.00.
+*   **Satisfaction with the Way Democracy Works (stfdem):** Measures satisfaction with the way democracy works. Mean = 6.78, Median = 7.00.
+*   **Felt Depressed (fltdpr):** Measures how often the respondent felt depressed in the past week. Mean = 1.21, Median = 1.00.
+*   **Felt Everything Was an Effort (flteeff):** Measures how often the respondent felt that everything was an effort. Mean = 1.50, Median = 1.00.
+
+**4. Data Quality Notes**
+
+*   **Weights:** The dataset includes several weighting variables (dweight, pspwght, pweight, anweight). These weights are designed to correct for sampling bias and ensure representativeness.  Consult the "Weighting ESS data (User guide)" for detailed information on their appropriate use. Ukraine has a post-stratification adjustment of 1.00 for all cases.
+*   **Missing Values:**  Several variables exhibit missing values. The extent of missing data varies across variables, as indicated in the statistics provided.
+*   **Anonymization:**  Certain variables, such as year of birth (yrbrn), have been subject to anonymization procedures.
+*   **Country-Specific Codes:** Some variables, particularly those related to political party preferences (e.g., prtvtffi, prtvtiee), utilize country-specific coding schemes. Refer to the relevant country documentation for details.
+*   **Variable Interpretation:**  Careful attention should be paid to the variable descriptions and coding schemes provided in the ESS documentation to ensure accurate interpretation of the data.

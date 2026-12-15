@@ -1,0 +1,1 @@
+Variabeln "fltlnl" avser hur ofta deltagarna har känt sig ensamma under den senaste veckan. Svarsalternativen är "None or almost none of the time", "Some of the time", "Most of the time" och "All or almost all of the time", där den första är det vanligaste svaret (78,7%) och den sista det minst vanliga (1,3%). Ett värde saknas för en respondent (1/1563).

@@ -1,0 +1,1 @@
+Variabeln "agea" (respondentens ålder, beräknad) är en kontinuerlig variabel som mäter respondentens ålder. Åldern är angiven i år och fördelningen visar ett medelvärde på 52.86, median på 54.00 och ett spridningsmått (standardavvikelse) på 19.31. Variabeln har ett intervall från 15 till 89 år och det finns inga saknade värden (0 saknade värden av 1563 giltiga svar).

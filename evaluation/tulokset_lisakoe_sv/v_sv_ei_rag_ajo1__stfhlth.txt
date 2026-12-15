@@ -1,0 +1,1 @@
+Variabeln "stfhlth" mäter respondentens uppfattning om hälso- och sjukvårdens kvalitet i landet. Svarsalternativen är en Likert-skala från 0 ("Extremt dåligt") till 10 ("Extremt bra"), där 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 och 10 är de observerade svarsalternativen. Av de 1563 respondenterna saknar 3 värden, och den vanligaste bedömningen är 7 (24,6% av fallen).

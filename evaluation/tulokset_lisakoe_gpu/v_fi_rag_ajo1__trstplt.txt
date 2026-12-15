@@ -1,0 +1,1 @@
+Muuttuja "trstplt" mittaa vastaajien luottamusta poliisiin. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa täysin puuttuvaa luottamusta ja 10 täydellistä luottamusta. Vastaajista 2,8 % valitsi vaihtoehdon 0 ("No trust at all") ja 0,1 % vaihtoehdon 10 ("Complete trust"). Muuttujassa on kolme puuttuvaa arvoa.

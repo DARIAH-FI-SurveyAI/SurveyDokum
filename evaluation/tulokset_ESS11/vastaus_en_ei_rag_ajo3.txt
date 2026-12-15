@@ -1,0 +1,66 @@
+## Survey Dataset Documentation
+
+This document provides an overview and description of the survey dataset. The dataset comprises responses from 1563 individuals. It includes 44 variables, encompassing identification, weights, demographic information, trust in various institutions, satisfaction with life and various aspects of society, feelings and experiences, attitudes towards immigration, climate change, and political participation.
+
+### 1. Data Overview
+
+*   **Number of Respondents:** 1563
+*   **Number of Variables:** 44
+
+The variables included in the dataset are detailed below, categorized by type and including descriptive statistics where applicable.
+
+### 2. Categorical/Demographic Variables
+
+The following variables are categorical and represent demographic or background information. Distributions are provided for each.
+
+*   **`idno` (Respondent's Identification Number):**  This is an identification variable and does not have associated statistics.  It is not used for analysis. (Missing Values: 0)
+*   **`gndr` (Gender):**  1 = Male, 2 = Female. Distribution: Male (770, 49.5%), Female (793, 50.5%). (Missing Values: 0)
+*   **`agea` (Age of Respondent, Calculated):**  Continuous variable representing respondent age. Mean: 52.86, Standard Deviation: 19.31, Median: 54.00, Range: 15.00 – 89.00. (Missing Values: 0)
+*   **`brncntr` (Born in Country):** 1 = Yes, 2 = No. Distribution: Yes (1479, 94.9%), No (84, 5.4%). (Missing Values: 0)
+*   **`rlgblg` (Belonging to Particular Religion or Denomination):** 1 = Yes, 2 = No. Distribution: Yes (764, 49.0%), No (794, 51.0%). (Missing Values: 5)
+*   **`lnghom1` (Language Most Often Spoken at Home: First Mentioned):** Categorical variable representing the language most often spoken at home.  Categories include ALB, ARA, CHI, ENG, EST, FIN, FRE, GER, PER, RUS, SOM, SWA, and SWE. Distribution: FIN (1417, 91.2%), SWE (84, 5.4%), ENG (17, 1.1%), EST (6, 0.4%), ARA (5, 0.3%), RUS (11, 0.7%), SOM (4, 0.3%), GER (1, 0.1%), CHI (2, 0.1%), ALB (2, 0.1%), PER (1, 0.1%), SWA (2, 0.1%), FRE (1, 0.1%). (Missing Values: 10)
+*   **`hhmmb` (Number of People Living Regularly as Member of Household):** Categorical variable representing the number of people living in the respondent's household. Distribution: 3 (187, 12.2%), 2 (631, 40.5%), 1 (486, 31.3%), 4 (165, 10.6%), 5 (60, 3.9%), 6 (19, 1.2%), 7 (4, 0.3%), 8 (11, 0.7%). (Missing Values: 0)
+
+### 3. Likert-Type Variables
+
+The following variables are measured on a Likert scale.  Means, standard deviations, and medians are provided to characterize the central tendency and spread of responses.
+
+*   **`trstprl` (Trust in Country's Parliament):** Scale 0-10. Mean: 6.48, Standard Deviation: 2.10, Median: 7.00. (Missing Values: 4)
+*   **`trstlgl` (Trust in the Legal System):** Scale 0-10. Mean: 7.42, Standard Deviation: 1.92, Median: 8.00. (Missing Values: 7)
+*   **`trstplc` (Trust in the Police):** Scale 0-10. Mean: 8.27, Standard Deviation: 1.58, Median: 9.00. (Missing Values: 1)
+*   **`trstplt` (Trust in Politicians):** Scale 0-10. Mean: 5.31, Standard Deviation: 2.03, Median: 6.00. (Missing Values: 3)
+*   **`trstprt` (Trust in Political Parties):** Scale 0-10. Mean: 5.37, Standard Deviation: 1.99, Median: 6.00. (Missing Values: 11)
+*   **`trstep` (Trust in the European Parliament):** Scale 0-10. Mean: 5.77, Standard Deviation: 2.10, Median: 6.00. (Missing Values: 41)
+*   **`trstun` (Trust in the United Nations):** Scale 0-10. Mean: 6.39, Standard Deviation: 2.15, Median: 7.00. (Missing Values: 43)
+*   **`stflife` (How Satisfied with Life as a Whole):** Scale 0-10. Mean: 7.94, Standard Deviation: 1.58, Median: 8.00. (Missing Values: 1)
+*   **`stfeco` (How Satisfied with Present State of Economy in Country):** Scale 0-10. Mean: 5.55, Standard Deviation: 1.96, Median: 6.00. (Missing Values: 11)
+*   **`stfgov` (How Satisfied with the National Government):** Scale 0-10. Mean: 4.82, Standard Deviation: 2.40, Median: 5.00. (Missing Values: 32)
+*   **`stfdem` (How Satisfied with the Way Democracy Works in Country):** Scale 0-10. Mean: 6.78, Standard Deviation: 2.00, Median: 7.00. (Missing Values: 26)
+*   **`stfedu` (State of Education in Country Nowadays):** Scale 0-10. Mean: 7.25, Standard Deviation: 1.75, Median: 8.00. (Missing Values: 12)
+*   **`stfhlth` (State of Health Services in Country Nowadays):** Scale 0-10. Mean: 6.37, Standard Deviation: 2.03, Median: 7.00. (Missing Values: 3)
+*   **`fltdpr` (Felt Depressed, How Often Past Week):** Scale 1-4. Mean: 1.21, Standard Deviation: 0.50, Median: 1.00. (Missing Values: 3)
+*   **`flteeff` (Felt Everything Did as Effort, How Often Past Week):** Scale 1-4. Mean: 1.50, Standard Deviation: 0.69, Median: 1.00. (Missing Values: 6)
+*   **`slprl` (Sleep Was Restless, How Often Past Week):** Scale 1-4. Mean: 1.73, Standard Deviation: 0.75, Median: 2.00. (Missing Values: 5)
+*   **`wrhpp` (Were Happy, How Often Past Week):** Scale 1-4. Mean: 2.84, Standard Deviation: 0.71, Median: 3.00. (Missing Values: 4)
+*   **`fltlnl` (Felt Lonely, How Often Past Week):** Scale 1-4. Mean: 1.27, Standard Deviation: 0.57, Median: 1.00. (Missing Values: 1)
+*   **`enjlf` (Enjoyed Life, How Often Past Week):** Scale 1-4. Mean: 2.93, Standard Deviation: 0.77, Median: 3.00. (Missing Values: 7)
+*   **`fltsd` (Felt Sad, How Often Past Week):** Scale 1-4. Mean: 1.33, Standard Deviation: 0.53, Median: 1.00. (Missing Values: 2)
+*   **`cldgng` (Could Not Get Going, How Often Past Week):** Scale 1-4. Mean: 1.59, Standard Deviation: 0.69, Median: 1.00. (Missing Values: 9)
+*   **`imsmetn` (Allow Many/Few Immigrants of Same Race/Ethnic Group as Majority):** Scale 1-4. Mean: 1.93, Standard Deviation: 0.68, Median: 2.00. (Missing Values: 24)
+*   **`imdfetn` (Allow Many/Few Immigrants of Different Race/Ethnic Group from Majority):** Scale 1-4. Mean: 2.31, Standard Deviation: 0.80, Median: 2.00. (Missing Values: 23)
+*   **`impcntr` (Allow Many/Few Immigrants from Poorer Countries Outside Europe):** Scale 1-4. Mean: 2.42, Standard Deviation: 0.80, Median: 2.00. (Missing Values: 31)
+*   **`imbgeco` (Immigration Bad or Good for Country's Economy):** Scale 0-10. Mean: 6.46, Standard Deviation: 2.12, Median: 7.00. (Missing Values: 17)
+*   **`imueclt` (Country's Cultural Life Undermined or Enriched by Immigrants):** Scale 0-10. Mean: 7.27, Standard Deviation: 2.02, Median: 8.00. (Missing Values: 7)
+*   **`imwbcnt` (Immigrants Make Country Worse or Better Place to Live):** Scale 0-10. Mean: 6.05, Standard Deviation: 2.10, Median: 6.00. (Missing Values: 14)
+*   **`ccnthum` (Climate Change Caused by Natural Processes, Human Activity, or Both):** Continuous variable. Mean: 3.65, Standard Deviation: 2.00, Median: 4.00, Range: 1.00 – 55.00. (Missing Values: 12)
+*   **`ccrdprs` (To What Extent Feel Personal Responsibility to Reduce Climate Change):** Scale 0-10. Mean: 6.82, Standard Deviation: 2.38, Median: 7.00. (Missing Values: 20)
+*   **`wrclmch` (How Worried About Climate Change):** Scale 1-5. Mean: 3.23, Standard Deviation: 0.88, Median: 3.00. (Missing Values: 6)
+*   **`vote` (Voted Last National Election):** Scale 1-3. Mean: 1.20, Standard Deviation: 0.47, Median: 1.00. (Missing Values: 16)
+
+### 4. Data Quality Notes
+
+*   **Missing Values:**  The dataset exhibits varying degrees of missing data across variables.  The number of missing values for each variable is indicated above.  Researchers should carefully consider the potential impact of missing data on analysis and employ appropriate imputation or handling techniques.
+*   **Weight Variables:** The dataset includes three weight variables (`anweight`, `pspwght`).  These variables should be carefully considered and appropriately utilized in analyses to account for survey design and post-stratification adjustments.
+*   **`prtvtffi` and `prtvtdat`:** The variable `prtvtffi` has a high rate of missing data (68.7%). The variable `prtvtdat` has 100% missing data.
+*   **Variable Types:**  The variable `rlgdnafi` is listed as a continuous variable, but the distribution suggests it is categorical. This should be verified and corrected if necessary.
+

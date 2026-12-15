@@ -1,0 +1,1 @@
+Muuttuja "trstprt" (Trust in political parties) mittaa vastaajien luottamusta poliittisiin puolueisiin Likert-asteikolla. Vastausvaihtoehdot ovat 0–10, joista 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Muuttujan jakauma on epätasainen, ja yleisimmät vastaukset ovat 6 (19.7 %) ja 7 (20.9 %). Aineistossa on 11 puuttuvaa arvoa.

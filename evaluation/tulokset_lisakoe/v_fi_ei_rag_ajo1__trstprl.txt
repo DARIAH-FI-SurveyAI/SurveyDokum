@@ -1,0 +1,1 @@
+Muuttuja "trstprl (Trust in country's parliament)" mittaa vastaajien luottamusta maan parlamenttiin Likert-asteikolla. Vastausvaihtoehdot ovat 0–10, joista 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Voimassa olevista vastauksista (1559) suurin osuus (23.6 %) edustaa koodia 8, ja pienin osuus (1.7 %) koodia 0. Muuttujassa on 4 puuttuvaa arvoa.

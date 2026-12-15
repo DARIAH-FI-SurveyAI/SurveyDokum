@@ -1,0 +1,1 @@
+Muuttuja "Born in country" (Syntynyt maassa) mittaa vastaajan syntymämaata. Vastausvaihtoehdot ovat "Yes" (Kyllä, koodi 1) ja "No" (Ei, koodi 2). Vastaajista 94,6 % (1479 henkilöä) on vastannut "Yes" ja 5,4 % (84 henkilöä) "No". Muuttujalla ei ole puuttuvia arvoja.

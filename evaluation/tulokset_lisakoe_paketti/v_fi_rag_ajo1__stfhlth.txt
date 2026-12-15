@@ -1,0 +1,1 @@
+Muuttuja "stfhlth" mittaa vastaajien kokemuksia terveydenhuoltopalveluiden nykyisestä tilasta. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "Äärimmäisen huonoa" ja 10 "Äärimmäisen hyvää". Aineistossa on 1560 voimassa olevaa vastausta, joista suurin osuus (24.6 %) on arvioinut terveydenhuollon tilan koodilla 7. Puuttuvia vastauksia on 3 kappaletta.

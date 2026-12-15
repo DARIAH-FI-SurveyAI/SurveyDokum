@@ -1,0 +1,1 @@
+Muuttuja "brncntr" (Born in country) mittaa vastaajan syntymämaata. Kysymys kuuluu: "Oletko syntynyt [maa]ssa?". Muuttuja on kategorinen ja sen vastausvaihtoehdot ovat "Kyllä" (koodi 1) ja "Ei" (koodi 2). Vastaajista 94,6 % (1479 henkilöä) on vastannut "Kyllä" ja 5,4 % (84 henkilöä) "Ei". Aineistossa on 0 puuttuvaa arvoa.

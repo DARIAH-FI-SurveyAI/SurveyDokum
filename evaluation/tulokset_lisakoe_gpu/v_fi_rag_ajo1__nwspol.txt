@@ -1,0 +1,1 @@
+Muuttuja `nwspol` mittaa arkipäivän aikana politiikkaa ja ajankohtaisia asioita käsittelevien uutisten katseluun, kuunteluun tai lukemiseen käytettyä aikaa minuutteina. Vastausvaihtoehdot ovat jatkuvia, ja ne ilmaistaan minuutteina (0.00–780.00). Aineistossa on 4 puuttuvaa arvoa, ja muuttujan keskiarvo on 70.09 minuuttia, mediaani 60.00 minuuttia ja keskihajonta 61.76 minuuttia.

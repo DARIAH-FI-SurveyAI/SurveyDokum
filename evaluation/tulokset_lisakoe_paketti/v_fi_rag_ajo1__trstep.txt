@@ -1,0 +1,1 @@
+Muuttuja "trstep" mittaa vastaajien luottamusta Euroopan parlamenttiin. Vastausvaihtoehdot ovat arvosana-asteikko 0–10, jossa 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Voimassa olevista vastauksista (1522) suurin osa vastaajista antoi arvosanan 7 (22.9 %) ja toiseksi yleisin arvosana oli 6 (16.2 %). Aineistossa on 41 puuttuvaa arvoa.

@@ -1,0 +1,1 @@
+Muuttuja "trstlgl" mittaa luottamusta Suomen oikeusjärjestelmään. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa lainkaan luottamusta ja 10 täydellistä luottamusta. Vastaajista 0,4 % ilmoitti lainkaan luottamusta (koodi 0) ja 6,6 % ilmoitti täydellistä luottamusta (koodi 10). Muuttujassa on 7 puuttuvaa arvoa, ja voimassa olevien vastausten keskiarvo on 7,42.

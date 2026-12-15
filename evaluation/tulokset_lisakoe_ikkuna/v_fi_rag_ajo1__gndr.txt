@@ -1,0 +1,1 @@
+Muuttuja "gndr" (Gender) mittaa vastaajan sukupuolta. Vastausvaihtoehdot ovat "Male" (koodi 1) ja "Female" (koodi 2). Aineistossa on 1563 voimassa olevaa vastausta, joista 770 (49,3 %) vastaajaa identifioitui miehiksi ja 793 (50,7 %) naisiksi. Kyselyyn vastanneista 0 henkilöä jätti sukupuolen ilmoittamatta.

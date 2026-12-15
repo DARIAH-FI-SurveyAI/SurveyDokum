@@ -1,0 +1,1 @@
+Variabeln "stfeco" mäter respondentens grad av belåtenhet med det aktuella ekonomiska läget i landet. Svarsalternativen sträcker sig från "Extremt missnöjd" (kod 0) till "Extremt belåten" (kod 10), och fördelningen visar att flertalet respondenter anger värden mellan 6 och 8. Totalt sett finns det 11 saknade värden för denna variabel.

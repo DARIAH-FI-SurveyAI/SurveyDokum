@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[trstlgl (Trust in the legal system)] rooli: likert
+Puuttuvia: 7 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1556. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = No trust at all: 7 (0.4 %); 1 = 1: 7 (0.4 %); 2 = 2: 30 (1.9 %); 3 = 3: 42 (2.7 %); 4 = 4: 58 (3.7 %); 5 = 5: 95 (6.1 %); 6 = 6: 122 (7.8 %); 7 = 7: 255 (16.4 %); 8 = 8: 429 (27.6 %); 9 = 9: 409 (26.3 %); 10 = Complete trust: 102 (6.6 %). Keskiarvo: 7.42, keskihajonta: 1.92, mediaani: 8.00

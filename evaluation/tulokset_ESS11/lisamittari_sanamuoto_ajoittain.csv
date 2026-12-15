@@ -1,0 +1,13 @@
+"id","kieli","ehto","ajo","uusia_ngrammeja","osuus_kontekstista"
+"en_ei_rag_ajo1.txt","en","ei_rag",1,816,0.00122549019607843
+"en_ei_rag_ajo2.txt","en","ei_rag",2,735,0
+"en_ei_rag_ajo3.txt","en","ei_rag",3,903,0.00553709856035437
+"en_rag_ajo1.txt","en","rag",1,700,0.00428571428571429
+"en_rag_ajo2.txt","en","rag",2,560,0.025
+"en_rag_ajo3.txt","en","rag",3,539,0.0148423005565863
+"fi_ei_rag_ajo1.txt","fi","ei_rag",1,366,0.00819672131147541
+"fi_ei_rag_ajo2.txt","fi","ei_rag",2,328,0.00609756097560976
+"fi_ei_rag_ajo3.txt","fi","ei_rag",3,476,0
+"fi_rag_ajo1.txt","fi","rag",1,291,0
+"fi_rag_ajo2.txt","fi","rag",2,273,0
+"fi_rag_ajo3.txt","fi","rag",3,313,0

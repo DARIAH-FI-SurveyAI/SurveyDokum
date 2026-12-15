@@ -1,0 +1,42 @@
+## Kyselytutkimusdatan dokumentaatio
+
+Tämä dokumentaatio kuvaa kyselytutkimusdatan ominaisuuksia ja laadun arviointia. Datan analyysissä on käytetty annettua tilastotietoa, eikä uusia lukuja ole lisätty.
+
+### 1. Datan yleiskuvaus
+
+Kyselytutkimuksessa on kerätty tietoja 1563 vastaajalta. Aineisto sisältää 44 muuttujaa, jotka kattavat demografisia tietoja, poliittisia asenteita, luottamusta instituutioihin, hyvinvointia ja sosiaalista osallistumista.
+
+### 2. Kategoristen/demografisten muuttujien kuvaukset
+
+Seuraavassa on esitetty joitakin kategorisia muuttujia ja niiden jakaumat:
+
+*   **`gndr` (Sukupuoli):**
+    *   1 = Mies: 770 vastaajaa (49.5%)
+    *   2 = Nainen: 793 vastaajaa (50.5%)
+*   **`rlgblg` (Uskonto/suuntaus):**
+    *   1 = Ei uskonnollista suuntausta: 764 vastaajaa (48.9%)
+    *   2 = Muu uskonnollinen suuntaus: 794 vastaajaa (50.9%)
+*   **`lnghom1` (Yleisimmin puhuttu kieli kotona):**
+    *   FIN (Suomi): 1417 vastaajaa (91.2%)
+    *   Muut kielet edustettuina pienemmillä osuuksilla (esim. ENG 1.1%, ARA 0.3%).
+*   **`brncntr` (Syntymämaa):**
+    *   1 = Sama maa kuin kysely: 1479 vastaajaa (94.9%)
+    *   2 = Toinen maa: 84 vastaajaa (5.1%)
+
+### 3. Likert-tyyppisten muuttujien kuvaukset
+
+Likert-asteikolla mitattavat muuttujat ovat usein asenteita ja mielipiteitä kuvaavia. Seuraavassa on esimerkkejä:
+
+*   **`trstprl` (Luottamus parlamenttiin):** 5-portainen asteikko (0-10). Keskiarvo 6.48, mediaani 7.00.
+*   **`trstlgl` (Luottamus oikeuslaitokseen):** 5-portainen asteikko (0-10). Keskiarvo 7.42, mediaani 8.00.
+*   **`stflife` (Tyydytys elämään):** 11-portainen asteikko (0-10). Keskiarvo 7.94, mediaani 8.00.
+*   **`fltdpr` (Depressiomieliala viimeisen viikon aikana):** 4-portainen asteikko. Keskiarvo 1.21, mediaani 1.00.
+
+### 4. Datan laatu ja huomiot
+
+*   **Puuttuvat arvot:** Joillakin muuttujilla on merkittävä määrä puuttuvia arvoja (esim. `prtvtffi`, `rlgdnafi`). Tämä voi rajoittaa analyysien mahdollisuuksia.
+*   **Painotetut analyysit:** Aineistossa on käytössä useita painotettuja muuttujia (`dweight`, `pspwght`, `pweight`, `anweight`). Näiden käyttö on suositeltavaa, jotta tulokset olisivat edustavia kohdeväestölle.
+*   **Ukrainan post-stratifikaatio:** Ukrainan osalta post-stratifikaatio on asetettu arvoon 1.00 kaikille tapauksille. Tämä on otettava huomioon analyyseissä.
+*   **Muuttujatyyppien tarkkuus:** Joitakin muuttujia on luokiteltu "tuntemattomaksi" tyypiltään. Näiden muuttujien analysointi vaatii lisäselvityksiä.
+
+Kokonaisuutena aineisto tarjoaa arvokasta tietoa vastaajien asenteista ja mielipiteistä. Huolellinen datan käsittely ja painotettujen analyysien käyttö ovat kuitenkin välttämättömiä luotettavien tulosten saavuttamiseksi.

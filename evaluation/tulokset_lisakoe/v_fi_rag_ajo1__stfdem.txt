@@ -1,0 +1,1 @@
+Muuttuja "stfdem" mittaa vastaajien tyytyväisyyttä siihen, miten demokraattinen päätöksenteko toimii maassa. Vastausvaihtoehdot asteikolla 0–10 vaihtelevat "Äärimmäisen tyytymätön" (0) ja "Äärimmäisen tyytyväinen" (10) välillä. Voimassa olevista vastauksista 20 % (307 vastaajaa) vastasi koodilla 7 ja 26,7 % (411 vastaajaa) koodilla 8. Aineistossa on 26 puuttuvaa vastausta.

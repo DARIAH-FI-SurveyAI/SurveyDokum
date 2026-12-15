@@ -1,0 +1,14 @@
+Nedan finns statistik för en variabel i ett enkätdataset. Skriv en kort (2-4 meningar) professionell beskrivning på svenska: vad variabeln mäter, vilka svarsalternativ som finns och hur de fördelar sig samt antalet saknade värden.
+Använd ENDAST den statistik och de värdeetiketter som getts: räkna inte ut nya tal och hitta inte på etiketter för koder som saknar sådana.
+Om bakgrundsmaterialet innehåller den officiella frågeformuleringen för denna variabel, använd den för att beskriva vad som frågas. Bortse från bakgrundsmaterial som gäller andra variabler eller andra länder.
+
+STATISTIK:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[hhmmb (Number of people living regularly as member of household)] rooli: likert
+Puuttuvia: 0 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1563. Havaitut koodit: 1–8 (8 luokkaa). Jakauma (koodi: lukumäärä, osuus): 1: 486 (31.1 %); 2: 631 (40.4 %); 3: 187 (12 %); 4: 165 (10.6 %); 5: 60 (3.8 %); 6: 19 (1.2 %); 7: 4 (0.3 %); 8: 11 (0.7 %). Keskiarvo: 2.24, keskihajonta: 1.29, mediaani: 2.00

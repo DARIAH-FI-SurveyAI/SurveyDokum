@@ -1,0 +1,1 @@
+Muuttuja "anweight" (Analysis weight) on jatkuva, numeerinen arvo, jota käytetään analyysipainona. Se on suunniteltu soveltuvaksi erilaisiin analyyseihin, kuten yksittäisen maan tutkimiseen tai maiden välisiin vertailuihin. Muuttujan arvot vaihtelevat välillä 0.16–1.21, ja sen keskiarvo on 0.30. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajasta.

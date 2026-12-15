@@ -1,0 +1,1 @@
+Muuttuja "stfeco" mittaa vastaajien tyytyväisyyttä maan nykyiseen taloudelliseen tilanteeseen. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "erittäin tyytymätön" ja 10 "erittäin tyytyväinen". Vastaajista 21,2 % vastasi arvolla 6, ja 21,8 % arvolla 7. Puuttuvia vastauksia oli 11 (1563 vastaajasta).

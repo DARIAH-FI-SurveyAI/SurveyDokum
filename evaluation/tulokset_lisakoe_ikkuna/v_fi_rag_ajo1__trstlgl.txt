@@ -1,0 +1,1 @@
+Muuttuja "trstlgl" mittaa vastaajien luottamusta oikeusjärjestelmään. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Voimassa olevista vastauksista suurin osa (27,6 %) edustaa arvoa 8 ja toiseksi yleisin arvo on 9 (26,3 %). Aineistossa on 7 puuttuvaa arvoa (0,4 % vastaajista).

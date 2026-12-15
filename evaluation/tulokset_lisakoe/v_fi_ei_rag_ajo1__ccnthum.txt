@@ -1,0 +1,1 @@
+Muuttuja `ccnthum` mittaa vastaajan käsitystä ilmastonmuutoksen syistä. Vastausvaihtoehdot ovat jatkuvia numeerisia arvoja välillä 1.00–55.00, ja aineiston keskiarvo on 3.65, mediaani 4.00. Muuttujan jakauma on laaja, ja aineistossa on 12 puuttuvaa arvoa, eli 12 vastaajaa ei antanut tähän kysymykseen vastausta.

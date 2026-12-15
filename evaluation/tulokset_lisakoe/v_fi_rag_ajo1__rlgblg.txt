@@ -1,0 +1,1 @@
+Muuttuja "rlgblg" (Belonging to particular religion or denomination) on likert-tyyppinen muuttuja, joka mittaa vastaajan kuuluvuutta tiettyyn uskontoon tai uskonnolliseen suuntaukseen. Vastausvaihtoehdot ovat "Yes" (koodi 1) ja "No" (koodi 2). Vastaajista 49 % (764 henkilöä) vastasi "Yes" ja 51 % (794 henkilöä) vastasi "No". Muuttujassa on 5 puuttuvaa arvoa.

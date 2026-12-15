@@ -1,0 +1,91 @@
+## Kyselyaineiston Dokumentaatio
+
+Tämä dokumentaatio kuvaa kyselyaineistoa, joka sisältää 1563 vastaajalta kerättyjä tietoja. Aineisto koostuu 44 muuttujasta, joista osa on tunnistetietoja, painotettuja arvoja ja Likert-asteikkoja sekä demografisia tietoja.
+
+### 1. Datan Yleiskuvaus
+
+*   **Vastaajamäärä:** 1563
+*   **Muuttujat:** 44
+*   **Tunnistemuuttuja:** `idno` (Respondent's identification number) – ei tilastoja.
+*   **Painotetut arvot:** `anweight`, `pspwght` – jatkuvia muuttujia, joita käytetään analyysissä.
+*   **Likert-asteikot:** Useita, kuvattu tarkemmin kohdassa 3.
+*   **Demografiset muuttujat:** `gndr`, `agea`, `brncntr`, `rlgdnafi`, `lnghom1`, `hhmmb` – kuvattu tarkemmin kohdassa 2.
+*   **Muut muuttujat:** `prtvtffi`, `nwspol` – jatkuvia muuttujia. `prtvtdat` on tuntematon muuttujatyyppi.
+
+### 2. Kategoristen/Demografisten Muuttujien Jakaumat
+
+Seuraavassa on yhteenveto demografisista muuttujista ja niiden jakaumista:
+
+*   **`gndr` (Sukupuoli):**
+    *   1 = Mies: 770 (49.4%)
+    *   2 = Nainen: 793 (50.6%)
+*   **`agea` (Ikä):**
+    *   Keskiarvo: 52.86 vuotta
+    *   Keskihajonta: 19.31 vuotta
+    *   Mediaani: 54.00 vuotta
+    *   Vaihteluväli: 15.00 – 89.00 vuotta
+*   **`brncntr` (Syntynyt maassa):**
+    *   1 = Kyllä: 1479 (94.8%)
+    *   2 = Ei: 84 (5.2%)
+*   **`lnghom1` (Yleisimmin puhuttu kieli kotona):**
+    *   FIN (Suomi): 1417 (91.2%)
+    *   SWE (Ruotsi): 84 (5.4%)
+    *   ENG (Englanti): 17 (1.1%)
+    *   Muut kielet: vähäisiä määriä (alle 1%)
+*   **`rlgdnafi` (Uskonto tai suuntaus):**
+    *   Keskiarvo: 1.59
+    *   Keskihajonta: 2.15
+    *   Mediaani: 1.00
+    *   Vaihteluväli: 1.00 – 14.00
+*   **`hhmmb` (Henkilöiden lukumäärä kotitaloudessa):**
+    *   2 = 631 (40.4%)
+    *   1 = 486 (31.2%)
+    *   3 = 187 (12.0%)
+    *   4 = 165 (10.6%)
+    *   5 = 60 (3.9%)
+    *   6 = 19 (1.2%)
+    *   7 = 4 (0.3%)
+    *   8 = 11 (0.7%)
+
+### 3. Likert-tyyppisten Muuttujien Kuvaukset
+
+Likert-asteikkoiset muuttujat mittaavat vastaajien asenteita ja mielipiteitä. Jokaisella muuttujalla on määritelty asteikko, keskiarvo, keskihajonta ja mediaani.
+
+*   **`trstprl` (Luottamus parlamenttiin):** Keskiarvo: 6.48, keskihajonta: 2.10, mediaani: 7.00
+*   **`trstlgl` (Luottamus oikeusjärjestelmään):** Keskiarvo: 7.42, keskihajonta: 1.92, mediaani: 8.00
+*   **`trstplc` (Luottamus poliisiin):** Keskiarvo: 8.27, keskihajonta: 1.58, mediaani: 9.00
+*   **`trstplt` (Luottamus poliitikkoihin):** Keskiarvo: 5.31, keskihajonta: 2.03, mediaani: 6.00
+*   **`trstprt` (Luottamus poliittisiin puolueisiin):** Keskiarvo: 5.37, keskihajonta: 1.99, mediaani: 6.00
+*   **`trstep` (Luottamus Euroopan parlamenttiin):** Keskiarvo: 5.77, keskihajonta: 2.10, mediaani: 6.00
+*   **`trstun` (Luottamus YK:n):** Keskiarvo: 6.39, keskihajonta: 2.15, mediaani: 7.00
+*   **`stflife` (Tyydytyksen tunne elämään):** Keskiarvo: 7.94, keskihajonta: 1.58, mediaani: 8.00
+*   **`stfeco` (Tyydytyksen tunne taloustilanteeseen):** Keskiarvo: 5.55, keskihajonta: 1.96, mediaani: 6.00
+*   **`stfgov` (Tyydytyksen tunne hallitukseen):** Keskiarvo: 4.82, keskihajonta: 2.40, mediaani: 5.00
+*   **`stfdem` (Tyydytyksen tunne demokratiaan):** Keskiarvo: 6.78, keskihajonta: 2.00, mediaani: 7.00
+*   **`stfedu` (Koulutuksen tila):** Keskiarvo: 7.25, keskihajonta: 1.75, mediaani: 8.00
+*   **`stfhlth` (Terveydenhuollon tila):** Keskiarvo: 6.37, keskihajonta: 2.03, mediaani: 7.00
+*   **`fltdpr` (Depressio):** Keskiarvo: 1.21, keskihajonta: 0.50, mediaani: 1.00
+*   **`flteeff` (Ponnistelu):** Keskiarvo: 1.50, keskihajonta: 0.69, mediaani: 1.00
+*   **`slprl` (Levoton uni):** Keskiarvo: 1.73, keskihajonta: 0.75, mediaani: 2.00
+*   **`wrhpp` (Onnellisuus):** Keskiarvo: 2.84, keskihajonta: 0.71, mediaani: 3.00
+*   **`fltlnl` (Yksinäisyys):** Keskiarvo: 1.27, keskihajonta: 0.57, mediaani: 1.00
+*   **`enjlf` (Elämästä nauttiminen):** Keskiarvo: 2.93, keskihajonta: 0.77, mediaani: 3.00
+*   **`fltsd` (Surullisuus):** Keskiarvo: 1.33, keskihajonta: 0.53, mediaani: 1.00
+*   **`cldgng` (Aloitteen puute):** Keskiarvo: 1.59, keskihajonta: 0.69, mediaani: 1.00
+*   **`imsmetn` (Immigraatio: sama rotu/etnisyys):** Keskiarvo: 1.93, keskihajonta: 0.68, mediaani: 2.00
+*   **`imdfetn` (Immigraatio: eri rotu/etnisyys):** Keskiarvo: 2.31, keskihajonta: 0.80, mediaani: 2.00
+*   **`impcntr` (Immigraatio: köyhä maa):** Keskiarvo: 2.42, keskihajonta: 0.80, mediaani: 2.00
+*   **`imbgeco` (Immigraation vaikutus talouteen):** Keskiarvo: 6.46, keskihajonta: 2.12, mediaani: 7.00
+*   **`imueclt` (Immigraation vaikutus kulttuuriin):** Keskiarvo: 7.27, keskihajonta: 2.02, mediaani: 8.00
+*   **`imwbcnt` (Immigraation vaikutus elämänlaatuun):** Keskiarvo: 6.05, keskihajonta: 2.10, mediaani: 6.00
+*   **`ccrdprs` (Ilmastonmuutoksen vastuu):** Keskiarvo: 6.82, keskihajonta: 2.38, mediaani: 7.00
+*   **`wrclmch` (Huoli ilmastonmuutoksesta):** Keskiarvo: 3.23, keskihajonta: 0.88, mediaani: 3.00
+
+### 4. Datan Laatu
+
+*   **Puuttuvat arvot:** Aineistossa on puuttuvia arvoja useissa muuttujissa. Suurimmat puuttuvien arvojen määrät ovat `rlgdnafi` (799), `prtvtffi` (386) ja `trstep` (41). Puuttuvat arvot tulee käsitellä analyysissä asianmukaisesti.
+*   **Painotukset:** Aineistossa on käytetty painotuksia (`anweight` ja `pspwght`), jotka on otettava huomioon analyysissä.
+*   **Huomiot:** Likert-asteikkojen jakaumat vaihtelevat. Joissakin muuttujissa on selkeästi korkeammat vastaukset toisessa päässä asteikkoa, kun taas toisissa jakauma on tasaisempi. Tämä voi viitata vastaajien erilaisiin tulkintoihin kysymyksistä tai asenteiden eroihin.
+*   **`prtvtdat`:** Tämä muuttuja on tuntematon, eikä sitä voida analysoida.
+
+Tämä dokumentaatio tarjoaa yleiskatsauksen kyselyaineistoon. Tarkempi analyysi edellyttää yksityiskohtaisempaa tarkastelua muuttujien välisistä suhteista ja mahdollisten virheiden tai vinoumien tunnistamista.

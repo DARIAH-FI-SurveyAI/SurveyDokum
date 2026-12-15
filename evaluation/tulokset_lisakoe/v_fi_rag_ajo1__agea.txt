@@ -1,0 +1,3 @@
+Tässä dokumentaatio muuttujasta "agea" (vastaajan ikä, laskettu):
+
+Muuttuja "agea" mittaa vastaajan ikää vuosina. Vastausvaihtoehdot ovat jatkuvia, ja jakauma aineistossa on keskiarvoltaan 52.86, keskihajonnalla 19.31, mediaaniltaan 54.00 ja vaihteluvälillä 15.00–89.00. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajasta.

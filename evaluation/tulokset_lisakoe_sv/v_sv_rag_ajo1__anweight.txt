@@ -1,0 +1,1 @@
+Variabeln "anweight" representerar en vikt lämplig för olika typer av analyser, inklusive studier inom ett enskilt land eller jämförelser mellan länder. Variabeln är numerisk och antar värden mellan 0.16 och 1.21, med ett medelvärde på 0.30, en standardavvikelse på 0.13 och medianen 0.27. Det finns inga saknade värden för denna variabel (n=0 av 1563).

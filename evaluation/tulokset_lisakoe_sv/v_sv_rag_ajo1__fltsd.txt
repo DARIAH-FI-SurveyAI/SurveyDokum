@@ -1,0 +1,1 @@
+Variabeln "fltsd" avser hur ofta deltagarna under den senaste veckan har känt sig ledsna. Svarsalternativen är "None or almost none of the time", "Some of the time", "Most of the time" och "All or almost all of the time", vilka fördelar sig med 69.2%, 28.6%, 1.7% respektive 0.4% av de 1561 giltiga svaren. Två svar saknas för denna variabel.

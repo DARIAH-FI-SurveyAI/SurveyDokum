@@ -1,0 +1,1 @@
+Kyselyssä tarkoituksena on selvittää, pitääkö vastaaja itseään kuuluvaksi tiettyyn uskontoon tai uskonnolliseen suuntaukseen. Vastausvaihtoehtoina on "Kyllä" (koodi 1) ja "Ei" (koodi 2). Voimassa olevista vastauksista 49 % (764 vastaajaa) on vastannut "Kyllä" ja 51 % (794 vastaajaa) "Ei". Aineistossa on viisi puuttuvaa vastausta tälle kysymykselle.

@@ -1,0 +1,1 @@
+Muuttuja `pspwght` on jatkuva muuttuja, joka edustaa painokertointa jälkikerrostuksen ja otosrakenteen huomioimiseksi. Muuttujan arvot vaihtelevat välillä 0.52–4.00, ja sen keskiarvo on 1.00, keskihajonta 0.42 ja mediaani 0.88. Aineistossa on 0 puuttuvaa arvoa, eli kaikki 1563 vastaajaa ovat antaneet vastauksen tälle muuttujalle.

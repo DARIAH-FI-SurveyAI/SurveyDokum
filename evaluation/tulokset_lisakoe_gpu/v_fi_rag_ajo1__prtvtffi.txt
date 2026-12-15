@@ -1,0 +1,1 @@
+Muuttuja "prtvtffi (Party voted for in last national election, Finland)" mittaa viimeisimmissä eduskuntavaaleissa äänestettyä puoluetta. Vastausvaihtoehtoina ovat useita puolueita, joista yleisimmät ovat Suomen Sosialidemokraattinen puolue (24.9 %), Kansallinen Koalitiopuolue (21.8 %) ja Keskusta (9.0 %). Muuttujassa on 386 puuttuvaa arvoa, ja voimassa olevia vastauksia on 1177.

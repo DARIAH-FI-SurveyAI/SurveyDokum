@@ -1,0 +1,1 @@
+Muuttuja "trstprt" (Trust in political parties) mittaa vastaajien luottamusta poliittisiin puolueisiin. Vastausvaihtoehdot ovat arvosanasto 0–10, jossa 0 tarkoittaa täysin puuttuvaa luottamusta ja 10 täydellistä luottamusta. Voimassa olevista vastauksista (1552) suurin osa vastaajista (19,7 %) antoi arvosanan 6, ja pienin osuus (0,1 %) arvosanan 10. Puuttuvia vastauksia oli 11.

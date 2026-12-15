@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[brncntr (Born in country)] rooli: likert
+Puuttuvia: 0 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1563. Havaitut koodit: 1–2 (2 luokkaa). Jakauma (koodi: lukumäärä, osuus): 1 = Yes: 1479 (94.6 %); 2 = No: 84 (5.4 %). Keskiarvo: 1.05, keskihajonta: 0.23, mediaani: 1.00

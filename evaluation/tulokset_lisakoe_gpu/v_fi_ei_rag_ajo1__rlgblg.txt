@@ -1,0 +1,1 @@
+Muuttuja "rlgblg" (kuulumisensa tiettyyn uskontoon tai suuntaukseen) on nimellinen ja mittaa vastaajan tunnetta kuulumisesta tiettyyn uskontoon tai uskonnolliseen suuntaukseen. Vastausvaihtoehdot ovat "Kyllä" (koodi 1) ja "Ei" (koodi 2). Vastaajista 49 % (764 henkilöä) on vastannut "Kyllä" ja 51 % (794 henkilöä) "Ei". Aineistossa on viisi puuttuvaa arvoa.

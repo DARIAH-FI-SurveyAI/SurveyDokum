@@ -1,0 +1,1 @@
+Variabeln "trstplt" mäter respondentens förtroende för politiker, och är en Likert-skala. Svarsalternativen sträcker sig från 0 ("Ingen tillit alls") till 10 ("Fullständigt förtroende"), och fördelningen visar att det vanligaste svaret är 7 (22,3% av fallen), medan det minst frekventa svaret är 10 (0,1% av fallen). Totalt sett finns det 3 saknade värden för denna variabel.

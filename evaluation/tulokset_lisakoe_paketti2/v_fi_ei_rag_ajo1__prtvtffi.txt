@@ -1,0 +1,1 @@
+Muuttuja `prtvtffi` (Party voted for in last national election, Finland) mittaa viimeisissä eduskuntavaaleissa äänestettyä puoluetta. Vastausvaihtoehtoina on 16 eri puoluetta, joista yleisimmät ovat Social Democratic Party (24.9 %), The National Coalition Party (21.8 %) ja The Centre Party (9.0 %). Muuttujassa on 386 puuttuvaa arvoa, ja voimassa olevien vastausten määrä on 1177.

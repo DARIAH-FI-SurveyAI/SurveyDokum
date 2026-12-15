@@ -1,0 +1,1 @@
+Variabeln "stfhlth" avser respondentens uppfattning om läget för hälso- och sjukvården i landet. Svarsalternativen sträcker sig från "Extremt dåligt" (kod 0) till "Extremt bra" (kod 10), och fördelningen visar att flertalet respondenter (24,6 %) anser läget vara "7". Totalt sett saknas värden för 3 av 1563 respondenter.

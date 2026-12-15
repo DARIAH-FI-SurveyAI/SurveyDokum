@@ -1,0 +1,1 @@
+Muuttuja "Trust in politicians" (Luottamus poliitikkoihin) mittaa vastaajien luottamusta poliitikkoihin Likert-asteikolla. Vastausvaihtoehdot ovat 0–10, joista 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Vastaajista 2,8 % vastasi "ei luottamusta ollenkaan" (koodi 0) ja 0,1 % "täydellistä luottamusta" (koodi 10). Muuttujassa on kolme puuttuvaa arvoa.

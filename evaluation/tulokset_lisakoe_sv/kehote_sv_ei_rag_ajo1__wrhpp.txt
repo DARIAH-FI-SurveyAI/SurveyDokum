@@ -1,0 +1,14 @@
+Nedan finns statistik för en variabel i ett enkätdataset. Skriv en kort (2-4 meningar) professionell beskrivning på svenska: vad variabeln mäter, vilka svarsalternativ som finns och hur de fördelar sig samt antalet saknade värden.
+Använd ENDAST den statistik och de värdeetiketter som getts: räkna inte ut nya tal och hitta inte på etiketter för koder som saknar sådana.
+Om bakgrundsmaterialet innehåller den officiella frågeformuleringen för denna variabel, använd den för att beskriva vad som frågas. Bortse från bakgrundsmaterial som gäller andra variabler eller andra länder.
+
+STATISTIK:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[wrhpp (Were happy, how often past week)] rooli: likert
+Puuttuvia: 4 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1559. Havaitut koodit: 1–4 (4 luokkaa). Jakauma (koodi: lukumäärä, osuus): 1 = None or almost none of the time: 60 (3.8 %); 2 = Some of the time: 363 (23.3 %); 3 = Most of the time: 910 (58.4 %); 4 = All or almost all of the time: 226 (14.5 %). Keskiarvo: 2.84, keskihajonta: 0.71, mediaani: 3.00

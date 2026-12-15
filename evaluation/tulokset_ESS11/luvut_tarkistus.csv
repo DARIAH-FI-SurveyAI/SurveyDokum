@@ -1,0 +1,105 @@
+"token","arvo","des","luokka","id","ymparisto"
+"49.6",49.6,1,"tukematon","en_ei_rag_ajo1","der.
+    *   1 = Male (770 respondents, 49.6%)
+    *   2 = Female (793 respondents, 5"
+"50.4",50.4,1,"tukematon","en_ei_rag_ajo1","%)
+    *   2 = Female (793 respondents, 50.4%)
+*   **`brncntr` (Born in Country):** T"
+"94.9",94.9,1,"tukematon","en_ei_rag_ajo1","try.
+    *   1 = Yes (1479 respondents, 94.9%)
+    *   2 = No (84 respondents, 5.1%)
+"
+"49.6",49.6,1,"tukematon","en_ei_rag_ajo2","der.
+    *   1 = Male (770 respondents, 49.6%)
+    *   2 = Female (793 respondents, 5"
+"50.4",50.4,1,"tukematon","en_ei_rag_ajo2","%)
+    *   2 = Female (793 respondents, 50.4%)
+*   **`brncntr` (Born in Country):** T"
+"94.9",94.9,1,"tukematon","en_ei_rag_ajo2","try.
+    *   1 = Yes (1479 respondents, 94.9%)
+    *   2 = No (84 respondents, 5.1%)
+"
+"49.5",49.5,1,"tukematon","en_ei_rag_ajo3","e, 2 = Female. Distribution: Male (770, 49.5%), Female (793, 50.5%). (Missing Values:"
+"50.5",50.5,1,"tukematon","en_ei_rag_ajo3","bution: Male (770, 49.5%), Female (793, 50.5%). (Missing Values: 0)
+*   **`agea` (Age"
+"94.9",94.9,1,"tukematon","en_ei_rag_ajo3","= Yes, 2 = No. Distribution: Yes (1479, 94.9%), No (84, 5.4%). (Missing Values: 0)
+* "
+"68.7",68.7,1,"tukematon","en_ei_rag_ajo3","vtffi` has a high rate of missing data (68.7%). The variable `prtvtdat` has 100% miss"
+"94.9",94.9,1,"tukematon","en_rag_ajo1","in Country)
+    *   Distribution: 1479 (94.9%) – Yes; 84 (5.4%) – No.
+*   **Gender (g"
+"49.5",49.5,1,"tukematon","en_rag_ajo1","   2: Female
+    *   Distribution: 770 (49.5%) – Male; 793 (50.5%) – Female.
+*   **Ag"
+"50.5",50.5,1,"tukematon","en_rag_ajo1"," Distribution: 770 (49.5%) – Male; 793 (50.5%) – Female.
+*   **Age (agea):** Represen"
+"51.3",51.3,1,"tukematon","en_rag_ajo1","ot provided)
+    *   Distribution: 799 (51.3%) – Missing; 764 (49.0%) – Value 1; 794 "
+"49.5",49.5,1,"tukematon","fi_ei_rag_ajo1","ndr` (Gender):**
+    *   1 = Mies: 770 (49.5%)
+    *   2 = Nainen: 793 (50.5%)
+*   **"
+"50.5",50.5,1,"tukematon","fi_ei_rag_ajo1","s: 770 (49.5%)
+    *   2 = Nainen: 793 (50.5%)
+*   **`agea` (Age of respondent, calcu"
+"94.9",94.9,1,"tukematon","fi_ei_rag_ajo1","in country):**
+    *   1 = Kyllä: 1479 (94.9%)
+    *   2 = Ei: 84 (5.1%)
+*   **`vote`"
+"83.1",83.1,1,"tukematon","fi_ei_rag_ajo1","l election):**
+    *   1 = Kyllä: 1295 (83.1%)
+    *   2 = Ei: 200 (12.8%)
+    *   3 "
+"94.9",94.9,1,"tukematon","fi_ei_rag_ajo1_toisto","untry):** Suurin osa vastaajista (1479, 94.9%) oli syntynyt kyseisessä maassa. 84 vas"
+"49.2",49.2,1,"tukematon","fi_ei_rag_ajo1_toisto","ontoon tai suuntaukseen. 764 vastaajaa (49.2%) ilmoitti kuuluvan johonkin uskontoon t"
+"49.5",49.5,1,"tukematon","fi_ei_rag_ajo2","ndr` (Gender):**
+    *   1 (mies): 770 (49.5%)
+    *   2 (nainen): 793 (50.5%)
+*   **"
+"50.5",50.5,1,"tukematon","fi_ei_rag_ajo2","): 770 (49.5%)
+    *   2 (nainen): 793 (50.5%)
+*   **`agea` (Age of respondent, calcu"
+"94.9",94.9,1,"tukematon","fi_ei_rag_ajo2","in country):**
+    *   1 (kyllä): 1479 (94.9%)
+    *   2 (ei): 84 (5.1%)
+*   **`vote`"
+"83.1",83.1,1,"tukematon","fi_ei_rag_ajo2","l election):**
+    *   1 (kyllä): 1295 (83.1%)
+    *   2 (ei): 200 (12.8%)
+    *   3 "
+"50.6",50.6,1,"tukematon","fi_ei_rag_ajo3","s: 770 (49.4%)
+    *   2 = Nainen: 793 (50.6%)
+*   **`agea` (Ikä):**
+    *   Keskiarv"
+"94.8",94.8,1,"tukematon","fi_ei_rag_ajo3","nyt maassa):**
+    *   1 = Kyllä: 1479 (94.8%)
+    *   2 = Ei: 84 (5.2%)
+*   **`lngho"
+"49.5",49.5,1,"tukematon","fi_rag_ajo1","li):**
+    *   1 = Mies: 770 vastaajaa (49.5%)
+    *   2 = Nainen: 793 vastaajaa (50."
+"50.5",50.5,1,"tukematon","fi_rag_ajo1",".5%)
+    *   2 = Nainen: 793 vastaajaa (50.5%)
+*   **`rlgblg` (Uskonto/suuntaus):**
+ "
+"50.9",50.9,1,"tukematon","fi_rag_ajo1"," uskonnollinen suuntaus: 794 vastaajaa (50.9%)
+*   **`lnghom1` (Yleisimmin puhuttu ki"
+"94.9",94.9,1,"tukematon","fi_rag_ajo1","= Sama maa kuin kysely: 1479 vastaajaa (94.9%)
+    *   2 = Toinen maa: 84 vastaajaa ("
+"50.6",50.6,1,"tukematon","fi_rag_ajo2"," Mies: 770 (49.4%)
+    *   Nainen: 793 (50.6%)
+*   **Ikä (agea):**
+    *   Keskiarvo:"
+"94.8",94.8,1,"tukematon","fi_rag_ajo2","cntr):**
+    *   Syntynyt maassa: 1479 (94.8%)
+    *   Syntynyt muualla: 84 (5.2%)
+
+#"
+"49.5",49.5,1,"tukematon","fi_rag_ajo3","gndr` (Sukupuoli):**
+    *   Mies: 770 (49.5%)
+    *   Nainen: 793 (50.5%)
+*   **`age"
+"50.5",50.5,1,"tukematon","fi_rag_ajo3"," Mies: 770 (49.5%)
+    *   Nainen: 793 (50.5%)
+*   **`agea` (Ikä):**
+    *   Keskiarv"

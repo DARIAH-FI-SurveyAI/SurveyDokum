@@ -1,0 +1,1 @@
+Variabeln "stfdem" mäter respondenternas grad av belåtenhet med hur demokratin fungerar i landet. Svarsalternativen sträcker sig från "Extremt missnöjd" (kod 0) till "Extremt belåten" (kod 10), och fördelningen visar att den högsta andelen (26,7 %) svarat med kod 8. Av de totalt 1563 respondenterna saknades svar för 26 personer.

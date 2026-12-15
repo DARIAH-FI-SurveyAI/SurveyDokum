@@ -1,0 +1,1 @@
+Variabeln "enjlf" mäter hur ofta respondenterna har upplevt livsglädje under den senaste veckan. Svarsalternativen är "None or almost none of the time", "Some of the time", "Most of the time" och "All or almost all of the time", vilka fördelar sig med 3,7%, 22%, 52,1% respektive 22,2% bland de 1556 giltiga svaren. Sju fall saknar värden för denna variabel.

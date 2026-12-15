@@ -1,0 +1,69 @@
+## ESS-11 Survey Data Documentation
+
+This document provides an overview and description of the ESS-11 (European Social Survey, Round 11) dataset. The dataset contains responses from 1563 respondents.  It includes a range of demographic, attitudinal, and behavioral variables.
+
+### 1. Data Overview
+
+The ESS-11 dataset comprises 1563 individual respondent records. The dataset includes administrative variables (e.g., respondent ID, weights), demographic variables (e.g., country of birth, gender), and a variety of attitudinal and behavioral measures.  The dataset is designed for cross-national comparative analysis.
+
+### 2. Demographic Variables
+
+The following demographic variables are included in the dataset:
+
+*   **Country (cntry):**  Indicates the country of the respondent.  Specific country codes are available in the country documentation.
+*   **Year of Birth (yrbrn):**  The respondent’s year of birth.  Note that this variable has been subject to anonymization.
+*   **Gender (gndr):** Indicates the respondent’s gender.
+    *   1 = Male (770 respondents)
+    *   2 = Female (793 respondents)
+*   **Country of Birth (mocntr):** Indicates the country where the respondent was born.
+*   **Mother's Country of Birth (mbrncntc):** Indicates the country where the respondent's mother was born.
+*   **Father's Country of Birth (fbrncntc):** Indicates the country where the respondent's father was born.
+
+### 3. Likert-Type Variables
+
+The dataset includes several Likert-type variables measured on a scale of 0 to 10, where 0 typically represents a negative or low level of agreement/trust and 10 represents a positive or high level.  Means and distributions are provided below. Note that the interpretation of the scale may vary depending on the specific question.
+
+*   **Trust in Country's Parliament (trstprl):** Measures trust in the country's parliament.
+    *   Mean: 6.48
+    *   Distribution: 0 = 26, 1 = 19, 2 = 38, 3 = 81, 4 = 98, 5 = 152, 6 = 224, 7 = 345, 8 = 368, 9 = 171, 10 = 37
+*   **Trust in the Legal System (trstlgl):** Measures trust in the legal system.
+    *   Mean: 7.42
+    *   Distribution: 0 = 7, 1 = 7, 2 = 30, 3 = 42, 4 = 58, 5 = 95, 6 = 122, 7 = 255, 8 = 429, 9 = 409, 10 = 102
+*   **Trust in the Police (trstplc):** Measures trust in the police.
+    *   Mean: 8.27
+    *   Distribution: 0 = 4, 1 = 5, 2 = 10, 3 = 14, 4 = 27, 5 = 35, 6 = 66, 7 = 155, 8 = 385, 9 = 611, 10 = 250
+*   **Trust in Politicians (trstplt):** Measures trust in politicians.
+    *   Mean: 5.31
+    *   Distribution: 0 = 44, 1 = 38, 2 = 88, 3 = 126, 4 = 171, 5 = 264, 6 = 311, 7 = 348, 8 = 145, 9 = 23, 10 = 2
+*   **Trust in Political Parties (trstprt):** Measures trust in political parties.
+    *   Mean: 5.37
+    *   Distribution: 0 = 38, 1 = 37, 2 = 70, 3 = 127, 4 = 165, 5 = 297, 6 = 305, 7 = 324, 8 = 163, 9 = 24, 10 = 2
+*   **Trust in the European Parliament (trstep):** Measures trust in the European Parliament.
+    *   Mean: 5.77
+    *   Distribution: 0 = 39, 1 = 35, 2 = 55, 3 = 91, 4 = 124, 5 = 270, 6 = 247, 7 = 349, 8 = 233, 9 = 67, 10 = 12
+*   **Satisfaction with Life (stflife):** Measures overall life satisfaction.
+    *   Mean: 7.94
+    *   Distribution: 0 = 4, 1 = 1, 2 = 11, 3 = 23, 4 = 28, 5 = 70, 6 = 65, 7 = 212, 8 = 520, 9 = 472, 10 = 156
+*   **Satisfaction with the Economy (stfeco):** Measures satisfaction with the state of the economy.
+    *   Mean: 5.55
+    *   Distribution: 0 = 20, 1 = 26, 2 = 67, 3 = 141, 4 = 194, 5 = 216, 6 = 329, 7 = 339, 8 = 167, 9 = 39, 10 = 14
+*   **Satisfaction with the National Government (stfgov):** Measures satisfaction with the national government.
+    *   Mean: 4.82
+    *   Distribution: 0 = 89, 1 = 69, 2 = 144, 3 = 158, 4 = 173, 5 = 228, 6 = 224, 7 = 242, 8 = 159, 9 = 36, 10 = 9
+*   **Satisfaction with Democracy (stfdem):** Measures satisfaction with the way democracy works.
+    *   Mean: 6.78
+    *   Distribution: 0 = 10, 1 = 20, 2 = 31, 3 = 64, 4 = 78, 5 = 155, 6 = 190, 7 = 307, 8 = 411, 9 = 229, 10 = 42
+*   **How Often Felt Lonely (fltlnl):** Measures how often respondents felt lonely.
+    *   Mean: 1.27
+    *   Distribution: 1 = 1230, 2 = 268, 3 = 44, 4 = 20
+*   **How Often Enjoyed Life (enjlf):** Measures how often respondents enjoyed life.
+    *   Mean: 2.93
+    *   Distribution: 1 = 58, 2 = 342, 3 = 811, 4 = 345
+
+### 4. Data Quality Notes
+
+*   **Weights:** The dataset includes several weight variables (dweight, pspwght, pweight, anweight). These weights should be used appropriately in analyses to account for the survey design and ensure representativeness.  Consult the "Weighting ESS data (User guide)" for detailed instructions.
+*   **Missing Values:**  The dataset contains missing values for several variables.  The number of missing values for each variable is provided in the statistics section.  Researchers should carefully consider the implications of missing data in their analyses.
+*   **Anonymization:** The year of birth (yrbrn) variable has been subject to anonymization.
+*   **Ukraine Post-Stratification:** Post-stratification adjustment has been set to 1.00 for all cases in Ukraine. Refer to the country documentation for more information.
+*   **Variable Interpretation:**  Carefully review the variable descriptions and coding schemes in the ESS documentation to ensure accurate interpretation of the data.

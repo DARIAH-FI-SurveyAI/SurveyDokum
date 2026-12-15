@@ -1,0 +1,1 @@
+Muuttuja "stfeco" mittaa vastaajien tyytyväisyyttä kotimaansa talouden nykytilaan. Vastausvaihtoehdot ovat asteikolla "Äärimmäisen tyytymätön" (koodi 0) aina "Äärimmäisen tyytyväinen" (koodi 10). Voimassa olevista vastauksista suurin osa (21,2 %) vastasi koodilla 6 ja toiseksi yleisin vastaus oli koodi 7 (21,8 %). Aineistossa on 11 puuttuvaa arvoa.

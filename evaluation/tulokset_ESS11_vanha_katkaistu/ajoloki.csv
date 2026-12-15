@@ -1,0 +1,14 @@
+"id","kieli","ehto","ajo","siemen","lampotila","malli","kehote_merkkeja","konteksti_merkkeja","tokenit_sisaan","tokenit_ulos","sekuntia"
+"fi_ei_rag_ajo1","fi","ei_rag",1,2027,0.3,"gemma3:12b",10626,0,2051,1392,339
+"en_ei_rag_ajo1","en","ei_rag",1,2027,0.3,"gemma3:12b",10657,0,2051,1432,508
+"fi_rag_ajo1","fi","rag",1,2027,0.3,"gemma3:12b",48128,37420,5,1424,422
+"en_rag_ajo1","en","rag",1,2027,0.3,"gemma3:12b",48163,37420,5,1413,270
+"fi_ei_rag_ajo2","fi","ei_rag",2,2028,0.3,"gemma3:12b",10626,0,5,1418,277
+"en_ei_rag_ajo2","en","ei_rag",2,2028,0.3,"gemma3:12b",10657,0,5,1454,286
+"fi_rag_ajo2","fi","rag",2,2028,0.3,"gemma3:12b",48128,37420,5,1418,279
+"en_rag_ajo2","en","rag",2,2028,0.3,"gemma3:12b",48163,37420,5,1454,288
+"fi_ei_rag_ajo3","fi","ei_rag",3,2029,0.3,"gemma3:12b",10626,0,5,1212,241
+"en_ei_rag_ajo3","en","ei_rag",3,2029,0.3,"gemma3:12b",10657,0,5,1261,249
+"fi_rag_ajo3","fi","rag",3,2029,0.3,"gemma3:12b",48128,37420,5,1212,239
+"en_rag_ajo3","en","rag",3,2029,0.3,"gemma3:12b",48163,37420,5,1261,248
+"fi_ei_rag_ajo1_toisto","fi","ei_rag",1,2027,0.3,"gemma3:12b",10626,0,5,1424,278

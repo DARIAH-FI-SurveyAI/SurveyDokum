@@ -1,0 +1,1 @@
+Variabeln "pspwght" representerar en vikt efter stratifiering, inklusive designvikt, och används för att justera data vid analys, både inom och mellan länder. Den tar värden mellan 0.52 och 4.00, med en medelvärdesvärde på 1.00 och median på 0.88. Av de 1563 respondenterna saknar 0 värden för denna variabel.

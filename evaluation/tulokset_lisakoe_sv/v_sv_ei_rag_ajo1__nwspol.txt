@@ -1,0 +1,1 @@
+Variabeln *nwspol* mäter den tid, i minuter, som respondenterna spenderar på att läsa, titta eller lyssna på nyheter om politik och aktuella händelser. Variabeln är kontinuerlig och antar värden mellan 0 och 780 minuter, med ett medelvärde på 70.09 minuter och en median på 60.00 minuter. Det saknas värden för 4 av de totalt 1563 respondenterna.

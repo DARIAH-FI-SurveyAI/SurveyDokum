@@ -1,0 +1,296 @@
+## Survey Dataset Documentation
+
+This document provides an overview and description of the survey dataset. The dataset comprises responses from 1563 individuals. It includes 44 variables, encompassing identification, weights, demographic information, and responses to Likert-scale and other question types.
+
+### 1. Overview
+
+*   **Number of Respondents:** 1563
+*   **Number of Variables:** 44
+
+### 2. Demographic/Categorical Variables
+
+The following variables are categorical or demographic in nature. Distributions are provided below:
+
+*   **`gndr` (Gender):** This variable indicates the respondent's gender.
+    *   1 = Male (770 respondents, 49.6%)
+    *   2 = Female (793 respondents, 50.4%)
+*   **`brncntr` (Born in Country):** This variable indicates whether the respondent was born in the country.
+    *   1 = Yes (1479 respondents, 94.9%)
+    *   2 = No (84 respondents, 5.1%)
+*   **`rlgblg` (Belonging to Particular Religion or Denomination):** This variable indicates the respondent's religious affiliation.
+    *   1 = Yes (764 respondents, 49.0%)
+    *   2 = No (794 respondents, 51.0%)
+*   **`lnghom1` (Language Most Often Spoken at Home):** This variable indicates the language most frequently spoken at home.
+    *   ALB (Albanian) - 2 respondents (0.1%)
+    *   ARA (Arabic) - 5 respondents (0.3%)
+    *   CHI (Chinese) - 2 respondents (0.1%)
+    *   ENG (English) - 17 respondents (1.1%)
+    *   EST (Estonian) - 6 respondents (0.4%)
+    *   FIN (Finnish) - 1417 respondents (91.2%)
+    *   FRE (French) - 1 respondent (0.1%)
+    *   GER (German) - 1 respondent (0.1%)
+    *   PER (Persian) - 1 respondent (0.1%)
+    *   RUS (Russian) - 11 respondents (0.7%)
+    *   SOM (Somali) - 4 respondents (0.3%)
+    *   SWA (Swahili) - 2 respondents (0.1%)
+    *   SWE (Swedish) - 84 respondents (5.4%)
+
+### 3. Likert-Type Variables
+
+The following variables are measured on a Likert scale. Descriptive statistics (mean, standard deviation, median) are provided, along with the distribution of responses.
+
+*   **`trstprl` (Trust in Country's Parliament):** Scale 0-10. Mean: 6.48, SD: 2.10, Median: 7.00.
+    *   0 = 26
+    *   1 = 19
+    *   2 = 38
+    *   3 = 81
+    *   4 = 98
+    *   5 = 152
+    *   6 = 224
+    *   7 = 345
+    *   8 = 368
+    *   9 = 171
+    *   10 = 37
+*   **`trstlgl` (Trust in the Legal System):** Scale 0-10. Mean: 7.42, SD: 1.92, Median: 8.00.
+    *   0 = 7
+    *   1 = 7
+    *   2 = 30
+    *   3 = 42
+    *   4 = 58
+    *   5 = 95
+    *   6 = 122
+    *   7 = 255
+    *   8 = 429
+    *   9 = 409
+    *   10 = 102
+*   **`trstplc` (Trust in the Police):** Scale 0-10. Mean: 8.27, SD: 1.58, Median: 9.00.
+    *   0 = 4
+    *   1 = 5
+    *   2 = 10
+    *   3 = 14
+    *   4 = 27
+    *   5 = 35
+    *   6 = 66
+    *   7 = 155
+    *   8 = 385
+    *   9 = 611
+    *   10 = 250
+*   **`trstplt` (Trust in Politicians):** Scale 0-10. Mean: 5.31, SD: 2.03, Median: 6.00.
+    *   0 = 44
+    *   1 = 38
+    *   2 = 88
+    *   3 = 126
+    *   4 = 171
+    *   5 = 264
+    *   6 = 311
+    *   7 = 348
+    *   8 = 145
+    *   9 = 23
+    *   10 = 2
+*   **`trstprt` (Trust in Political Parties):** Scale 0-10. Mean: 5.37, SD: 1.99, Median: 6.00.
+    *   0 = 38
+    *   1 = 37
+    *   2 = 70
+    *   3 = 127
+    *   4 = 165
+    *   5 = 297
+    *   6 = 305
+    *   7 = 324
+    *   8 = 163
+    *   9 = 24
+    *   10 = 2
+*   **`trstep` (Trust in the European Parliament):** Scale 0-10. Mean: 5.77, SD: 2.10, Median: 6.00.
+    *   0 = 39
+    *   1 = 35
+    *   2 = 55
+    *   3 = 91
+    *   4 = 124
+    *   5 = 270
+    *   6 = 247
+    *   7 = 349
+    *   8 = 233
+    *   9 = 67
+    *   10 = 12
+*   **`trstun` (Trust in the United Nations):** Scale 0-10. Mean: 6.39, SD: 2.15, Median: 7.00.
+    *   0 = 29
+    *   1 = 29
+    *   2 = 41
+    *   3 = 55
+    *   4 = 94
+    *   5 = 213
+    *   6 = 193
+    *   7 = 327
+    *   8 = 343
+    *   9 = 161
+    *   10 = 35
+*   **`stflife` (How Satisfied with Life as a Whole):** Scale 0-10. Mean: 7.94, SD: 1.58, Median: 8.00.
+    *   0 = 4
+    *   1 = 1
+    *   2 = 11
+    *   3 = 23
+    *   4 = 28
+    *   5 = 70
+    *   6 = 65
+    *   7 = 212
+    *   8 = 520
+    *   9 = 472
+    *   10 = 156
+*   **`stfeco` (How Satisfied with Present State of Economy in Country):** Scale 0-10. Mean: 5.55, SD: 1.96, Median: 6.00.
+    *   0 = 20
+    *   1 = 26
+    *   2 = 67
+    *   3 = 141
+    *   4 = 194
+    *   5 = 216
+    *   6 = 329
+    *   7 = 339
+    *   8 = 167
+    *   9 = 39
+    *   10 = 14
+*   **`stfgov` (How Satisfied with the National Government):** Scale 0-10. Mean: 4.82, SD: 2.40, Median: 5.00.
+    *   0 = 89
+    *   1 = 69
+    *   2 = 144
+    *   3 = 158
+    *   4 = 173
+    *   5 = 228
+    *   6 = 224
+    *   7 = 242
+    *   8 = 159
+    *   9 = 36
+    *   10 = 9
+*   **`stfdem` (How Satisfied with the Way Democracy Works in Country):** Scale 0-10. Mean: 6.78, SD: 2.00, Median: 7.00.
+    *   0 = 10
+    *   1 = 20
+    *   2 = 31
+    *   3 = 64
+    *   4 = 78
+    *   5 = 155
+    *   6 = 190
+    *   7 = 307
+    *   8 = 411
+    *   9 = 229
+    *   10 = 42
+*   **`stfedu` (State of Education in Country Nowadays):** Scale 0-10. Mean: 7.25, SD: 1.75, Median: 8.00.
+    *   0 = 6
+    *   1 = 8
+    *   2 = 24
+    *   3 = 38
+    *   4 = 50
+    *   5 = 82
+    *   6 = 148
+    *   7 = 370
+    *   8 = 494
+    *   9 = 272
+    *   10 = 59
+*   **`stfhlth` (State of Health Services in Country Nowadays):** Scale 0-10. Mean: 6.37, SD: 2.03, Median: 7.00.
+    *   0 = 13
+    *   1 = 16
+    *   2 = 51
+    *   3 = 88
+    *   4 = 120
+    *   5 = 165
+    *   6 = 221
+    *   7 = 384
+    *   8 = 324
+    *   9 = 143
+    *   10 = 35
+*   **`fltdpr` (Felt Depressed, How Often Past Week):** Scale 1-4. Mean: 1.21, SD: 0.50, Median: 1.00.
+    *   1 = 1287
+    *   2 = 234
+    *   3 = 27
+    *   4 = 12
+*   **`flteeff` (Felt Everything Did as Effort, How Often Past Week):** Scale 1-4. Mean: 1.50, SD: 0.69, Median: 1.00.
+    *   1 = 932
+    *   2 = 507
+    *   3 = 87
+    *   4 = 31
+*   **`slprl` (Sleep Was Restless, How Often Past Week):** Scale 1-4. Mean: 1.73, SD: 0.75, Median: 2.00.
+    *   1 = 658
+    *   2 = 723
+    *   3 = 123
+    *   4 = 54
+*   **`wrhpp` (Were Happy, How Often Past Week):** Scale 1-4. Mean: 2.84, SD: 0.71, Median: 3.00.
+    *   1 = 60
+    *   2 = 363
+    *   3 = 910
+    *   4 = 226
+*   **`fltlnl` (Felt Lonely, How Often Past Week):** Scale 1-4. Mean: 1.27, SD: 0.57, Median: 1.00.
+    *   1 = 1230
+    *   2 = 268
+    *   3 = 44
+    *   4 = 20
+*   **`enjlf` (Enjoyed Life, How Often Past Week):** Scale 1-4. Mean: 2.93, SD: 0.77, Median: 3.00.
+    *   1 = 58
+    *   2 = 342
+    *   3 = 811
+    *   4 = 345
+*   **`fltsd` (Felt Sad, How Often Past Week):** Scale 1-4. Mean: 1.33, SD: 0.53, Median: 1.00.
+    *   1 = 1080
+    *   2 = 447
+    *   3 = 27
+    *   4 = 7
+*   **`cldgng` (Could Not Get Going, How Often Past Week):** Scale 1-4. Mean: 1.59, SD: 0.69, Median: 1.00.
+    *   1 = 792
+    *   2 = 636
+    *   3 = 96
+    *   4 = 30
+*   **`imsmetn` (Allow Many/Few Immigrants of Same Race/Ethnic Group):** Scale 1-4. Mean: 1.93, SD: 0.68, Median: 2.00.
+    *   1 = 410
+    *   2 = 842
+    *   3 = 277
+    *   4 = 10
+*   **`imdfetn` (Allow Many/Few Immigrants of Different Race/Ethnic Group):** Scale 1-4. Mean: 2.31, SD: 0.80, Median: 2.00.
+    *   1 = 250
+    *   2 = 644
+    *   3 = 572
+    *   4 = 74
+*   **`impcntr` (Allow Many/Few Immigrants from Poorer Countries):** Scale 1-4. Mean: 2.42, SD: 0.80, Median: 2.00.
+    *   1 = 203
+    *   2 = 578
+    *   3 = 652
+    *   4 = 99
+*   **`imbgeco` (Immigration Bad or Good for Country's Economy):** Scale 0-10. Mean: 6.46, SD: 2.12, Median: 7.00.
+    *   0 = 15
+    *   1 = 17
+    *   2 = 43
+    *   3 = 83
+    *   4 = 101
+    *   5 = 235
+    *   6 = 180
+    *   7 = 304
+    *   8 = 344
+    *   9 = 144
+    *   10 = 80
+*   **`imueclt` (Country's Cultural Life Undermined or Enriched by Immigrants):** Scale 0-10. Mean: 7.27, SD: 2.02, Median: 8.00.
+    *   0 = 11
+    *   1 = 12
+    *   2 = 25
+    *   3 = 37
+    *   4 = 44
+    *   5 = 165
+    *   6 = 145
+    *   7 = 289
+    *   8 = 390
+    *   9 = 257
+    *   10 = 181
+*   **`imwbcnt` (Immigrants Make Country Worse or Better Place to Live):** Scale 0-10. Mean: 6.05, SD: 2.10, Median: 6.00.
+    *   0 = 16
+    *   1 = 21
+    *   2 = 50
+    *   3 = 96
+    *   4 = 105
+    *   5 = 379
+    *   6 = 190
+    *   7 = 257
+    *   8 = 262
+    *   9 = 119
+    *   10 = 54
+
+### 4. Data Quality Notes
+
+*   **Missing Values:** The dataset exhibits varying degrees of missing data across variables.  The `idno` (Respondent's identification number) variable has no missing values.  Variables with the highest missingness include `rlgdnafi` (Religion or denomination belonging to at present, Finland) with 799 missing values, and `prtvtffi` (Party voted for in last national election, Finland) with 386 missing values.  The impact of these missing values should be considered during analysis.
+*   **Weight Variables:** The dataset includes several weight variables (`anweight`, `pspwght`). These variables are crucial for ensuring representativeness in analyses and should be utilized appropriately.
+*   **Variable `prtvtdat`:** This variable has 100% missing values and is therefore unusable.
+
+This documentation provides a foundation for understanding and utilizing the survey data. Further investigation of individual variables and potential relationships is encouraged.

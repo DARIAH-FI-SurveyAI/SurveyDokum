@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[stfedu (State of education in country nowadays)] rooli: likert
+Puuttuvia: 12 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1551. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = Extremely bad: 6 (0.4 %); 1 = 1: 8 (0.5 %); 2 = 2: 24 (1.5 %); 3 = 3: 38 (2.5 %); 4 = 4: 50 (3.2 %); 5 = 5: 82 (5.3 %); 6 = 6: 148 (9.5 %); 7 = 7: 370 (23.9 %); 8 = 8: 494 (31.9 %); 9 = 9: 272 (17.5 %); 10 = Extremely good: 59 (3.8 %). Keskiarvo: 7.25, keskihajonta: 1.75, mediaani: 8.00

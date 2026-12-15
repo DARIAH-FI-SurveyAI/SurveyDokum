@@ -1,0 +1,1 @@
+Variabeln "stfgov" mäter respondenternas grad av belåtenhet med den nationella regeringen. Svarsalternativen sträcker sig från "Extremt missnöjd" (kod 0) till "Extremt belåten" (kod 10), och fördelningen visar att flest respondenter anger värdena 5, 6, 7 och 4. Av de totalt 1563 respondenterna saknas svar för 32 personer.

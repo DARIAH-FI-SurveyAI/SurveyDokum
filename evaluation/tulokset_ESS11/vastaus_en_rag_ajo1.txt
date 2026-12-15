@@ -1,0 +1,107 @@
+## ESS-11 Survey Data Documentation
+
+This document provides an overview and description of the ESS-11 survey dataset. The ESS (European Social Survey) is a cross-national, repeated survey of European attitudes and beliefs. This documentation focuses on the variables available within the dataset.
+
+**1. Overview**
+
+The ESS-11 dataset contains responses from 1563 respondents. The dataset includes a range of variables encompassing demographic information, attitudes towards politics and social issues, trust in institutions, and subjective well-being.  The dataset includes administrative variables (identification, weights) and substantive variables covering a wide range of topics.
+
+**2. Demographic/Categorical Variables**
+
+The following are key demographic and categorical variables included in the dataset, along with their distributions:
+
+*   **Country of Birth (mbrncntc):** Indicates the country of birth of the respondent’s mother.
+    *   1: Yes (Born in Country)
+    *   2: No (Not Born in Country)
+    *   Distribution: 1479 (94.9%) – Yes; 84 (5.4%) – No.
+*   **Gender (gndr):** Indicates the respondent's gender.
+    *   1: Male
+    *   2: Female
+    *   Distribution: 770 (49.5%) – Male; 793 (50.5%) – Female.
+*   **Age (agea):** Represents the respondent's age in years.
+    *   Mean: 52.86 years
+    *   Standard Deviation: 19.31 years
+    *   Median: 54.00 years
+    *   Range: 15-89 years
+*   **Language Most Often Spoken at Home (lnghom1):** Indicates the language most frequently spoken at home.  A variety of languages are represented, with Finnish being the dominant language.
+    *   Finnish: 1417 (91.2%)
+    *   English: 17 (1.1%)
+    *   Albanian: 2 (0.1%)
+    *   Arabic: 5 (0.3%)
+    *   Chinese: 2 (0.1%)
+    *   Estonian: 6 (0.4%)
+    *   French: 1 (0.1%)
+    *   German: 1 (0.1%)
+    *   Persian: 1 (0.1%)
+    *   Russian: 11 (0.7%)
+    *   Somali: 4 (0.3%)
+    *   Swahili: 2 (0.1%)
+    *   Swedish: 84 (5.4%)
+*   **Religion or Denomination (rlgblg):** Indicates the religion or denomination to which the respondent belongs.
+    *   1:  (Value not provided)
+    *   2:  (Value not provided)
+    *   Distribution: 799 (51.3%) – Missing; 764 (49.0%) – Value 1; 794 (50.7%) – Value 2.
+
+**3. Likert-Type Variables**
+
+The dataset includes several Likert-type variables measured on a scale of 0 to 10, where 0 typically represents a negative extreme and 10 a positive extreme.  Means, standard deviations, and medians are provided below.
+
+*   **Trust in Country’s Parliament (trstprl):** Measures trust in the country’s parliament.
+    *   Mean: 6.48
+    *   Standard Deviation: 2.10
+    *   Median: 7.00
+*   **Trust in the Legal System (trstlgl):** Measures trust in the legal system.
+    *   Mean: 7.42
+    *   Standard Deviation: 1.92
+    *   Median: 8.00
+*   **Trust in the Police (trstplc):** Measures trust in the police.
+    *   Mean: 8.27
+    *   Standard Deviation: 1.58
+    *   Median: 9.00
+*   **Trust in Politicians (trstplt):** Measures trust in politicians.
+    *   Mean: 5.31
+    *   Standard Deviation: 2.03
+    *   Median: 6.00
+*   **Trust in Political Parties (trstprt):** Measures trust in political parties.
+    *   Mean: 5.37
+    *   Standard Deviation: 1.99
+    *   Median: 6.00
+*   **Trust in the European Parliament (trstep):** Measures trust in the European Parliament.
+    *   Mean: 5.77
+    *   Standard Deviation: 2.10
+    *   Median: 6.00
+*   **Satisfaction with Life (stflife):** Measures overall satisfaction with life.
+    *   Mean: 7.94
+    *   Standard Deviation: 1.58
+    *   Median: 8.00
+*   **Satisfaction with the Economy (stfeco):** Measures satisfaction with the state of the economy.
+    *   Mean: 5.55
+    *   Standard Deviation: 1.96
+    *   Median: 6.00
+*   **Satisfaction with the National Government (stfgov):** Measures satisfaction with the national government.
+    *   Mean: 4.82
+    *   Standard Deviation: 2.40
+    *   Median: 5.00
+*   **Satisfaction with Democracy (stfdem):** Measures satisfaction with the way democracy works.
+    *   Mean: 6.78
+    *   Standard Deviation: 2.00
+    *   Median: 7.00
+*   **Felt Lonely (fltlnl):** Measures how often respondents felt lonely in the past week.
+    *   Mean: 1.27
+    *   Standard Deviation: 0.57
+    *   Median: 1.00
+*   **Enjoyed Life (enjlf):** Measures how often respondents enjoyed life in the past week.
+    *   Mean: 2.93
+    *   Standard Deviation: 0.77
+    *   Median: 3.00
+
+**4. Data Quality Notes**
+
+*   **Missing Values:**  Several variables exhibit missing data.  The extent of missingness varies across variables, as indicated in the variable descriptions above. Researchers should carefully consider the implications of missing data for their analyses.
+*   **Weights:** The dataset includes several weighting variables (dweight, pspwght, pweight, anweight). These weights are designed to correct for sampling bias and should be used appropriately in analyses. Refer to the ESS documentation on weighting for detailed guidance.
+*   **Anonymization:** The year of birth variable (yrbrn) has been subject to anonymization.
+*   **Country-Specific Considerations:**  Specific country documentation may contain additional information regarding data collection and processing. Researchers are encouraged to consult the country-specific documentation for relevant details.
+
+
+
+This documentation provides a basic overview of the ESS-11 dataset.  For more detailed information, please refer to the official ESS documentation available from the European Social Survey website.

@@ -1,0 +1,1 @@
+Muuttuja `pspwght` on painotusmuuttuja, joka on laskettu yhdistämällä suunnittelupainoa ja jälkikerrostuspainoa. Se on numeerinen muuttuja, jonka keskiarvo on 1.00, keskihajonta 0.42 ja mediaani 0.88. Aineistossa on 0 puuttuvaa arvoa `pspwght`-muuttujalle, ja vastausvaihteluväli on 0.52–4.00.

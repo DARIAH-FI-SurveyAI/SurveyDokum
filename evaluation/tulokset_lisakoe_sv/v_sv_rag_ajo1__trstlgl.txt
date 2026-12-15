@@ -1,0 +1,1 @@
+Variabeln "trstlgl" mäter individens förtroende för rättssystemet på en skala från 0 till 10, där 0 betyder "inget förtroende alls" och 10 betyder "fullständigt förtroende". Svarsalternativen är heltal från 0 till 10, och fördelningen visar att flest respondenter anger 8 (27,6%) följt av 9 (26,3%) och 7 (16,4%). Det saknas värden för 7 av 1563 respondenter.

@@ -1,0 +1,45 @@
+Tässä on yhteenveto annetuista tiedoista, jaoteltuna selkeämmin:
+
+**I. Demografiset tiedot:**
+
+*   **gndr (Sukupuoli):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00.  (1 = mies, 2 = nainen).  Melkein yhtä paljon miehiä ja naisia.
+*   **agea (Ikä):** Keskiarvo 52.86, keskihajonta 19.31, mediaani 54.00.
+*   **brncntr (Syntynyt maassa):** Keskiarvo 1.05, keskihajonta 0.23, mediaani 1.00. (1 = kyllä, 2 = ei).  Suurin osa on syntynyt maassa.
+*   **hhmmb (Kotitalouden koko):** Keskiarvo 2.24, keskihajonta 1.29, mediaani 2.00.
+*   **rlgblg (Uskonto):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00. (1 = kyllä, 2 = ei).  Melkein yhtä paljon uskovaisia ja ei-uskovaisia.
+
+**II. Poliittiset mielipiteet ja käyttäytyminen:**
+
+*   **vote (Äänestys):** Keskiarvo 1.20, keskihajonta 0.47, mediaani 1.00. (1 = äänesti, 2 = ei äänestänyt, 3 = ei tiedä). Suurin osa äänesti.
+*   **prtvtffi (Äänestetty puoluetta Suomessa):** Keskiarvo 4.29, keskihajonta 3.43, mediaani 3.00.  Paljon puuttuvia tietoja.
+*   **prtvtdat (Äänestetty puoluetta Itävallassa):**  Ei tietoja (puuttuvia 1563).
+*   **lnghom1 (Kieli kotona):**  Suurin osa (91.2%) puhuu suomea kotona.
+
+**III. Maahanmuuttoon liittyvät mielipiteet:**
+
+*   **[imbgeco (Maahanmuutto talouteen)]:** Keskiarvo 2.42, keskihajonta 0.80, mediaani 2.00. Likert-asteikko.
+*   **[imueclt (Maahanmuutto kulttuuriin)]:** Keskiarvo 7.27, keskihajonta 2.02, mediaani 8.00. Likert-asteikko.
+*   **[imwbcnt (Maahanmuutto elämänlaatuun)]:** Keskiarvo 6.05, keskihajonta 2.10, mediaani 6.00. Likert-asteikko.
+
+**IV. Ilmastonmuutokseen liittyvät mielipiteet:**
+
+*   **ccnthum (Ilmastonmuutoksen syy):** Keskiarvo 3.65, keskihajonta 2.00, mediaani 4.00. Jatkuva muuttuja.
+*   **ccrdprs (Ilmastonmuutoksen vastuu):** Keskiarvo 6.82, keskihajonta 2.38, mediaani 7.00. Likert-asteikko.
+*   **wrclmch (Huoli ilmastonmuutoksesta):** Keskiarvo 3.23, keskihajonta 0.88, mediaani 3.00. Likert-asteikko.
+
+**V. Muut muuttujat:**
+
+*   **rlgdnafi (Uskonto):** Keskiarvo 1.59, keskihajonta 2.15, mediaani 1.00. Paljon puuttuvia tietoja.
+*   **nwspol (Uutisten seuraaminen):** Keskiarvo 70.09, keskihajonta 61.76, mediaani 60.00.
+
+**Huomioita:**
+
+*   **Puuttuvat tiedot:**  Monissa muuttujissa on merkittävä määrä puuttuvia tietoja, erityisesti `prtvtdat` (100% puuttuvia) ja `rlgdnafi` (79.9%). Tämä voi rajoittaa analyysien mahdollisuuksia.
+*   **Likert-asteikot:** Useimmat mielipiteitä mittaavat muuttujat ovat Likert-asteikkoja.
+*   **Kielikysymys:**  `lnghom1` kertoo paljon tutkittavien taustasta.
+*   **Ilmastonmuutoksen vastuu:**  Suurin osa vastaajista kokee jonkinasteista henkilökohtaista vastuuta ilmastonmuutoksen hillitsemisessä.
+*   **Maahanmuutto:** Vastaajat pitävät maahanmuuttoa pääosin positiivisena kulttuurin kannalta, mutta mielipiteet taloudellisen ja elämänlaadun suhteen ovat jakautuneempia.
+
+
+
+Jos sinulla on tarkempia kysymyksiä näistä tiedoista, kysy ihmeessä!

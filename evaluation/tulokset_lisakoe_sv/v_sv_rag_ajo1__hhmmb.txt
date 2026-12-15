@@ -1,0 +1,1 @@
+Variabeln "hhmmb" avser antalet personer som regelbundet bor i hushållet, inklusive barn. Svarsalternativen sträcker sig från 1 till 8, där de vanligaste svaren är 1 (31,1%) och 2 (40,4%). Totalt finns det 1563 giltiga svar och 0 saknade värden. Variabeln är toppkodad till 20 i vissa länder.

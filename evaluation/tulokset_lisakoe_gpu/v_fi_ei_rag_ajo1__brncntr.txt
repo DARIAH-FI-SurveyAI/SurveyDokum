@@ -1,0 +1,1 @@
+Muuttuja "Born in country" (Syntynyt maassa) kertoo, missä maassa vastaaja on syntynyt. Vastausvaihtoehdot ovat "Yes" (Kyllä, 1) ja "No" (Ei, 2). Vastaajista 94,6 % (1479 henkilöä) on vastannut syntyneensä kyseisessä maassa, kun taas 5,4 % (84 henkilöä) on vastannut kieltävästi. Muuttujalla ei ole puuttuvia arvoja.

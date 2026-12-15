@@ -1,0 +1,1 @@
+Variabeln "brncntr" (född i land) mäter respondentens födselsemål. Svarsalternativen är "Ja" (kod 1) och "Nej" (kod 2). Av de 1563 respondenterna som svarade på frågan, angav 1479 (94,6%) att de är födda i landet och 84 (5,4%) att de inte är det. Det finns inga saknade värden för denna variabel.

@@ -1,0 +1,2 @@
+Muuttuja "ccnthum" (Climate change caused by natural processes, human activity, or both) mittaa vastaajan käsitystä ilmastonmuutoksen syistä. Vastausvaihtoehdot on koodattu numeerisesti, ja aineistossa on selitteet vain osalle koodeista. Aineistossa on 12 puuttuvaa arvoa, ja muuttujan jakauma on jatkuva, keskiarvo 3.65, keskihajonta 2.00, mediaani 4.00 ja vaihteluväli 1.00–55.00.
+

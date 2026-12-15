@@ -1,0 +1,1 @@
+Muuttuja "wrhpp" mittaa vastaajan unen levottomuutta viime viikolla. Vastausvaihtoehdot ovat "None or almost none of the time", "Some of the time", "Most of the time" ja "All or almost all of the time". Aineistossa on 1559 voimassa olevaa vastausta, joista "Most of the time" -vaihtoehto on yleisin (58.4 %) ja "Some of the time" toiseksi yleisin (23.3 %). Puuttuvia arvoja on 4.

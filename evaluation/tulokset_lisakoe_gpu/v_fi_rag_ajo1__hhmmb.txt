@@ -1,0 +1,1 @@
+Muuttuja `hhmmb` mittaa kotitalouden jäsenten lukumäärää. Vastausvaihtoehdot ovat kokonaislukuja 1–8, joista havaittiin aineistossa kaikki. Kotitalouden jäsenten lukumäärän jakauma on epätasainen: yleisimmät vastaukset ovat 1 (31,1 %) ja 2 (40,4 %), kun taas harvinaisimmat ovat 7 (0,3 %) ja 8 (0,7 %). Muuttujalle on puuttuvia arvoja 0 kpl 1563 vastaajan aineistossa.

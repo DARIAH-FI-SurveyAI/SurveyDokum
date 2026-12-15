@@ -1,0 +1,1 @@
+Variabeln "trstplt" mäter individens förtroende för politiker på en skala från 0 till 10. Svarsalternativen sträcker sig från "0 - Inget förtroende alls" till "10 - Fullständigt förtroende", där varje heltal representerar en nivå på skalan. Av de 1560 giltiga svaren fördelades svaren ojämnt, med flest som angav värden mellan 6 och 8. Tre fall saknade svar på denna fråga.

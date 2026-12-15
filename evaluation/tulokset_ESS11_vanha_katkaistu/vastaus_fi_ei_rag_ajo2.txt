@@ -1,0 +1,40 @@
+Tässä on yhteenveto annetuista tiedoista, jaettuna selkeämpiin osioihin:
+
+**1. Demografiset tiedot:**
+
+*   **Agea (Ikä):** Keskiarvo 52.86, keskihajonta 19.31, mediaani 54.00. Ikä vaihtelee 15-89 vuotta.
+*   **Gndr (Sukupuoli):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00.  (1 = mies, 2 = nainen).  Miesten osuus on hieman suurempi (770/1563).
+*   **Brncntr (Syntymämaa):** Keskiarvo 1.05, keskihajonta 0.23, mediaani 1.00. (1 = syntynyt maassa, 2 = syntynyt muualla). Suurin osa on syntynyt maassa (1479/1563).
+*   **Hhmmb (Kotitalouden koko):** Keskiarvo 2.24, keskihajonta 1.29, mediaani 2.00. Kotitalouden koko vaihtelee 1-8 henkilöä.
+*   **Rlgblg (Uskonto):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00. (1 = kuuluu uskontoon, 2 = ei kuulu).  Suurin osa kuuluu uskontoon (764/1563).
+
+**2. Poliittiset mielipiteet ja käyttäytyminen:**
+
+*   **Vote (Äänestänyt viimeisimmät vaalit):** Keskiarvo 1.20, keskihajonta 0.47, mediaani 1.00. (1 = äänesti, 2 = ei äänestänyt, 3 = ei tiedä). Suurin osa äänesti (1295/1563).
+*   **Prtvtffi (Äänestetty puoluereaktiossa Suomessa):** Keskiarvo 4.29, keskihajonta 3.43, mediaani 3.00.  Suuri osa puuttuvia (386/1563).
+*   **Immigration (Maahanmuutto):**
+    *   **Okiarvo:** 2.42, keskihajonta: 0.80, mediaani: 2.00.  (Likert-asteikko, todennäköisesti kysymys maahanmuuton hyödyllisyydestä).
+    *   **Imueclt (Maahanmuuton vaikutus kulttuuriin):** Keskiarvo 7.27, keskihajonta: 2.02, mediaani: 8.00. (Likert-asteikko, todennäköisesti kysymys kulttuurin rikastumisesta/heikentämisestä).
+    *   **Imwbcnt (Maahanmuuton vaikutus elämänlaatuun):** Keskiarvo 6.05, keskihajonta: 2.10, mediaani: 6.00. (Likert-asteikko, todennäköisesti kysymys elämänlaadun parantamisesta/huonontamisesta).
+*   **Prtvtdat (Äänestetty puoluereaktiossa Itävallassa):**  Kaikki puuttuvia (1563/1563).
+
+**3. Ympäristöön liittyvät näkemykset:**
+
+*   **Ccnthum (Ilmastonmuutoksen syyt):** Keskiarvo 3.65, keskihajonta: 2.00, mediaani: 4.00. (Likert-asteikko, todennäköisesti kysymys ilmastonmuutoksen syistä).
+*   **Ccrdprs (Oma vastuu ilmastonmuutoksen hillitsemisessä):** Keskiarvo 6.82, keskihajonta: 2.38, mediaani: 7.00. (Likert-asteikko, todennäköisesti kysymys henkilökohtaisesta vastuusta).
+*   **Wrclmch (Huoli ilmastonmuutoksesta):** Keskiarvo 3.23, keskihajonta: 0.88, mediaani: 3.00. (Likert-asteikko, todennäköisesti kysymys huolesta).
+
+**4. Muut tiedot:**
+
+*   **Lnghom1 (Käytetyin kieli kotona):**  Suurin osa käyttää suomea (91.2%).
+*   **Rlgdnafi (Uskonto):** Suuri osa puuttuvia (799/1563).
+*   **Nwspol (Uutisten seuraaminen):** Keskiarvo 70.09 minuuttia, keskihajonta 61.76 minuuttia, mediaani 60.00 minuuttia.
+
+**Huomioitavaa:**
+
+*   **Puuttuvat tiedot:**  Joissakin muuttujissa on merkittävästi puuttuvia tietoja (esim. *Prtvtdat*, *Rlgdnafi*). Tämä voi rajoittaa analyysien tarkkuutta.
+*   **Likert-asteikot:** Useimmat muuttujat ovat Likert-asteikkoja, mikä tarkoittaa, että ne mittaavat mielipiteitä tai asenteita.
+*   **Kysymysten tulkinta:**  Kysymysten tarkka muotoilu ei ole tiedossa, joten tulkinnat ovat oletuksia.
+*   **Likert-asteikkojen koodaus:** Likert-asteikkojen koodaus (esim. 0-10) on tärkeää analyysissä.
+
+Jos sinulla on tarkempia kysymyksiä näistä tiedoista, kysy ihmeessä!

@@ -1,0 +1,1 @@
+Muuttuja "brncntr" (Born in country) mittaa vastaajan äidin syntymämaata. Kysymys kuuluu: "Was your mother born in [country]?" Vastausvaihtoehdot ovat "Yes" (koodi 1) ja "No" (koodi 2). Vastaajista 94,6 % (1479 henkilöä) on vastannut "Yes" ja 5,4 % (84 henkilöä) "No". Muuttujalla on 0 puuttuvaa arvoa.

@@ -1,0 +1,1 @@
+Muuttuja "stflife" mittaa vastaajien elämäntyytyväisyyttä. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "Äärimmäisen tyytymätön" ja 10 "Äärimmäisen tyytyväinen". Voimassa olevista vastauksista 33,3 % sijoittuu arvolle 8 ja 30,2 % arvolle 9. Muuttujalla on yksi puuttuva arvo (0,1 % vastaajista).

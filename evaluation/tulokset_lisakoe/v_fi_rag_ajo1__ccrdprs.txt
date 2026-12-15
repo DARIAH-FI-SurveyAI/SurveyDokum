@@ -1,0 +1,1 @@
+Muuttuja `ccrdprs` mittaa vastaajan kokemaa henkilökohtaista vastuuta ilmastonmuutoksen hillitsemiseksi. Vastausvaihtoehdot ovat Likert-asteikolla 0–10, jossa 0 tarkoittaa "Ei lainkaan" ja 10 "Hyvin paljon". Voimassa olevista vastauksista (1543) suurin osa (24,1 %) vastasi arvolla 8, ja keskiarvo on 6,82. Muuttujassa on 20 puuttuvaa arvoa.

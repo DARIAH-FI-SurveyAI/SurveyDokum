@@ -1,0 +1,1 @@
+Muuttuja "gndr" (Gender) kuvaa kuudennen henkilön sukupuolta kotitaloudessa. Vastausvaihtoehdot ovat "Male" (koodi 1) ja "Female" (koodi 2). Kotitalouden kuudennen henkilön sukupuolen jakauma on 49,3 % miehiä (770 vastaajaa) ja 50,7 % naisia (793 vastaajaa). Aineistossa ei ole puuttuvia arvoja tälle muuttujalle (0 / 1563).

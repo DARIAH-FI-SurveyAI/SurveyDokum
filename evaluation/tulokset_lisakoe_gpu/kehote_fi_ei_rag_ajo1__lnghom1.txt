@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[lnghom1 (Language most often spoken at home: first mentioned)] rooli: nominal
+Puuttuvia: 10 / 1563
+Kategorinen muuttuja (13 luokkaa). Voimassa olevia vastauksia: 1553. Jakauma (koodi: lukumäärä, osuus): ALB = Albanian: 2 (0.1 %); ARA = Arabic: 5 (0.3 %); CHI = Chinese: 2 (0.1 %); ENG = English: 17 (1.1 %); EST = Estonian: 6 (0.4 %); FIN = Finnish: 1417 (91.2 %); FRE = French: 1 (0.1 %); GER = German: 1 (0.1 %); PER = Persian: 1 (0.1 %); RUS = Russian: 11 (0.7 %); SOM = Somali: 4 (0.3 %); SWA = Swahili: 2 (0.1 %); SWE = Swedish: 84 (5.4 %)

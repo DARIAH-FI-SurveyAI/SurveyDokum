@@ -1,0 +1,1 @@
+Muuttuja "agea" (Age of respondent, calculated) mittaa vastaajan laskettua ikää. Vastausvaihtoehdot ovat jatkuvia numeerisia arvoja, ja jakauma on epäsymmetrinen, sillä mediaani (54.00) on keskiarvoa (52.86) suurempi. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajasta. Iän vaihteluväli aineistossa on 15.00–89.00 vuotta.

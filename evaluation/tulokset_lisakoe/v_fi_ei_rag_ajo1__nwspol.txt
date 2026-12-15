@@ -1,0 +1,1 @@
+Muuttuja `nwspol` mittaa henkilön politiikka- ja ajankohtaisuutisuutisten seuraamisen aikaa minuutteina. Vastausvaihtoehdot ovat jatkuvia, ja muuttujan arvo ilmaisee seurattujen minuuttien määrän välillä 0–780. Aineistossa on 4 puuttuvaa arvoa, ja muuttujan keskiarvo on 70.09 minuuttia, mediaani 60.00 minuuttia ja keskihajonta 61.76 minuuttia.

@@ -1,0 +1,1 @@
+Variabeln "imsmetn" mäter respondentens attityd till invandring av personer med samma ras eller etniska bakgrund som majoriteten i landet. Svarsalternativen är "Tillåt många att komma och bo här", "Tillåt några", "Tillåt få" och "Tillåt inga", där den största andelen (54,7%) svarat "Tillåt några".  24 fall saknar värde för denna variabel.

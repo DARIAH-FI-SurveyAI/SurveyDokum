@@ -1,0 +1,63 @@
+## Kyselyaineiston Dokumentaatio
+
+Tämä dokumentaatio kuvaa kyselyaineistoa, joka sisältää tietoja 1563 vastaajasta. Datan laatu on arvioitu alla.
+
+### 1. Datan Yleiskuvaus
+
+*   **Vastaajamäärä:** 1563
+*   **Muuttujat:** Aineisto sisältää 44 muuttujaa, joista osa on tunnistetietoja, painokertoimia ja Likert-asteikkoja sekä demografisia tietoja.
+
+### 2. Kategoristen/Demografisten Muuttujien Jakaumat
+
+Seuraavassa on esitetty joitakin keskeisiä demografisia muuttujia ja niiden jakaumat:
+
+*   **`gndr` (Sukupuoli):**
+    *   Mies: 770 (49.5%)
+    *   Nainen: 793 (50.5%)
+*   **`agea` (Ikä):**
+    *   Keskiarvo: 52.86 vuotta
+    *   Keskihajonta: 19.31 vuotta
+    *   Mediaani: 54.00 vuotta
+    *   Vaihteluväli: 15–89 vuotta
+*   **`rlgblg` (Uskonto):**
+    *   1 (Oma uskontokunta): 764 (49.0%)
+    *   2 (Ei kuulu mihinkään uskontokuntaan): 794 (51.0%)
+*   **`lnghom1` (Yleisimmin puhuttu kieli kotona):**
+    *   FIN (Suomi): 1417 (91.2%)
+    *   ENG (Englanti): 17 (1.1%)
+    *   ALB (Albania): 2 (0.1%)
+    *   ARA (Arabia): 5 (0.3%)
+    *   CHI (Kiina): 2 (0.1%)
+    *   EST (Viro): 6 (0.4%)
+    *   FRE (Ranska): 1 (0.1%)
+    *   GER (Saksa): 1 (0.1%)
+    *   PER (Persia): 1 (0.1%)
+    *   RUS (Venäjä): 11 (0.7%)
+    *   SOM (Somali): 4 (0.3%)
+    *   SWA (Swahili): 2 (0.1%)
+    *   SWE (Ruotsi): 84 (5.4%)
+
+### 3. Likert-tyyppisten Muuttujien Kuvaukset
+
+Likert-asteikot ovat yleensä 5-10 asteikkoisia, joissa vastaajat ilmoittavat mielipiteensä tai tunteensa. Seuraavassa on esimerkkejä keskeisistä Likert-asteikkojen jakaumista ja keskiarvoista:
+
+*   **`trstprl` (Luottamus parlamenttiin):**
+    *   Keskiarvo: 6.48
+    *   Mediaani: 7.00
+*   **`stflife` (Tyydytyksen tunne elämään):**
+    *   Keskiarvo: 7.94
+    *   Mediaani: 8.00
+*   **`stfgov` (Tyydytyksen tunne hallitukseen):**
+    *   Keskiarvo: 4.82
+    *   Mediaani: 5.00
+*   **`ccnthum` (Ilmastonmuutoksen syyt):**
+    *   Keskiarvo: 3.65
+    *   Mediaani: 4.00
+
+### 4. Datan Laatuarvio
+
+*   **Puuttuvat arvot:** Joillakin muuttujilla on merkittävä määrä puuttuvia arvoja. Esimerkiksi `prtvtffi` (Puolue, jolle äänestettiin viimeisissä vaaleissa, Suomi) -muuttujassa on 386 puuttuvaa arvoa (24.7%).  `trstep` (Luottamus Euroopan parlamenttiin) -muuttujassa on 41 puuttuvaa arvoa (2.6%).
+*   **Painokertoimet:** Aineistossa on käytetty useita painokertoimia (esim. `dweight`, `pspwght`, `anweight`). Painokertoimien käyttö on tärkeää analyysissä, jotta tulokset ovat edustavia.
+*   **Huomioita:**  On tärkeää huomioida, että joillakin muuttujilla on erityisiä huomioita, jotka on mainittu muuttujien kuvauksissa (esim. anonyymisointi).
+
+**Yleisesti ottaen datan laatu on kohtuullinen, mutta puuttuvien arvojen määrä joillakin muuttujilla voi vaikuttaa analyysien tuloksiin. Painokertoimien asianmukainen käyttö on välttämätöntä edustavien tulosten saavuttamiseksi.**

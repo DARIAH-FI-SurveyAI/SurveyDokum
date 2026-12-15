@@ -1,0 +1,1 @@
+Muuttuja "anweight" (Analysis weight) on painotusmuuttuja, jota käytetään analyyseissä. Se on numeerinen muuttuja, jonka arvoilla on kaksi desimaalia. Muuttujan jakauma on epäsymmetrinen, keskiarvo on 0.30, keskihajonta 0.13, mediaani 0.27 ja vaihteluväli 0.16–1.21. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajasta.

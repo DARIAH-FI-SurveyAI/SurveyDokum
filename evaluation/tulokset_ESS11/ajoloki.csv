@@ -1,0 +1,14 @@
+"id","kieli","ehto","ajo","siemen","lampotila","malli","kehote_merkkeja","konteksti_merkkeja","tokenit_sisaan","tokenit_ulos","sekuntia"
+"fi_ei_rag_ajo1","fi","ei_rag",1,2027,0.3,"gemma3-12b-16k",10626,0,5827,2608,890
+"en_ei_rag_ajo1","en","ei_rag",1,2027,0.3,"gemma3-12b-16k",10657,0,5732,2681,885
+"fi_rag_ajo1","fi","rag",1,2027,0.3,"gemma3-12b-16k",48128,37420,14170,1052,883
+"en_rag_ajo1","en","rag",1,2027,0.3,"gemma3-12b-16k",48163,37420,14064,1636,993
+"fi_ei_rag_ajo2","fi","ei_rag",2,2028,0.3,"gemma3-12b-16k",10626,0,5,2271,527
+"en_ei_rag_ajo2","en","ei_rag",2,2028,0.3,"gemma3-12b-16k",10657,0,5,4297,984
+"fi_rag_ajo2","fi","rag",2,2028,0.3,"gemma3-12b-16k",48128,37420,5,1255,329
+"en_rag_ajo2","en","rag",2,2028,0.3,"gemma3-12b-16k",48163,37420,5,1966,515
+"fi_ei_rag_ajo3","fi","ei_rag",3,2029,0.3,"gemma3-12b-16k",10626,0,5827,2703,825
+"en_ei_rag_ajo3","en","ei_rag",3,2029,0.3,"gemma3-12b-16k",10657,0,5,2898,648
+"fi_rag_ajo3","fi","rag",3,2029,0.3,"gemma3-12b-16k",48128,37420,5,1193,312
+"en_rag_ajo3","en","rag",3,2029,0.3,"gemma3-12b-16k",48163,37420,5,1127,293
+"fi_ei_rag_ajo1_toisto","fi","ei_rag",1,2027,0.3,"gemma3-12b-16k",10626,0,5,2327,592

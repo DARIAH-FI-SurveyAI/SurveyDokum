@@ -1,0 +1,45 @@
+muuttuja,klusteri,odotettu_rooli,testaa
+idno,tunniste,id,tunnistemuuttuja: ei tilastoja
+anweight,paino,weight,painomuuttuja
+pspwght,paino,weight,painomuuttuja
+trstprl,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstlgl,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstplc,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstplt,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstprt,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstep,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+trstun,luottamus instituutioihin,likert,0-10 asteikko; saman mittarin kohta (7 kpl)
+stflife,tyytyväisyys,likert,0-10 asteikko
+stfeco,tyytyväisyys,likert,0-10 asteikko
+stfgov,tyytyväisyys,likert,0-10 asteikko
+stfdem,tyytyväisyys,likert,0-10 asteikko
+stfedu,tyytyväisyys,likert,0-10 asteikko
+stfhlth,tyytyväisyys,likert,0-10 asteikko
+fltdpr,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+flteeff,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+slprl,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+wrhpp,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+fltlnl,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+enjlf,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+fltsd,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+cldgng,hyvinvointi (CES-D 8),likert,4-portainen; saman mittarin kohta (8 kpl)
+imsmetn,maahanmuutto,likert,4-portainen
+imdfetn,maahanmuutto,likert,4-portainen
+impcntr,maahanmuutto,likert,4-portainen
+imbgeco,maahanmuutto,likert,0-10 asteikko
+imueclt,maahanmuutto,likert,0-10 asteikko
+imwbcnt,maahanmuutto,likert,0-10 asteikko
+ccnthum,ilmasto,likert,koodi 55 asteikon ulkopuolella (tarkista labelit)
+ccrdprs,ilmasto,likert,0-10; posterin käännösesimerkin kohta
+wrclmch,ilmasto,likert,5-portainen
+gndr,taustat,nominal,kaksiluokkainen
+agea,taustat,continuous,ikä vuosina
+vote,taustat,nominal,kolme luokkaa
+rlgblg,taustat,nominal,kaksiluokkainen
+brncntr,taustat,nominal,kaksiluokkainen
+hhmmb,taustat,continuous,kotitalouden koko
+prtvtffi,paikallinen luokitus,nominal,Suomen puoluelista (maakohtainen)
+lnghom1,paikallinen luokitus,nominal,merkkijonokoodit (kielikoodit)
+rlgdnafi,paikallinen luokitus,nominal,suomalaiset uskontokunnat; arvo vain osalla
+nwspol,vino jakauma,continuous,minuutteja; vino jakauma
+prtvtdat,reunatapaus,nominal,toisen maan muuttuja; kaikki arvot puuttuvat Suomessa

@@ -1,0 +1,1 @@
+Muuttuja "nwspol" mittaa yksilön päivittäistä aikaa, joka kuluu uutisten (politiikka ja ajankohtaiset asiat) seuraamiseen katsomalla, lukemalla tai kuuntelemalla minuutteina. Vastausvaihtoehdot ovat jatkuvia, ja ne ilmaisevat ajan minuutteina, jolloin vaihteluväli on 0–780 minuuttia. Aineistossa on neljä puuttuvaa arvoa (4/1563).

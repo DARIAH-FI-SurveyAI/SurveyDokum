@@ -1,0 +1,1 @@
+Muuttuja `pspwght` on painotusmuuttuja, joka sisältää suunnittelupainon ja on korjattu jälkikerrostuksella. Se on numeerinen muuttuja, jonka desimaalipiste on kahdessa desimaalissa. Muuttujan keskiarvo on 1.00, keskihajonta 0.42, mediaani 0.88 ja vaihteluväli 0.52–4.00. Aineistossa on 0 puuttuvaa arvoa `pspwght`-muuttujalle.

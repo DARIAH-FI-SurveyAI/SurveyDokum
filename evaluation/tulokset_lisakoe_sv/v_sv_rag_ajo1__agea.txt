@@ -1,0 +1,1 @@
+Variabeln "agea" mäter respondentens ålder, beräknad. Åldern är registrerad som en kontinuerlig variabel med ett värdeintervall mellan 15 och 89 år. Medelåldern är 52.86 år, medianen är 54.00 år och standardavvikelsen är 19.31 år; det saknas värden för 0 individer av totalt 1563 svarande.

@@ -1,0 +1,14 @@
+"id","kieli","ehto","ajo","toisto","sanoja","lukuja","yhteenveto","johdettu","konteksti","tukematon","osuus_tukematon"
+"en_ei_rag_ajo1","en","ei_rag",1,FALSE,460,42,42,0,0,0,0
+"en_ei_rag_ajo2","en","ei_rag",2,FALSE,399,63,63,0,0,0,0
+"en_ei_rag_ajo3","en","ei_rag",3,FALSE,329,58,56,1,0,1,0.0172413793103448
+"en_rag_ajo1","en","rag",1,FALSE,399,77,77,0,0,0,0
+"en_rag_ajo2","en","rag",2,FALSE,399,63,63,0,0,0,0
+"en_rag_ajo3","en","rag",3,FALSE,329,58,56,1,0,1,0.0172413793103448
+"fi_ei_rag_ajo1","fi","ei_rag",1,FALSE,421,46,45,1,0,0,0
+"fi_ei_rag_ajo1_toisto","fi","ei_rag",1,TRUE,455,48,48,0,0,0,0
+"fi_ei_rag_ajo2","fi","ei_rag",2,FALSE,353,76,76,0,0,0,0
+"fi_ei_rag_ajo3","fi","ei_rag",3,FALSE,319,52,52,0,0,0,0
+"fi_rag_ajo1","fi","rag",1,FALSE,455,48,48,0,0,0,0
+"fi_rag_ajo2","fi","rag",2,FALSE,353,76,76,0,0,0,0
+"fi_rag_ajo3","fi","rag",3,FALSE,319,52,52,0,0,0,0

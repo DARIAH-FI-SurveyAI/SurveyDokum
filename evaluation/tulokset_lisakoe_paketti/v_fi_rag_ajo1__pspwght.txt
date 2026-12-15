@@ -1,0 +1,1 @@
+Muuttuja "pspwght (Post-stratification weight including design weight)" on jatkuva numeerinen arvo, joka edustaa painokertointa. Se on käytetty painotusarvo, joka sisältää sekä peruspainon että jälkikorjauspainon. Muuttujan arvot vaihtelevat välillä 0.52–4.00, ja sen keskiarvo on 1.00, mediaani 0.88 ja keskihajonta 0.42. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajan kohdalla.

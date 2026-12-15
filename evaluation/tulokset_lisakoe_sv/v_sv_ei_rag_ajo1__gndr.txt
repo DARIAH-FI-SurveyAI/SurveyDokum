@@ -1,0 +1,1 @@
+Variabeln "gndr" (Gender) mäter respondentens kön. Svarsalternativen är 1 = Man och 2 = Kvinna, där 49,3% av respondenterna (770 individer) identifierat sig som man och 50,7% (793 individer) som kvinna. Det finns inga saknade värden för denna variabel.

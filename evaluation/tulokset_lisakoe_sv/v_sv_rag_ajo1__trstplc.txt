@@ -1,0 +1,1 @@
+Variabeln "trstplc" mäter respondentens förtroende för polisen på en skala från 0 till 10, där 0 betyder "inget förtroende alls" och 10 betyder "fullständigt förtroende". Svarsalternativen fördelar sig så att flest (39,1 %) anger 9, följt av 10 (16,0 %) och 8 (24,6 %). Ett saknat värde identifierades i datasetet.

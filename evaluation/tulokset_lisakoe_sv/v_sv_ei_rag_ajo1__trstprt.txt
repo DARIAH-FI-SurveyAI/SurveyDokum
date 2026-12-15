@@ -1,0 +1,1 @@
+Variabeln "trstprt" mäter respondentens förtroende för politiska partier. Svarsalternativen är en Likert-skala från 0 till 10, där 0 representerar "inget förtroende alls" och 10 representerar "fullständigt förtroende". Fördelningen av svaren visar att flertalet (19,7% och 20,9%) svarat 6 respektive 7, medan 2,4% svarat 0 och 1,5% svarat 9. Det finns 11 saknade värden.

@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[imdfetn (Allow many/few immigrants of different race/ethnic group from majority)] rooli: likert
+Puuttuvia: 23 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1540. Havaitut koodit: 1–4 (4 luokkaa). Jakauma (koodi: lukumäärä, osuus): 1 = Allow many to come and live here: 250 (16.2 %); 2 = Allow some: 644 (41.8 %); 3 = Allow a few: 572 (37.1 %); 4 = Allow none: 74 (4.8 %). Keskiarvo: 2.31, keskihajonta: 0.80, mediaani: 2.00

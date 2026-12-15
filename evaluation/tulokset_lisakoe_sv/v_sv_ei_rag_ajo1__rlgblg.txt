@@ -1,0 +1,1 @@
+Variabeln "rlgblg" undersöker respondentens tillhörighet till en specifik religion eller samfund. Svarsalternativen är "Ja" (kod 1) och "Nej" (kod 2), där 49% av respondenterna (764 individer) svarat "Ja" och 51% (794 individer) svarat "Nej".  Fem observationer saknar svar på denna fråga.

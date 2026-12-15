@@ -1,0 +1,1 @@
+Muuttuja "ccrdprs" mittaa vastaajien kokemaa henkilökohtaista vastuuta ilmastonmuutoksen hillitsemiseksi. Vastausvaihtoehdot asteikolla 0–10 vaihtelevat "Ei lainkaan" (0) ja "Suuri sietokyky" (10) välillä. Voimassa olevista vastauksista (1543) suurin osuus edustaa arvoa 8 (24.1 %) ja seuraavaksi yleisin on arvo 7 (19.4 %). Aineistossa on 20 puuttuvaa arvoa.

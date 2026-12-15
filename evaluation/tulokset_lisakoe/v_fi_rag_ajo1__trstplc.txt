@@ -1,0 +1,1 @@
+Muuttuja "trstplc" mittaa vastaajien luottamusta poliisiin asteikolla 0–10. Vastausvaihtoehdot ovat kokonaislukuja 0–10, joista 0 tarkoittaa täysin puuttuvaa luottamusta ja 10 täydellistä luottamusta. Vastaajista 39,1 % antoi vastaukseksi 9, ja 24,6 % vastasi 8. Muuttujassa on yksi puuttuva arvo 1563:sta.

@@ -1,0 +1,1 @@
+Muuttuja `lnghom1 (Language most often spoken at home: first mentioned)` kuvaa vastaajien ensisijaisesti kotona puhuttua kieltä. Vastausvaihtoehtoina on 13 eri kieltä, joista yleisimmät ovat suomi (91,2 %) ja ruotsi (5,4 %). Muuttujassa on 10 puuttuvaa arvoa, eli 10 vastaajaa ei antanut tietoa ensisijaisesti kotona puhutusta kielestä.

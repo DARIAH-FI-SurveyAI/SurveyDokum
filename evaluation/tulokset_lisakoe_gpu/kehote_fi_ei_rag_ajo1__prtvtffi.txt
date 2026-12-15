@@ -1,0 +1,15 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[prtvtffi (Party voted for in last national election, Finland)] rooli: nominal
+Puuttuvia: 386 / 1563
+Kategorinen muuttuja (16 luokkaa). Voimassa olevia vastauksia: 1177. Jakauma (koodi: lukumäärä, osuus): 1 = Social Democratic Party: 293 (24.9 %); 2 = The Centre Party: 106 (9 %); 3 = The National Coalition Party: 257 (21.8 %); 4 = The Swedish People's Party (SPP): 58 (4.9 %); 5 = Christian Democrats: 56 (4.8 %); 6 = Green League: 117 (9.9 %); 7 = Left Alliance: 73 (6.2 %); 8 = True Finns: 176 (15 %); 9 = The Liberal Party - Freedom to
+Choose: 11 (0.9 %); 10 = Pirate Party: 2 (0.2 %); 11 = Animal Justice Party: 1 (0.1 %); 16 = Movement Now: 14 (1.2 %); 20 = Power Belongs to the People: 1 (0.1 %); 21 = Freedom Alliance: 7 (0.6 %); 23 = För Åland: 1 (0.1 %); 24 = Other: 4 (0.3 %)

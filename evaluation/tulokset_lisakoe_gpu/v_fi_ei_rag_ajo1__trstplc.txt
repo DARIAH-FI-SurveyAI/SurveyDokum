@@ -1,0 +1,1 @@
+Muuttuja "trstplc" (Trust in the police) mittaa vastaajien luottamusta poliisiin Likert-asteikolla. Vastausvaihtoehdot ovat 0–10, joista 0 tarkoittaa "ei luottamusta ollenkaan" ja 10 "täydellistä luottamusta". Vastaajista 39,1 % vastasi koodilla 9, 24,6 % koodilla 8 ja 16 % koodilla 10. Muuttujassa on yksi puuttuva arvo.

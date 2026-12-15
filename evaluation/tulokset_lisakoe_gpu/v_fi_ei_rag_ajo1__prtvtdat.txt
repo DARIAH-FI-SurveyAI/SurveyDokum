@@ -1,0 +1,2 @@
+Muuttuja "prtvtdat (Party voted for in last national election, Austria)" mittaa äänestäjän äänestyskäyttäytymistä viimeisimmissä kansallisvaaleissa Itävallassa. Muuttujan vastausvaihtoehdot ja jakauma eivät ole saatavilla, eikä muuttujan tyyppiä ole määritetty. Kaikilla vastaajilla (1563) on puuttuva arvo tälle muuttujalle.
+

@@ -1,0 +1,1 @@
+Muuttuja "agea" (vastaajan ikä, laskettu) kuvaa vastaajan ikää vuosina. Se on jatkuva muuttuja, jonka arvoalue aineistossa on 15–89 vuotta. Vastaajien keskimääräinen ikä on 52.86 vuotta, mediaani 54.00 vuotta, ja hajonta on 19.31 vuotta. Aineistossa ei ole puuttuvia arvoja tälle muuttujalle (0 / 1563).

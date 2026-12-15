@@ -1,0 +1,1 @@
+Muuttuja `stfhlth` mittaa vastaajien kokonaisarviota terveydenhuoltopalveluiden nykytilasta. Vastausvaihtoehdot ovat asteikolla "Extremely bad" (koodi 0) ja "Extremely good" (koodi 10), ja välissä numeeriset koodit 1–9. Voimassa olevista vastauksista 7 % arvioi terveydenhuoltopalveluiden tilan koodilla 7 ja 21 % koodilla 8. Puuttuvia vastauksia on 3 kappaletta.

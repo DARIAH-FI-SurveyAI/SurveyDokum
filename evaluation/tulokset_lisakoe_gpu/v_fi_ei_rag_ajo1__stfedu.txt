@@ -1,0 +1,1 @@
+Muuttuja "stfedu" (State of education in country nowadays) mittaa vastaajien kokemusta maan nykyisestä koulutustilanteesta Likert-asteikolla. Vastausvaihtoehdot ovat 0 (Erittäin huono) - 10 (Erittäin hyvä). Voimassa olevista vastauksista suurin osa (31.9 %) arvioi koulutustilanteen koodilla 8, ja keskiarvo on 7.25. Aineistossa on 12 puuttuvaa arvoa.

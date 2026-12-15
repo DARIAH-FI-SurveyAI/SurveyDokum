@@ -1,0 +1,83 @@
+## Kyselyaineiston Dokumentaatio
+
+Tämä dokumentaatio kuvaa kyselyaineistoa, joka sisältää 1563 vastaajan tiedot. Aineisto koostuu 44 muuttujasta, joista osa on tunnistetietoja, osa painotettuja arvoja ja suurin osa vastaajien antamia vastauksia kysymyksiin.
+
+### 1. Datan Yleiskuvaus
+
+*   **Vastaajamäärä:** 1563
+*   **Muuttujien määrä:** 44
+*   **Tunnistemuuttuja:** `idno` (Respondent's identification number) - ei sisällä tilastotietoja.
+*   **Painotetut muuttujat:** `anweight`, `pspwght` - tarkoitettu analyysiin.
+*   **Muut muuttujat:** Sisältävät demografisia tietoja, luottamusta instituutioihin sekä elämäntyytyväisyyttä ja mielenterveyttä koskevia kysymyksiä.
+
+### 2. Kategoriset/Demografiset Muuttujat
+
+Seuraavassa on esitetty keskeisten kategoristen ja demografisten muuttujien jakaumat:
+
+*   **`gndr` (Gender):**
+    *   1 (mies): 770 (49.5%)
+    *   2 (nainen): 793 (50.5%)
+*   **`agea` (Age of respondent, calculated):** Keskiarvo 52.86, keskihajonta 19.31, mediaani 54.00, vaihteluväli 15.00–89.00.
+*   **`brncntr` (Born in country):**
+    *   1 (kyllä): 1479 (94.9%)
+    *   2 (ei): 84 (5.1%)
+*   **`vote` (Voted last national election):**
+    *   1 (kyllä): 1295 (83.1%)
+    *   2 (ei): 200 (12.8%)
+    *   3 (ei tietoa): 52 (3.3%)
+*   **`rlgblg` (Belonging to particular religion or denomination):**
+    *   1 (kyllä): 764 (49.0%)
+    *   2 (ei): 794 (51.0%)
+*   **`lnghom1` (Language most often spoken at home: first mentioned):**
+    *   ALB (2, 0.1%)
+    *   ARA (5, 0.3%)
+    *   CHI (2, 0.1%)
+    *   ENG (17, 1.1%)
+    *   EST (6, 0.4%)
+    *   FIN (1417, 91.2%)
+    *   FRE (1, 0.1%)
+    *   GER (1, 0.1%)
+    *   PER (1, 0.1%)
+    *   RUS (11, 0.7%)
+    *   SOM (4, 0.3%)
+    *   SWA (2, 0.1%)
+    *   SWE (84, 5.4%)
+
+### 3. Likert-tyyppiset Muuttujat
+
+Likert-asteikkoiset muuttujat on mitattu asteikolla 0-10. Seuraavassa on esitetty keskeisten Likert-asteikkoisten muuttujien keskiarvot, keskihajonnat ja mediaanit:
+
+*   **`trstprl` (Trust in country's parliament):** Keskiarvo 6.48, keskihajonta 2.10, mediaani 7.00.
+*   **`trstlgl` (Trust in the legal system):** Keskiarvo 7.42, keskihajonta 1.92, mediaani 8.00.
+*   **`trstplc` (Trust in the police):** Keskiarvo 8.27, keskihajonta 1.58, mediaani 9.00.
+*   **`trstplt` (Trust in politicians):** Keskiarvo 5.31, keskihajonta 2.03, mediaani 6.00.
+*   **`trstprt` (Trust in political parties):** Keskiarvo 5.37, keskihajonta 1.99, mediaani 6.00.
+*   **`trstep` (Trust in the European Parliament):** Keskiarvo 5.77, keskihajonta 2.10, mediaani 6.00.
+*   **`trstun` (Trust in the United Nations):** Keskiarvo 6.39, keskihajonta 2.15, mediaani 7.00.
+*   **`stflife` (How satisfied with life as a whole):** Keskiarvo 7.94, keskihajonta 1.58, mediaani 8.00.
+*   **`stfeco` (How satisfied with present state of economy in country):** Keskiarvo 5.55, keskihajonta 1.96, mediaani 6.00.
+*   **`stfgov` (How satisfied with the national government):** Keskiarvo 4.82, keskihajonta 2.40, mediaani 5.00.
+*   **`stfdem` (How satisfied with the way democracy works in country):** Keskiarvo 6.78, keskihajonta 2.00, mediaani 7.00.
+*   **`stfedu` (State of education in country nowadays):** Keskiarvo 7.25, keskihajonta 1.75, mediaani 8.00.
+*   **`stfhlth` (State of health services in country nowadays):** Keskiarvo 6.37, keskihajonta 2.03, mediaani 7.00.
+*   **`fltdpr` (Felt depressed, how often past week):** Keskiarvo 1.21, keskihajonta 0.50, mediaani 1.00.
+*   **`flteeff` (Felt everything did as effort, how often past week):** Keskiarvo 1.50, keskihajonta 0.69, mediaani 1.00.
+*   **`slprl` (Sleep was restless, how often past week):** Keskiarvo 1.73, keskihajonta 0.75, mediaani 2.00.
+*   **`wrhpp` (Were happy, how often past week):** Keskiarvo 2.84, keskihajonta 0.71, mediaani 3.00.
+*   **`fltlnl` (Felt lonely, how often past week):** Keskiarvo 1.27, keskihajonta 0.57, mediaani 1.00.
+*   **`enjlf` (Enjoyed life, how often past week):** Keskiarvo 2.93, keskihajonta 0.77, mediaani 3.00.
+*   **`fltsd` (Felt sad, how often past week):** Keskiarvo 1.33, keskihajonta 0.53, mediaani 1.00.
+*   **`cldgng` (Could not get going, how often past week):** Keskiarvo 1.59, keskihajonta 0.69, mediaani 1.00.
+*   **`ccrdprs` (To what extent feel personal responsibility to reduce climate change):** Keskiarvo 6.82, keskihajonta 2.38, mediaani 7.00.
+*   **`wrclmch` (How worried about climate change):** Keskiarvo 3.23, keskihajonta 0.88, mediaani 3.00.
+
+### 4. Datan Laatu
+
+Aineiston laatu on pääosin hyvä, mutta joitakin huomioita on tehtävä:
+
+*   **Puuttuvat arvot:** Joillakin muuttujilla on merkittävä määrä puuttuvia arvoja. Esimerkiksi `rlgdnafi` -muuttujassa puuttuu 799 arvoa (51.9%) ja `prtvtffi` -muuttujassa 386 arvoa (25.1%).  Puuttuvat arvot tulee käsitellä asianmukaisesti analyysissa.
+*   **`prtvtdat` (Party voted for in last national election, Austria):** Tälle muuttujalle puuttuu kaikki tiedot (1563 puuttuvaa arvoa).  Muuttuja on siten analyysin ulkopuolella.
+*   **Likert-asteikkojen jakaumat:** Joillakin Likert-asteikkoisilla muuttujilla jakaumat ovat epätasaisia, mikä voi vaikuttaa keskiarvojen ja keskihajontojen tulkintaan.
+*   **Muuttujatyyppien tarkistus:** Muuttujan `lnghom1` luokkien määrä on 13, mikä on hyvä tarkistaa.
+
+Kokonaisuudessaan aineisto tarjoaa hyvän pohjan analyysille, mutta puuttuvien arvojen ja jakaumien epätasaisuuden huomioiminen on tärkeää analyysien luotettavuuden varmistamiseksi.

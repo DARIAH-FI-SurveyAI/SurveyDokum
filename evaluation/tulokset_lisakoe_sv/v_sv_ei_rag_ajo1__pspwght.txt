@@ -1,0 +1,1 @@
+Variabeln `pspwght` är en viktvariabel som används för efterstratifiering och inkluderar designvikten. Den representerar ett numeriskt värde med ett medelvärde på 1.00, en standardavvikelse på 0.42 och en median på 0.88, med ett värdeintervall mellan 0.52 och 4.00. Det finns inga saknade värden för denna variabel (n=0 av 1563).

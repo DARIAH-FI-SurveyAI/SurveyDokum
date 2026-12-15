@@ -1,0 +1,14 @@
+"id","kieli","ehto","ajo","toisto","sanoja","lukuja","yhteenveto","johdettu","konteksti","tukematon","osuus_tukematon"
+"en_ei_rag_ajo1","en","ei_rag",1,FALSE,1172,228,222,3,0,3,0.0131578947368421
+"en_ei_rag_ajo2","en","ei_rag",2,FALSE,1741,630,624,3,0,3,0.00476190476190476
+"en_ei_rag_ajo3","en","ei_rag",3,FALSE,1151,276,265,7,0,4,0.0144927536231884
+"en_rag_ajo1","en","rag",1,FALSE,762,102,96,2,0,4,0.0392156862745098
+"en_rag_ajo2","en","rag",2,FALSE,945,267,267,0,0,0,0
+"en_rag_ajo3","en","rag",3,FALSE,611,52,52,0,0,0,0
+"fi_ei_rag_ajo1","fi","ei_rag",1,FALSE,776,156,148,4,0,4,0.0256410256410256
+"fi_ei_rag_ajo1_toisto","fi","ei_rag",1,TRUE,724,123,119,2,0,2,0.016260162601626
+"fi_ei_rag_ajo2","fi","ei_rag",2,FALSE,690,143,133,6,0,4,0.027972027972028
+"fi_ei_rag_ajo3","fi","ei_rag",3,FALSE,670,153,145,6,0,2,0.0130718954248366
+"fi_rag_ajo1","fi","rag",1,FALSE,305,47,41,2,0,4,0.0851063829787234
+"fi_rag_ajo2","fi","rag",2,FALSE,332,65,59,4,0,2,0.0307692307692308
+"fi_rag_ajo3","fi","rag",3,FALSE,339,62,57,3,0,2,0.032258064516129

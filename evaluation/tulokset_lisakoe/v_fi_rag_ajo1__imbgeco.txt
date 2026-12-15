@@ -1,0 +1,1 @@
+Muuttuja `imbgeco` mittaa vastaajien mielipidettä maahanmuuton vaikutuksesta maan talouteen. Vastausvaihtoehdot vaihtelevat asteikolla 0–10, jossa 0 tarkoittaa "Huono maan taloudelle" ja 10 "Hyvä maan taloudelle". Voimassa olevista vastauksista 1546, jakauma on epätasainen, ja suurin osuus vastaajista (22,3 %) valitsi vastauksen 8. Muuttujassa on 17 puuttuvaa arvoa.

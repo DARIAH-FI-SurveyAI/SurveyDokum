@@ -1,0 +1,1 @@
+Muuttuja "enjlf" mittaa vastaajan elämänilon kokemusta viime viikolla. Vastausvaihtoehdot ovat "None or almost none of the time" (1), "Some of the time" (2), "Most of the time" (3) ja "All or almost all of the time" (4). Aineistossa on 1556 voimassa olevaa vastausta, joista "Most of the time" -vaihtoehto (3) oli yleisin (52,1 %). Muuttujassa on 7 puuttuvaa arvoa.

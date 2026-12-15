@@ -1,0 +1,1 @@
+Variabeln "brncntr" avser födelseland och mäter om deltagaren är född i landet som frågas. Svarsalternativen är "Ja" (kod 1) och "Nej" (kod 2), där 94,6% (1479 svar) svarat "Ja" och 5,4% (84 svar) svarat "Nej". Det finns inga saknade värden för denna variabel (0/1563).

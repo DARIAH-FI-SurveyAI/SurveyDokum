@@ -1,0 +1,1 @@
+Muuttuja "prtvtffi" (Party voted for in last national election, Finland) mittaa vastaajan äänestyskäyttäytymistä viimeisimmissä eduskuntavaaleissa. Vastausvaihtoehtoina on käytetty numeerisia koodeja, joista aineistossa ei ole annettu selityksiä. Muuttujassa on 386 puuttuvaa arvoa, ja se on jatkuva muuttuja, jonka keskiarvo on 4.29, keskihajonta 3.43 ja mediaani 3.00.

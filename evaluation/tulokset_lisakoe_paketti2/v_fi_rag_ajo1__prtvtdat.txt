@@ -1,0 +1,1 @@
+Muuttuja "prtvtdat (Party voted for in last national election, Austria)" koskee viimeisimmässä kansallisvaaleissa annettuja ääniä. Muuttujan arvoina on kuitenkin täysin puuttuvia vastauksia (1563 kpl / 1563 kpl), eikä jakaumaa tai vastausvaihtoehtoja ole määritelty. Tämän vuoksi muuttujan tarkempi sisältö ei ole tiedossa.

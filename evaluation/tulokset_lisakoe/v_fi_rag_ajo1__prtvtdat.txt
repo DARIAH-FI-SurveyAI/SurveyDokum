@@ -1,0 +1,1 @@
+Muuttuja `prtvtdat` (Party voted for in last national election, Austria) mittaa viimeisissä eduskuntavaaleissa annetun puolueen äänestysvalintaa. Vastausvaihtoehdot ovat koodattuina, mutta aineistossa ei ole annettu selityksiä näille koodeille. Muuttujassa on 1563 puuttuvaa arvoa, mikä vastaa kaikkia vastaajia.

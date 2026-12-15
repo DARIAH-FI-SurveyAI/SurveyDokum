@@ -1,0 +1,14 @@
+Nedan finns statistik för en variabel i ett enkätdataset. Skriv en kort (2-4 meningar) professionell beskrivning på svenska: vad variabeln mäter, vilka svarsalternativ som finns och hur de fördelar sig samt antalet saknade värden.
+Använd ENDAST den statistik och de värdeetiketter som getts: räkna inte ut nya tal och hitta inte på etiketter för koder som saknar sådana.
+Om bakgrundsmaterialet innehåller den officiella frågeformuleringen för denna variabel, använd den för att beskriva vad som frågas. Bortse från bakgrundsmaterial som gäller andra variabler eller andra länder.
+
+STATISTIK:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[trstplc (Trust in the police)] rooli: likert
+Puuttuvia: 1 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1562. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = No trust at all: 4 (0.3 %); 1 = 1: 5 (0.3 %); 2 = 2: 10 (0.6 %); 3 = 3: 14 (0.9 %); 4 = 4: 27 (1.7 %); 5 = 5: 35 (2.2 %); 6 = 6: 66 (4.2 %); 7 = 7: 155 (9.9 %); 8 = 8: 385 (24.6 %); 9 = 9: 611 (39.1 %); 10 = Complete trust: 250 (16 %). Keskiarvo: 8.27, keskihajonta: 1.58, mediaani: 9.00

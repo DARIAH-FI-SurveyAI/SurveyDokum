@@ -1,0 +1,42 @@
+Tässä on yhteenveto annetuista tiedoista, jaoteltuna selkeämmin:
+
+**I. Demografiset tiedot:**
+
+*   **gndr (Sukupuoli):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00.  (1 = Mies, 2 = Nainen).  Suurin osa vastaajista on miehiä.
+*   **agea (Ikä):** Keskiarvo 52.86, keskihajonta 19.31, mediaani 54.00.  Ikä vaihtelee 15-89 vuotta.
+*   **brncntr (Syntynyt maassa):** Keskiarvo 1.05, keskihajonta 0.23, mediaani 1.00. (1 = Kyllä, 2 = Ei). Lähes kaikki vastaajat ovat syntyneet maassa.
+*   **hhmmb (Kotitalouden koko):** Keskiarvo 2.24, keskihajonta 1.29, mediaani 2.00.  Kotitalouden koko vaihtelee 1-8 henkilöä.
+
+**II. Poliittiset näkemykset ja toiminta:**
+
+*   **vote (Äänestänyt viimeisimmät vaalit):** Keskiarvo 1.20, keskihajonta 0.47, mediaani 1.00. (1 = Kyllä, 2 = Ei, 3 = En tiedä). Suurin osa äänesti viimeisissä vaaleissa.
+*   **prtvtffi (Äänestetty puoluetta viimeisimmät vaalit, Suomi):** Keskiarvo 4.29, keskihajonta 3.43, mediaani 3.00.  Paljon puuttuvia tietoja (386/1563).
+*   **rlgblg (Uskonto):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00. (1 = Kyllä, 2 = Ei).  Suurin osa vastaajista kuuluu johonkin uskontoon.
+*   **rlgdnafi (Uskonto, Suomi):** Keskiarvo 1.59, keskihajonta 2.15, mediaani 1.00. Paljon puuttuvia tietoja (799/1563).
+
+**III. Maahanmuuttoon liittyvät näkemykset:**
+
+*   **imbgeco (Maahanmuutto taloudelle hyvä vai huono?):** Keskiarvo 6.46, keskihajonta 2.12, mediaani 7.00. Likert-asteikko.  Vastaajat ovat pääosin sitä mieltä, että maahanmuutto on taloudelle hyvä.
+*   **imueclt (Maahanmuutto kulttuurille rikastuttava vai heikentävä?):** Keskiarvo 7.27, keskihajonta 2.02, mediaani 8.00. Likert-asteikko. Vastaajat ovat pääosin sitä mieltä, että maahanmuutto rikastuttaa kulttuuria.
+*   **imwbcnt (Maahanmuutto parantaako vai huonontaa elämää?):** Keskiarvo 6.05, keskihajonta 2.10, mediaani 6.00. Likert-asteikko. Vastaajat ovat pääosin sitä mieltä, että maahanmuutto parantaa elämää.
+
+**IV. Ilmastonmuutokseen liittyvät näkemykset:**
+
+*   **ccnthum (Ilmastonmuutoksen syyt):** Keskiarvo 3.65, keskihajonta 2.00, mediaani 4.00. Jatkuva muuttuja.
+*   **ccrdprs (Henkilökohtainen vastuu ilmastonmuutoksen hillitsemisessä):** Keskiarvo 6.82, keskihajonta 2.38, mediaani 7.00. Likert-asteikko. Vastaajat kokevat pääosin henkilökohtaista vastuuta ilmastonmuutoksen hillitsemisessä.
+*   **wrclmch (Huoli ilmastonmuutoksesta):** Keskiarvo 3.23, keskihajonta 0.88, mediaani 3.00. Likert-asteikko.  Huoli ilmastonmuutoksesta on kohtalainen.
+
+**V. Muut muuttujat:**
+
+*   **lnghom1 (Puhuttu kieli kotona):** Kategorinen muuttuja, jossa suurin osa puhuu suomea.
+*   **nwspol (Uutisten seuraaminen):** Keskiarvo 70.09, keskihajonta 61.76, mediaani 60.00.  Vastaajat seuraavat uutisia keskimäärin 70 minuuttia päivässä.
+*   **prtvtdat (Äänestetty puoluetta viimeisimmät vaalit, Itävalta):**  Tuntematon muuttujatyyppi, ei tilastoja.  Kaikki tiedot puuttuvat.
+
+**Huomioita:**
+
+*   **Puuttuvat tiedot:**  Joillakin muuttujilla on merkittävästi puuttuvia tietoja (esim. *prtvtdat*, *rlgdnafi*, *prtvtffi*). Tämä voi rajoittaa analyysien mahdollisuuksia.
+*   **Likert-asteikot:** Likert-asteikot ovat yleisiä, ja niiden tulkinnassa on tärkeää huomioida vastausvaihtoehtojen merkitys.
+*   **Kielimuuttuja:** *lnghom1* antaa tietoa vastaajien kielitaidosta ja taustasta.
+*   **Mediaani vs. keskiarvo:**  Mediaani on usein parempi kuvaamaan jakauman keskipistettä, jos jakauma on epäsymmetrinen.
+
+Jos sinulla on tarkempia kysymyksiä näistä tiedoista, kysy ihmeessä!

@@ -1,0 +1,1 @@
+Kyselyaineiston muuttuja "anweight" kuvaa vastaajan painokertoimen. Painokertoimen arvo vaihtelee välillä 0.16–1.21, ja sen keskiarvo on 0.30, keskihajonta 0.13 ja mediaani 0.27. Aineistossa on 0 puuttuvaa arvoa, eli painokertoimen arvo on saatavilla kaikilta 1563 vastaajalta.

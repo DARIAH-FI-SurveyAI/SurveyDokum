@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[trstplt (Trust in politicians)] rooli: likert
+Puuttuvia: 3 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1560. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = No trust at all: 44 (2.8 %); 1 = 1: 38 (2.4 %); 2 = 2: 88 (5.6 %); 3 = 3: 126 (8.1 %); 4 = 4: 171 (11 %); 5 = 5: 264 (16.9 %); 6 = 6: 311 (19.9 %); 7 = 7: 348 (22.3 %); 8 = 8: 145 (9.3 %); 9 = 9: 23 (1.5 %); 10 = Complete trust: 2 (0.1 %). Keskiarvo: 5.31, keskihajonta: 2.03, mediaani: 6.00

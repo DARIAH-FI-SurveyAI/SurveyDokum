@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[ccrdprs (To what extent feel personal responsibility to reduce climate change)] rooli: likert
+Puuttuvia: 20 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1543. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = Not at all: 40 (2.6 %); 1 = 1: 28 (1.8 %); 2 = 2: 40 (2.6 %); 3 = 3: 67 (4.3 %); 4 = 4: 62 (4 %); 5 = 5: 132 (8.6 %); 6 = 6: 145 (9.4 %); 7 = 7: 300 (19.4 %); 8 = 8: 372 (24.1 %); 9 = 9: 212 (13.7 %); 10 = A great deal: 145 (9.4 %). Keskiarvo: 6.82, keskihajonta: 2.38, mediaani: 7.00

@@ -1,0 +1,1 @@
+Variabeln "trstlgl" mäter tilliten till rättssystemet och är en Likert-skala. Svarsalternativen sträcker sig från 0 ("Ingen tillit alls") till 10 ("Fullständigt förtroende") och fördelningen visar att flertalet respondenter (27,6 %) anger 8, följt av 26,3 % som anger 9. Det finns 7 saknade värden för denna variabel.

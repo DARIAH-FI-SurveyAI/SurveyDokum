@@ -1,0 +1,1 @@
+Variabeln "prtvtdat (Party voted for in last national election, Austria)" avser vilket parti respondenten röstade på vid senaste valet i Österrike. Det finns inga tillgängliga svarsalternativ eller fördelningsdata för variabeln, vilket indikerar att den inte har analyserats. Antalet saknade värden är 1563, vilket motsvarar alla respondenter i datasetet.

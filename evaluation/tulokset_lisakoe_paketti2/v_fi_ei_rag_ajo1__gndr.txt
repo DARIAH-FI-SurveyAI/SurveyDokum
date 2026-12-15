@@ -1,0 +1,1 @@
+Muuttuja "gndr" (Gender) kuvaa vastaajan sukupuolta. Vastausvaihtoehdot ovat "mies" (koodi 1) ja "nainen" (koodi 2). Miehiä on aineistossa 770 (49,3 %) ja naisia 793 (50,7 %). Muuttujalla ei ole puuttuvia arvoja (0 / 1563).

@@ -1,0 +1,1 @@
+Variabeln "vote" mäter om respondenterna röstade i det senaste nationella valet. Svarsalternativen är "Ja", "Nej" och "Inte behörig att rösta", där majoriteten (83,7%) svarat "Ja". Det finns 16 saknade värden för denna variabel.

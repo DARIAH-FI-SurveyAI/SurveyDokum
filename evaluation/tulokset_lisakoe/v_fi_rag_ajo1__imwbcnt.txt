@@ -1,0 +1,1 @@
+Muuttuja *imwbcnt* mittaa vastaajan käsitystä siitä, parantavat vai heikentävät maahanmuuttajat asuinmaata. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa "Heikentävät asuinmaata" ja 10 "Parantavat asuinmaata". Muuttujan jakauma on epätasainen, ja suurin osa vastaajista (24,5 %) on valinnut vastauksen 5. Puuttuvia arvoja on 14 kappaletta 1563 vastaajasta.

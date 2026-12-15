@@ -1,0 +1,71 @@
+## Kyselyaineiston Dokumentaatio
+
+Tämä dokumentaatio kuvaa kyselyaineistoa, joka sisältää tietoja 1563 vastaajasta. Aineisto on kerätty [mahdollinen lähde, esim. ESS - European Social Survey] -tutkimuksessa.
+
+### 1. Datan Yleiskuvaus
+
+*   **Vastaajamäärä:** 1563
+*   **Muuttujat:** Aineisto sisältää 44 muuttujaa, joista osa on tunnistetietoja, painokertoimia, demografisia tietoja, Likert-asteikkoja ja muita kyselyvastauksia.
+
+### 2. Kategoristen/Demografisten Muuttujien Jakaumat
+
+Seuraavassa on esitetty joitakin demografisia muuttujia ja niiden jakaumat:
+
+*   **Sukupuoli (gndr):**
+    *   Mies: 770 (49.4%)
+    *   Nainen: 793 (50.6%)
+*   **Ikä (agea):**
+    *   Keskiarvo: 52.86 vuotta
+    *   Keskihajonta: 19.31 vuotta
+    *   Mediaani: 54.00 vuotta
+    *   Vaihteluväli: 15-89 vuotta
+*   **Äidinkieli (lnghom1):**
+    *   Suomi: 1417 (91.2%)
+    *   Englanti: 17 (1.1%)
+    *   Muut kielet (esim. albaani, araabia, kroati, ranska, saksa, persia, ruotsi, somali, swahili): 118 (7.6%)
+*   **Syntymämaa (brncntr):**
+    *   Syntynyt maassa: 1479 (94.8%)
+    *   Syntynyt muualla: 84 (5.2%)
+
+### 3. Likert-tyyppisten Muuttujien Kuvaus
+
+Likert-asteikot ovat asteikkoja, joilla vastaajat arvioivat mielipiteitään tai asenteitaan. Seuraavassa on esitetty keskeisiä Likert-tyyppisiä muuttujia, niiden asteikko, keskiarvot, keskihajonnat ja mediaanit:
+
+*   **Luottamus parlamenttiin (trstprl):** (0-10)
+    *   Keskiarvo: 6.48
+    *   Keskihajonta: 2.10
+    *   Mediaani: 7.00
+*   **Luottamus oikeusjärjestelmään (trstlgl):** (0-10)
+    *   Keskiarvo: 7.42
+    *   Keskihajonta: 1.92
+    *   Mediaani: 8.00
+*   **Luottamus poliisiin (trstplc):** (0-10)
+    *   Keskiarvo: 8.27
+    *   Keskihajonta: 1.58
+    *   Mediaani: 9.00
+*   **Luottamus poliittisiin puolueisiin (trstprt):** (0-10)
+    *   Keskiarvo: 5.37
+    *   Keskihajonta: 1.99
+    *   Mediaani: 6.00
+*   **Luottamus Euroopan parlamenttiin (trstep):** (0-10)
+    *   Keskiarvo: 5.77
+    *   Keskihajonta: 2.10
+    *   Mediaani: 6.00
+*   **Tyydytys elämään (stflife):** (0-10)
+    *   Keskiarvo: 7.94
+    *   Keskihajonta: 1.58
+    *   Mediaani: 8.00
+*   **Tunne depressiosta (fltdpr):** (1-4)
+    *   Keskiarvo: 1.21
+    *   Keskihajonta: 0.50
+    *   Mediaani: 1.00
+
+### 4. Datan Laatu
+
+*   **Puuttuvat arvot:** Joissakin muuttujissa on puuttuvia arvoja. Esimerkiksi muuttujissa *trstprt* on 11 puuttuvaa arvoa, *trstep* 41 puuttuvaa arvoa ja *prtvtffi* 386 puuttuvaa arvoa.
+*   **Painokertoimet:** Aineistossa on käytetty painokertoimia (dweight, pspwght, pweight, anweight) analyysien painottamiseksi.
+*   **Huomiot:**
+    *   Aineiston painokertoimien käyttöä suositellaan yhdistettynä vastausprosentin korjaukseen.
+    *   Ukrainan osalta post-stratifikaatio on asetettu 1.00:aan kaikille tapauksille.
+
+Tämä dokumentaatio tarjoaa peruskuvan kyselyaineiston sisällöstä ja laadusta. Lisätietoja yksittäisistä muuttujista löytyy liitteestä (APPENDIX A7 CODEBOOK).

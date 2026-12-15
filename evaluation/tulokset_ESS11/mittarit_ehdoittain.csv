@@ -1,0 +1,5 @@
+"kieli","ehto","lukuja","yhteenveto","johdettu","konteksti","tukematon","osuus_tukematon"
+"en","ei_rag",1134,1111,13,0,10,0.009
+"fi","ei_rag",452,426,16,0,10,0.022
+"en","rag",421,415,2,0,4,0.01
+"fi","rag",174,157,9,0,8,0.046

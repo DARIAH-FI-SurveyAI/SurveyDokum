@@ -1,0 +1,1 @@
+Variabeln "fltdpr" avser hur ofta deltagarna under den senaste veckan har känt sig nedstämda. Svarsalternativen är "None or almost none of the time", "Some of the time", "Most of the time" och "All or almost all of the time", vilka fördelar sig med 82,5 %, 15 %, 1,7 % respektive 0,8 % av fallen. Total sett finns det 3 saknade värden.

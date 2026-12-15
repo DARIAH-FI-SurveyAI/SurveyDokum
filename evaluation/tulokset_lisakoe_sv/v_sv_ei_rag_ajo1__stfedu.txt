@@ -1,0 +1,1 @@
+Variabeln "stfedu" mäter respondentens uppfattning om utbildningens kvalitet i landet just nu, och är en Likert-skala. Svarsalternativen sträcker sig från 0 ("Extremt dåligt") till 10 ("Extremt bra"), där de vanligaste svaren är 8 (494 respondenter, 31.9%) och 7 (370 respondenter, 23.9%). Total 12 respondenter (0.8%) har lämnat variabeln obesvarad.

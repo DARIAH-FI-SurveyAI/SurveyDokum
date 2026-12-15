@@ -1,0 +1,1 @@
+Muuttuja `pspwght` (post-stratifioitu paino, joka sisältää suunnittelupainon) on jatkuva numeerinen muuttuja. Se on paino, jota voidaan käyttää yksittäisen maan analyysiin. Muuttujan keskiarvo on 1.00, keskihajonta 0.42 ja mediaani 0.88, ja sen arvot vaihtelevat välillä 0.52–4.00. Aineistossa on 0 puuttuvaa arvoa yhteensä 1563 vastauksesta.

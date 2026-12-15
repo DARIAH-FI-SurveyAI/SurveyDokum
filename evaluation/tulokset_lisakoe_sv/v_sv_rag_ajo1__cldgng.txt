@@ -1,0 +1,1 @@
+Variabeln "cldgng" avser hur ofta deltagarna under den senaste veckan upplevt att de "inte kunnat komma igång". Svarsalternativen är "None or almost none of the time", "Some of the time", "Most of the time" och "All or almost all of the time", vilka fördelar sig med 51%, 40.9%, 6.2% respektive 1.9% av de giltiga svaren. Det saknas värden för 9 av totalt 1563 deltagare.

@@ -1,0 +1,1 @@
+Muuttuja `rlgblg` (kuuluminen tiettyyn uskontoon tai suuntaukseen) on Likert-asteikolla mitattu kysymys, jossa respondentilta kysytään, kuuluvatko he johonkin tiettyyn uskontoon tai suuntaukseen. Vastausvaihtoehdot ovat "Kyllä" (koodi 1) ja "Ei" (koodi 2). Vastaajista 49 % (764 henkilöä) vastasi "Kyllä" ja 51 % (794 henkilöä) vastasi "Ei". Aineistossa on viisi puuttuvaa arvoa.

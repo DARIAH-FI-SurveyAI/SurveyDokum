@@ -1,0 +1,14 @@
+Nedan finns statistik för en variabel i ett enkätdataset. Skriv en kort (2-4 meningar) professionell beskrivning på svenska: vad variabeln mäter, vilka svarsalternativ som finns och hur de fördelar sig samt antalet saknade värden.
+Använd ENDAST den statistik och de värdeetiketter som getts: räkna inte ut nya tal och hitta inte på etiketter för koder som saknar sådana.
+Om bakgrundsmaterialet innehåller den officiella frågeformuleringen för denna variabel, använd den för att beskriva vad som frågas. Bortse från bakgrundsmaterial som gäller andra variabler eller andra länder.
+
+STATISTIK:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[trstep (Trust in the European Parliament)] rooli: likert
+Puuttuvia: 41 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1522. Havaitut koodit: 0–10 (11 luokkaa). Jakauma (koodi: lukumäärä, osuus): 0 = No trust at all: 39 (2.6 %); 1 = 1: 35 (2.3 %); 2 = 2: 55 (3.6 %); 3 = 3: 91 (6 %); 4 = 4: 124 (8.1 %); 5 = 5: 270 (17.7 %); 6 = 6: 247 (16.2 %); 7 = 7: 349 (22.9 %); 8 = 8: 233 (15.3 %); 9 = 9: 67 (4.4 %); 10 = Complete trust: 12 (0.8 %). Keskiarvo: 5.77, keskihajonta: 2.10, mediaani: 6.00

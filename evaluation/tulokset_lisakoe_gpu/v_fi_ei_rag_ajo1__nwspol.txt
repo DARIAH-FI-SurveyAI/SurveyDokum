@@ -1,0 +1,1 @@
+Muuttuja "nwspol" mittaa politiikkaa ja ajankohtaisia asioita käsittelevien uutisten seuraamisen, lukemisen tai kuuntelun aikaa minuutteina. Vastausvaihtoehdot ovat jatkuvia arvoja, ja muuttujan jakauma on sellainen, että keskiarvo on 70.09 minuuttia, mediaani 60.00 minuuttia ja vaihteluväli 0.00–780.00 minuuttia. Aineistossa on neljä puuttuvaa arvoa.

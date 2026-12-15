@@ -1,0 +1,1 @@
+Variabeln "trstep" mäter individens förtroende för Europaparlamentet på en skala från 0 till 10, där 0 representerar "inget förtroende alls" och 10 "fullständigt förtroende". Svarsalternativen är heltal från 0 till 10, där de vanligaste svaren är 7 (22.9%) och 5 (17.7%). Totalt finns det 41 saknade värden för denna variabel.

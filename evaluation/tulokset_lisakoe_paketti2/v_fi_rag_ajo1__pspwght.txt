@@ -1,0 +1,1 @@
+Muuttuja "pspwght" (Post-stratification weight including design weight) on painotusmuuttuja, jota voidaan käyttää sekä yhden maan että useamman maan vertailuun. Muuttujan keskiarvo on 1.00, keskihajonta 0.42 ja mediaani 0.88. Puuttuvia arvoja muuttujassa on 0 kappaletta 1563 vastaajan aineistossa.

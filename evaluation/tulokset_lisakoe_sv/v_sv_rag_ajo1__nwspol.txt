@@ -1,0 +1,1 @@
+Variabeln "nwspol" mäter den tid, i minuter, som respondenterna spenderar på att titta, läsa eller lyssna på nyheter om politik och aktuella händelser under en typisk dag. Svarsalternativen är numeriska och representerar tid i minuter, med ett värdeområde från 0 till 780 minuter. Av totalt 1563 svar finns 4 saknade värden.

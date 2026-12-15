@@ -1,0 +1,1 @@
+Kyselyaineiston muuttuja "anweight" kuvaa vastaajan painoarvoa analyysia varten. Muuttujan arvot vaihtelevat välillä 0.16–1.21, ja sen keskiarvo on 0.30, mediaani 0.27 ja keskihajonta 0.13. Aineistossa on 0 puuttuvaa arvoa 1563 vastaajasta.

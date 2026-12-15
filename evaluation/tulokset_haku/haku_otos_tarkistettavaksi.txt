@@ -1,0 +1,652 @@
+
+===== anweight | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+For more information, please see the document
+                                    "Weighting ESS data (User guide)".
+                                    Ukraine: Post-stratification adjustment has been set to 1.00 for all cases. For
+                                    more information see section on Country documentation.
+ Location                           R18
+
+
+
+---
+
+
+
+ Question                            Post-stratification weight including design weight
+
+pweight - Population size weight (must be combined with dweight or pspwght)
+ Type                                Numeric (Decimal), Weight
+ Numeric Details                     Decimals: 2
+
+ Description                         This weight
+
+===== anweight | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+APPENDIX A7 CODEBOOK
+     ESS11 - 2023
+
+
+   THE ESS DATA ARCHIVE
+
+
+
+         Edition 4.1
+
+---
+
+
+
+
+Main data variables
+Type
+Administrative
+
+mandatory - Identifier and weight variables
+
+Identifier and weight variables
+Type
+Administrative
+
+Items
+● name - Title of dataset
+● essround - ESS round
+● edition - Edition
+● proddate - Production date
+● idno - Respondent's identification number
+● cntry - Country
+● dweight - Design weight
+● pspwght - Post-stratification weight including design weight
+● pweight - Population size weight (must be combined with dweight or pspwght)
+● anweight - Analysis weight
+name - Title of dataset
+ Type                             Text
+ Constraints                      Maxi
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cntry - Country
+Type                            Code, Geographic
+Concept                         Country
+Location                        5
+Question                        Country
+            AL Albania
+            AT Austria
+            BE Belgium
+            BG Bulgaria
+            CH Switzerland
+            CY Cyprus
+            CZ Czechia
+            DE Germany
+            DK Denmark
+            EE Estonia
+            ES Spain
+             FI Finland
+            FR France
+            GB United Kingdom
+            GE Georgia
+            GR Greece
+            HR Croatia
+           HU Hungary
+            IE Ireland
+             IS Iceland
+             IL Israel
+            IT Italy
+         
+
+===== pspwght | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+Please note that we do not recommend
+                                    use of this weight without non-response correction. For more information,
+                                    please see the document "Weighting ESS data" (User guide).
+ Location                           R17
+ Question                           Design weight
+
+pspwght - Post-stratification weight including design weight
+ Type                               Numeric (Decimal), Weight
+ Numeric Details                    Decimals: 2
+
+ Description                        This weight can be used for single country analysis or for cross-country
+                                    comparisons. For studying multiple countries as a 
+
+===== pspwght | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+APPENDIX A7 CODEBOOK
+     ESS11 - 2023
+
+
+   THE ESS DATA ARCHIVE
+
+
+
+         Edition 4.1
+
+---
+
+
+
+
+Main data variables
+Type
+Administrative
+
+mandatory - Identifier and weight variables
+
+Identifier and weight variables
+Type
+Administrative
+
+Items
+● name - Title of dataset
+● essround - ESS round
+● edition - Edition
+● proddate - Production date
+● idno - Respondent's identification number
+● cntry - Country
+● dweight - Design weight
+● pspwght - Post-stratification weight including design weight
+● pweight - Population size weight (must be combined with dweight or pspwght)
+● anweight - Analysis weight
+name - Title of dataset
+ Type                             Text
+ Constraints                      Maxi
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cntry - Country
+Type                            Code, Geographic
+Concept                         Country
+Location                        5
+Question                        Country
+            AL Albania
+            AT Austria
+            BE Belgium
+            BG Bulgaria
+            CH Switzerland
+            CY Cyprus
+            CZ Czechia
+            DE Germany
+            DK Denmark
+            EE Estonia
+            ES Spain
+             FI Finland
+            FR France
+            GB United Kingdom
+            GE Georgia
+            GR Greece
+            HR Croatia
+           HU Hungary
+            IE Ireland
+             IS Iceland
+             IL Israel
+            IT Italy
+         
+
+===== trstprl | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+trstprt - Trust in political parties
+ Type                              Code
+ Location                          B6-12a
+ Pre-Question Text                 CARD 9
+ Question                          Using this card, please tell me on a score of 0-10 how much you personally
+                                   trust each of the institutions I read out. 0 means you do not trust an
+                                   institution at all, and 10 means you have complete trust. Firstly... ...political
+                                   parties?
+ postQTxt                          READ OUT...
+               0 No trust at all
+               1 1
+               2 2
+               3 3
+               4 4
+      
+
+===== trstprl | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  
+
+===== trstlgl | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt                             READ OUT...
+ Question                             Using this card, please tell me on a score of 0-10 how much you personally
+                                      trust each of the institutions I read out. 0 means you do not trust an
+                                      institution at all, and 10 means you have complete trust. Firstly... ...[country]'s
+                                      parliament?
+               0 No trust at all
+               1 1
+               2 2
+            
+
+===== trstlgl | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  
+
+===== trstplc | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+trstlgl - Trust in the legal system
+ Type                                 Code
+ Question                             Using this card, please tell me on a score of 0-10 how much you personally
+                                      trust each of the institutions I read out. 0 means you do not trust an
+                                      institution at all, and 10 means you have complete trust. Firstly... ...the legal
+                                      system?
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt                             READ OUT...
+               0 No trust at all
+               1 1
+               2 2
+               3 3
+
+
+
+
+
+===== trstplc | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  
+
+===== trstplt | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+trstplc - Trust in the police
+ Type                              Code
+ Location                          B6-12a
+ Pre-Question Text                 CARD 9
+ Question                          Using this card, please tell me on a score of 0-10 how much you personally
+                                   trust each of the institutions I read out. 0 means you do not trust an
+                                   institution at all, and 10 means you have complete trust. Firstly... ...the
+                                   police?
+ postQTxt                          READ OUT...
+               0 No trust at all
+               1 1
+               2 2
+               3 3
+               4 4
+               5 5
+ 
+
+===== trstplt | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  
+
+===== trstprt | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+trstplt - Trust in politicians
+ Type                              Code
+ Location                          B6-12a
+ Pre-Question Text                 CARD 9
+ Question                          Using this card, please tell me on a score of 0-10 how much you personally
+                                   trust each of the institutions I read out. 0 means you do not trust an
+                                   institution at all, and 10 means you have complete trust. Firstly...
+                                   ...politicians?
+ postQTxt                          READ OUT...
+               0 No trust at all
+
+
+
+
+
+---
+
+
+
+               1 1
+               2 2
+               3 3
+               4 4
+      
+
+===== trstprt | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+trstplt - Trust in politicians
+ Type                              Code
+ Location                          B6-12a
+ Pre-Question Text                 CARD 9
+ Question                          Using this card, please tell me on a score of 0-10 how much you personally
+                                   trust each of the institutions I read out. 0 means you do not trust an
+                                   institution at all, and 10 means you have complete trust. Firstly...
+                                   ...politicians?
+ postQTxt                          READ OUT...
+               0 No trust at all
+
+
+
+
+
+---
+
+
+
+               1 1
+               2 2
+               3 3
+               4 4
+      
+
+===== trstep | nykyinen =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+trstprt - Trust in political parties
+ Type                              Code
+ Location                          B6-12a
+ Pre-Question Text                 CARD 9
+ Question                          Using this card, please tell me on a score of 0-10 how much you personally
+                                   trust each of the institutions I read out. 0 means you do not trust an
+                                   institution at all, and 10 means you have complete trust. Firstly... ...political
+                                   parties?
+ postQTxt                          READ OUT...
+               0 No trust at all
+               1 1
+               2 2
+               3 3
+               4 4
+      
+
+===== trstep | suodatus_a7 =====
+--- osuma 1 (ESS11_appendix_a7_e04_1.pdf) ---
+pplhlp - Most of the time people helpful or mostly looking out for themselves
+Type                             Code
+Location                         A6
+Pre-Question Text                CARD 4
+Question                         Would you say that most of the time people try to be helpful or that they are
+                                 mostly looking out for themselves?
+postQTxt                         Please use this card.
+              0 People mostly look out for themselves
+              1 1
+              2 2
+
+
+
+---
+
+
+
+                3 3
+                4 4
+                5 5
+                6 6
+                7 7
+                8 8
+                9 9
+               10 People mostly tr
+--- osuma 2 (ESS11_appendix_a7_e04_1.pdf) ---
+cptppola - Confident in own ability to participate in politics
+Type                              Code
+Location                          B5
+Pre-Question Text                 CARD 8
+Question                          And how confident are you in your own ability to participate in politics?
+CanCalculateMean                  True
+              1 Not at all confident
+
+
+
+
+
+---
+
+
+
+               2 A little confident
+               3 Quite confident
+               4 Very confident
+               5 Completely confident
+
+trstprl - Trust in country's parliament
+ Type                                 Code
+ Location                             B6-12a
+ Pre-Question Text                    CARD 9
+ postQTxt  

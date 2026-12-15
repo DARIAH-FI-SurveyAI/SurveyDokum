@@ -1,0 +1,1 @@
+Muuttuja `rlgblg` (Belonging to particular religion or denomination) on nimellismuuttuja, joka mittaa vastaajan kuuluvuutta tiettyyn uskontoon tai uskonnolliseen suuntaukseen. Vastausvaihtoehdot ovat "Yes" (1) ja "No" (2). Voimassa olevista vastauksista 49 % (764 vastaajaa) on vastannut "Yes" ja 51 % (794 vastaajaa) "No". Muuttujassa on viisi puuttuvaa arvoa.

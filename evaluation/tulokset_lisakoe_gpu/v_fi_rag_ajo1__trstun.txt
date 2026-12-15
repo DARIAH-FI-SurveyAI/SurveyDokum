@@ -1,0 +1,1 @@
+Muuttuja "trstun" mittaa vastaajien luottamusta Yhdistyneisiin Kansakuntiin. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa täysin puuttuvaa luottamusta ja 10 täydellistä luottamusta. Voimassa olevista vastauksista 1520, yleisimmät vastausvaihtoehdot ovat 7 (21,5 %) ja 8 (22,6 %). Puuttuvia vastauksia on 43.

@@ -1,0 +1,1 @@
+Muuttuja "stfedu" mittaa vastaajien tyytyväisyyttä demokraattiseen päätöksentekoon. Kysymys kuuluu: "Ja kokonaisuudessaan, kuinka tyytyväinen olet siihen, miten demokratia toimii [maassa]?" Vastausvaihtoehdot ovat koodattuina 0–10, joista havaittiin aineistossa seuraavat arvot. Puuttuvia vastauksia on 12 kappaletta (0.8 %).

@@ -1,0 +1,1 @@
+Muuttuja "trstlgl" mittaa vastaajien luottamusta maan oikeusjärjestelmään. Vastausvaihtoehdot ovat asteikolla 0–10, jossa 0 tarkoittaa lainkaan luottamusta ja 10 täydellistä luottamusta. Oikeusjärjestelmään luottamuksen jakauma on epätasainen, ja yleisimmät vastaukset ovat 8 (27,6 %) ja 9 (26,3 %). Aineistossa on 7 puuttuvaa arvoa.

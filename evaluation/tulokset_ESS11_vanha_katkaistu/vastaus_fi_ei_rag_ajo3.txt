@@ -1,0 +1,46 @@
+Tässä on yhteenveto annetuista tiedoista, jaoteltuna selkeämmin:
+
+**I. Demografiset tiedot:**
+
+*   **gndr (Sukupuoli):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00 (Suurin osa miehiä, 770 vs. 793 naista).
+*   **agea (Ikä):** Keskiarvo 52.86, keskihajonta 19.31, mediaani 54.00.
+*   **brncntr (Syntymämaa):** Keskiarvo 1.05, keskihajonta 0.23, mediaani 1.00 (Suurin osa syntynyt maassa).
+*   **hhmmb (Kotitalouden koko):** Keskiarvo 2.24, keskihajonta 1.29, mediaani 2.00.
+*   **rlgblg (Uskonto):** Keskiarvo 1.51, keskihajonta 0.50, mediaani 2.00 (Suurin osa ei ole tiettyyn uskontoon kuuluva).
+
+**II. Poliittiset näkemykset ja toiminta:**
+
+*   **vote (Äänestänyt viimeisimmät vaalit):** Keskiarvo 1.20, keskihajonta 0.47, mediaani 1.00 (Suurin osa äänestänyt).
+*   **prtvtffi (Äänestetty puoluetta Suomessa):** Keskiarvo 4.29, keskihajonta 3.43, mediaani 3.00 (Paljon puuttuvia tietoja).
+*   **prtvtdat (Äänestetty puoluetta Itävallassa):** Ei tietoja (puuttuvia 1563).
+*   **lnghom1 (Kotikieli):** Suurin osa (91.2%) suomen kieltä puhuvia.
+
+**III. Maahanmuuttoon liittyvät mielipiteet:**
+
+*   **okiarvo (Maahanmuuton vaikutus talouteen):** Keskiarvo 2.42, keskihajonta 0.80, mediaani 2.00.
+*   **imbgeco (Maahanmuutto hyvä vai huono):** Keskiarvo 6.46, keskihajonta 2.12, mediaani 7.00.
+*   **imueclt (Maahanmuutto kulttuuriin):** Keskiarvo 7.27, keskihajonta 2.02, mediaani 8.00.
+*   **imwbcnt (Maahanmuutto elämänlaatuun):** Keskiarvo 6.05, keskihajonta 2.10, mediaani 6.00.
+
+**IV. Ilmastonmuutokseen liittyvät mielipiteet:**
+
+*   **ccnthum (Ilmastonmuutoksen syy):** Keskiarvo 3.65, keskihajonta 2.00, mediaani 4.00.
+*   **ccrdprs (Ilmastonmuutoksen vastuu):** Keskiarvo 6.82, keskihajonta 2.38, mediaani 7.00.
+*   **wrclmch (Huoli ilmastonmuutoksesta):** Keskiarvo 3.23, keskihajonta 0.88, mediaani 3.00.
+
+**V. Muut:**
+
+*   **rlgdnafi (Uskonto):** Keskiarvo 1.59, keskihajonta 2.15, mediaani 1.00 (Paljon puuttuvia tietoja).
+*   **nwspol (Uutisten seuraaminen):** Keskiarvo 70.09, keskihajonta 61.76, mediaani 60.00.
+
+**Huomioita:**
+
+*   **Puuttuvat tiedot:** Useissa muuttujissa on merkittävä määrä puuttuvia tietoja, mikä voi vaikuttaa analyysien luotettavuuteen. Erityisesti `prtvtdat` on täysin puuttuva.
+*   **Likert-asteikot:** Suurin osa muuttujista on Likert-asteikkoja, joten tulkinnassa on huomioitava asteikon luonne ja mitä korkeammat arvot tarkoittavat (esim. positiivinen tai negatiivinen mielipide).
+*   **Kielijakauma:** Suurin osa vastaajista puhuu suomea kotikielenään.
+*   **Uskonto:** Suurin osa vastaajista ei ole tiettyyn uskontoon kuuluva.
+*   **Maahanmuutto:** Vastaajat ovat pääosin myönteisiä maahanmuuttoon liittyvissä kysymyksissä, erityisesti kulttuurillisen rikastumisen suhteen.
+
+
+
+Jos sinulla on tarkempia kysymyksiä tai haluat, että analysoin tiettyjä muuttujia tarkemmin, kerro ihmeessä!

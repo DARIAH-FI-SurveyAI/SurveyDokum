@@ -1,0 +1,1 @@
+Variabeln "vote" avser deltagarens deltagande i senaste nationella valet. Svarsalternativen är "Ja", "Nej" och "Inte behörig att rösta", där majoriteten (83,7%) svarat "Ja". 3,4% av deltagarna angav att de inte var behöriga att rösta, medan 12,9% svarade "Nej". 16 fall saknar svar på denna fråga.

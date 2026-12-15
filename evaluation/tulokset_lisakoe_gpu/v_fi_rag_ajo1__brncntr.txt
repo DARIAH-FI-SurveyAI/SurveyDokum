@@ -1,0 +1,1 @@
+Muuttuja `brncntr` (Born in country) mittaa, onko vastaajan äiti syntynyt kyseisessä maassa. Vastausvaihtoehdot ovat "Yes" (1) ja "No" (2). Voimassa olevista vastauksista 94,6 % (1479 vastaajaa) on vastannut "Yes" ja 5,4 % (84 vastaajaa) "No". Muuttujalla on 0 puuttuvaa arvoa.

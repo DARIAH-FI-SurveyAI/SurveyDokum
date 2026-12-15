@@ -1,0 +1,1 @@
+Muuttuja "anweight" on jatkuva muuttuja, jonka arvoilla ei ole annettuja vastausvaihtoehtoja. Muuttujan arvojen jakauma on tällöin kuvattu keskiarvolla (0.30), keskihajonnalla (0.13), mediaanilla (0.27) ja vaihteluvälillä (0.16–1.21). Aineistossa on 0 puuttuvaa arvoa, eli 0 vastaajaa ei ole vastannut tähän muuttujaan 1563 vastaajasta.

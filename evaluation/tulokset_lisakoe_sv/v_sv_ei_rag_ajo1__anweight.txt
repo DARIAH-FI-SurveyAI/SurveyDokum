@@ -1,0 +1,1 @@
+Variabeln "anweight" representerar en viktfaktor som används i analysen. Den är en numerisk variabel med ett medelvärde på 0.30, en standardavvikelse på 0.13, median på 0.27 och ett värdeintervall mellan 0.16 och 1.21. Det finns inga saknade värden för denna variabel (n=0).

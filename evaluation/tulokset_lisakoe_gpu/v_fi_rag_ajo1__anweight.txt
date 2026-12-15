@@ -1,0 +1,1 @@
+Muuttuja "anweight" on painomuuttuja, jota käytetään analyysissä. Se on numeerinen arvo, jonka keskiarvo on 0.30, keskihajonta 0.13, mediaani 0.27 ja vaihteluväli 0.16–1.21. Aineistossa on 0 puuttuvaa arvoa muuttujalle "anweight" 1563 vastaajasta.

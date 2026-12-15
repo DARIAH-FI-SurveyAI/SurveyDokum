@@ -1,0 +1,14 @@
+Alla on tilastot yhdestä kyselyaineiston muuttujasta. Kirjoita siitä lyhyt (2-4 virkettä) ammattimainen kuvaus suomeksi: mitä muuttuja mittaa, mitkä ovat vastausvaihtoehdot ja jakauma sekä puuttuvien arvojen määrä.
+Käytä VAIN annettuja tilastoja ja arvoselitteitä: älä laske uusia lukuja äläkä keksi selitteitä koodeille, joille niitä ei ole annettu.
+Jos taustamateriaali sisältää tämän muuttujan virallisen kysymyssanamuodon, käytä sitä kuvaamaan, mitä kysytään. Ohita taustamateriaali, joka koskee muita muuttujia tai muita maita.
+
+TILASTOTIEDOT:
+=== AINEISTON TIIVISTELMÄ ===
+
+Muuttujia yhteensä: 1
+
+Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on annettu vain niille koodeille, joille aineistossa on selite; älä keksi selitteitä muille koodeille.
+
+[fltdpr (Felt depressed, how often past week)] rooli: likert
+Puuttuvia: 3 / 1563
+Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: 1560. Havaitut koodit: 1–4 (4 luokkaa). Jakauma (koodi: lukumäärä, osuus): 1 = None or almost none of the time: 1287 (82.5 %); 2 = Some of the time: 234 (15 %); 3 = Most of the time: 27 (1.7 %); 4 = All or almost all of the time: 12 (0.8 %). Keskiarvo: 1.21, keskihajonta: 0.50, mediaani: 1.00

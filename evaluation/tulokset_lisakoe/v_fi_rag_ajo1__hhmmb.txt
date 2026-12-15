@@ -1,0 +1,1 @@
+Muuttuja `hhmmb` mittaa kotitalouden jäsenten lukumäärää. Vastausvaihtoehdot ovat kokonaislukuja 1–8, joista havaittiin käytössä olevat koodit ovat 1, 2, 3, 4, 5, 6, 7 ja 8. Muuttujan jakauma on epätasainen: yleisimmät vastaukset ovat 1 (31,1 %) ja 2 (40,4 %), kun taas harvimmat ovat 7 (0,3 %) ja 8 (0,7 %). Puuttuvia arvoja on 0 kotitalouksista.
