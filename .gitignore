@@ -5,6 +5,8 @@ vignettes/*.html
 vignettes/*.R
 /doc/
 /Meta/
+Claude outputs/
+.gitignore.bak
 
 # Kehitysmuistiinpanot, kokeiluaineistot ja API-avaimet: ei GitHubiin
 dev/
