@@ -1,4 +1,4 @@
 # License
 
     YEAR: 2026
-    COPYRIGHT HOLDER: Maria Valaste
+    COPYRIGHT HOLDER: DARIAH-FI
