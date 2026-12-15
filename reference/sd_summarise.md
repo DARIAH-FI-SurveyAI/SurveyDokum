@@ -11,7 +11,7 @@ into prose (see
 ## Usage
 
 ``` r
-sd_summarise(x)
+sd_summarise(x, enrich = TRUE)
 ```
 
 ## Arguments
@@ -19,6 +19,15 @@ sd_summarise(x)
 - x:
 
   An `sd_data` object.
+
+- enrich:
+
+  Logical. If `TRUE` (the default), the text report also gives
+  percentages (of valid responses) for every category and the value
+  labels the data carry, for the codes that occur. This lets a language
+  model copy these figures instead of computing percentages or guessing
+  labels itself. `FALSE` gives the earlier, plainer report (counts and
+  codes only); the computed statistics are the same either way.
 
 ## Value
 

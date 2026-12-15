@@ -19,7 +19,9 @@ sd_document(
   save_to = NULL,
   language = "fi",
   store = NULL,
-  top_k = 2
+  top_k = 2,
+  retrieval_args = list(),
+  params = NULL
 )
 ```
 
@@ -88,6 +90,23 @@ sd_document(
   Number of chunks retrieved per variable when `store` is given. Passed
   on to
   [`sd_retrieve_context()`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_retrieve_context.md).
+
+- retrieval_args:
+
+  Optional named list of further arguments for
+  [`sd_retrieve_context()`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_retrieve_context.md)
+  (e.g. `list(own_entry = TRUE)`), used only when `store` is given.
+  [`list()`](https://rdrr.io/r/base/list.html) (the default) keeps the
+  defaults.
+
+- params:
+
+  Optional model parameters, created with
+  [`ellmer::params()`](https://ellmer.tidyverse.org/reference/params.html),
+  e.g. `ellmer::params(temperature = 0.3, seed = 1)`. Use them to make
+  runs more repeatable or to pass provider-specific options. `NULL` (the
+  default) leaves the model's own defaults in place – behaves exactly as
+  before this parameter was added.
 
 ## Value
 

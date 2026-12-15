@@ -42,15 +42,29 @@ The heuristic, checked in this order for each variable:
 
 - weight:
 
-  Variable name matches `paino`/`weight`/`wt` and the variable is
-  numeric.
+  Variable name matches `paino`/`weight`/`wt` (whole word or suffix) or
+  ends in `paino`/`weight`/`wght` (e.g. `anweight`, `pspwght`), and the
+  variable is numeric.
+
+- nominal (binary):
+
+  Numeric with exactly two distinct whole-number values (e.g. a yes/no
+  or 1/2 coded variable).
 
 - likert:
 
   Numeric, whole-number values, 2–11 distinct values, and a value range
   of 10 or less. This is a common shape for Likert/ordinal scales, but
   it also matches other small-range counts (e.g. number of children) —
-  check the result.
+  check the result. A scale is also recognised when at most two stray
+  codes (e.g. a leftover `55` or `99` that has not been set to missing)
+  lie outside an otherwise 11-point range that holds at least 95 % of
+  the values.
+
+- nominal (labelled codes):
+
+  Numeric, whole-number values with 12 or more distinct values, of which
+  at least 80 % have a value label (e.g. party or denomination codes).
 
 - continuous:
 
@@ -79,6 +93,14 @@ missing-value codes (e.g. `99`, `-9`). Otherwise a sentinel code widens
 a variable's apparent value range — a 1–5 Likert item with a handful of
 `99`s looks like it ranges from 1 to 99, and gets classified as
 `"continuous"` instead of `"likert"`.
+
+## Known limits
+
+A fully labelled variable with three or more categories (e.g. "yes",
+"no", "not eligible") cannot be told apart from a short ordinal scale by
+its labels, and a count with a small range (e.g. household size) looks
+like a Likert item. Correct such cases with
+[`sd_set_role()`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_set_role.md).
 
 ## Examples
 

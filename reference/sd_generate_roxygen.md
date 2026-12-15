@@ -22,7 +22,8 @@ sd_generate_roxygen(
   timeout_s = 1200,
   language = "fi",
   store = NULL,
-  top_k = 2
+  top_k = 2,
+  retrieval_args = list()
 )
 ```
 
@@ -93,6 +94,14 @@ sd_generate_roxygen(
   Number of chunks retrieved per variable when `store` is given. Passed
   on to
   [`sd_retrieve_context()`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_retrieve_context.md).
+
+- retrieval_args:
+
+  Optional named list of further arguments for
+  [`sd_retrieve_context()`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_retrieve_context.md)
+  (e.g. `list(own_entry = TRUE)`), used only when `store` is given.
+  [`list()`](https://rdrr.io/r/base/list.html) (the default) keeps the
+  defaults.
 
 ## Value
 
