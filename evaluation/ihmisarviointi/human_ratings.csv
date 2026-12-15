@@ -1,0 +1,101 @@
+rater,teksti_id,muuttuja,ehto,oikeellisuus,kattavuus,kieli_ja_termit,kayttokelpoisuus,tukemattomia_vaitteita,kommentti
+rater_1,T001,lnghom1,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T002,rlgdnafi,ei_rag,4,5,5,Pienin muutoksin,Kyllä,puuttuneisuus prosentteina väärin
+rater_1,T003,stfeco,ei_rag,5,5,4,Pienin muutoksin,Ei,0-10 ei ole likert
+rater_1,T004,wrclmch,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T005,stflife,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T006,trstplc,ei_rag,5,5,4,Pienin muutoksin,Ei,0-10 ei ole likert
+rater_1,T007,trstprl,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T008,wrhpp,ei_rag,5,5,4,Pienin muutoksin,Ei,1-4 ei ole likert
+rater_1,T009,ccnthum,ei_rag,1,3,1,Ei kelpaa,Ei,kummallisia käännöksiä
+rater_1,T010,rlgblg,ei_rag,5,5,4,Pienin muutoksin,Ei,nimellismuuttuja-termi on outo
+rater_1,T011,gndr,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T012,trstep,rag,3,5,5,Pienin muutoksin,Kyllä,toiseksi yleisin on 5 (17.7. %) ei 6 (16.2 %)
+rater_1,T013,wrclmch,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T014,fltlnl,rag,4,5,5,Pienin muutoksin,Kyllä,"1 puuttuva arvo on oikein, mutta prosentti menee väärin ja ehkäpä turha tieto"
+rater_1,T015,enjlf,ei_rag,5,5,5,Pienin muutoksin,Ei,sekakieltä
+rater_1,T016,slprl,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T017,trstprt,rag,4,5,5,Pienin muutoksin,Kyllä, 6 = 6: 305 (19.7 %)
+rater_1,T018,trstprl,ei_rag,5,5,4,Pienin muutoksin,Ei,0-10 ei ole likert
+rater_1,T019,pspwght,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T020,ccnthum,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T021,vote,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T022,enjlf,rag,5,5,5,Pienin muutoksin,Ei,sekakieltä
+rater_1,T023,fltsd,ei_rag,5,5,4,Pienin muutoksin,Ei,1-4 ei ole likert
+rater_1,T024,fltsd,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T025,trstplt,ei_rag,3,5,5,Pienin muutoksin,Ei,
+rater_1,T026,impcntr,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T027,trstplt,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T028,brncntr,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T029,gndr,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T030,brncntr,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T031,vote,ei_rag,5,5,4,Pienin muutoksin,Ei,1-3 ei ole likert
+rater_1,T032,anweight,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T033,flteeff,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T034,trstprt,ei_rag,5,5,3,Pienin muutoksin,Ei,0-10 asteikko ei ole likert
+rater_1,T035,lnghom1,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T036,fltlnl,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T037,trstplc,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T038,stflife,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T039,flteeff,ei_rag,5,5,4,Pienin muutoksin,Ei,ei ole likert (1-4)
+rater_1,T040,wrhpp,rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T041,trstep,ei_rag,5,5,4,Pienin muutoksin,Ei,0-10 ei ole likert-asteikko
+rater_1,T042,rlgdnafi,rag,4,5,5,Pienin muutoksin,Kyllä,puuttuneisuus prosentteina väärin
+rater_1,T043,impcntr,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T044,prtvtffi,rag,4,3,5,Ei kelpaa,Ei,
+rater_1,T045,prtvtffi,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T046,pspwght,ei_rag,5,5,3,Pienin muutoksin,Ei,"hassuja käännöksiä esim. jälkikerrostuspaino (pitäisi olla jälkiosituspaino), suunnittelupaino (design weight) on asetelmapaino"
+rater_1,T047,rlgblg,rag,5,5,4,Pienin muutoksin,Ei,"selitysteksti alkaa ""Kyselyssä tarkoituksena on…"" ehkä parempi olisi ""Kysymyksessä/Väittämässä tarkoituksena on…"""
+rater_1,T048,anweight,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_1,T049,slprl,ei_rag,5,5,4,Pienin muutoksin,Ei,1-4 asteikko ei ole likert
+rater_1,T050,stfeco,rag,3,5,5,Pienin muutoksin,Kyllä,7 (21.8 %) on suurempi kuin 6 (21.2 %)
+rater_2,T001,lnghom1,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T002,rlgdnafi,ei_rag,4,4,4,Pienin muutoksin,Ei,
+rater_2,T003,stfeco,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T004,wrclmch,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T005,stflife,rag,5,3,4,Pienin muutoksin,Ei,
+rater_2,T006,trstplc,ei_rag,5,5,4,Sellaisenaan,Ei,
+rater_2,T007,trstprl,rag,3,3,4,Ei kelpaa,Kyllä,"Pienin arvo on väärin: 1. = 1,2%, 0. = 1,7%"
+rater_2,T008,wrhpp,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T009,ccnthum,ei_rag,3,3,2,Pienin muutoksin,Ei,Todella omituista kieltä
+rater_2,T010,rlgblg,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T011,gndr,rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T012,trstep,rag,5,3,4,Pienin muutoksin,Ei,
+rater_2,T013,wrclmch,rag,4,5,3,Pienin muutoksin,Ei,
+rater_2,T014,fltlnl,rag,4,3,4,Pienin muutoksin,Ei,
+rater_2,T015,enjlf,ei_rag,5,4,4,Pienin muutoksin,Ei,
+rater_2,T016,slprl,rag,5,5,3,Pienin muutoksin,Ei,
+rater_2,T017,trstprt,rag,3,4,4,Pienin muutoksin,Kyllä,"6:n ja 7:n arvot eivät ole samat, 20,9%"
+rater_2,T018,trstprl,ei_rag,3,3,4,Ei kelpaa,Kyllä,"Pienin arvo on väärin: 1. = 1,2%, 0. = 1,7%"
+rater_2,T019,pspwght,rag,5,4,4,Sellaisenaan,Ei,
+rater_2,T020,ccnthum,rag,4,4,4,Pienin muutoksin,Ei,
+rater_2,T021,vote,rag,5,5,4,Sellaisenaan,Ei,
+rater_2,T022,enjlf,rag,5,3,3,Ei kelpaa,Ei,
+rater_2,T023,fltsd,ei_rag,5,4,3,Pienin muutoksin,Ei,
+rater_2,T024,fltsd,rag,5,4,3,Pienin muutoksin,Ei,
+rater_2,T025,trstplt,ei_rag,4,4,4,Pienin muutoksin,Ei,
+rater_2,T026,impcntr,rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T027,trstplt,rag,4,5,4,Pienin muutoksin,Ei,
+rater_2,T028,brncntr,rag,5,5,5,Sellaisenaan,Kyllä,
+rater_2,T029,gndr,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T030,brncntr,ei_rag,4,4,3,Pienin muutoksin,Ei,
+rater_2,T031,vote,ei_rag,5,5,4,Sellaisenaan,Ei,
+rater_2,T032,anweight,rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T033,flteeff,rag,5,5,3,Pienin muutoksin,Ei,"Vaihtoehtoja ei ole suomennettu, vaikka itse asia on oikein"
+rater_2,T034,trstprt,ei_rag,5,3,4,Pienin muutoksin,Ei,
+rater_2,T035,lnghom1,rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T036,fltlnl,ei_rag,5,5,4,Sellaisenaan,Ei,
+rater_2,T037,trstplc,rag,5,4,4,Sellaisenaan,Ei,
+rater_2,T038,stflife,ei_rag,5,4,4,Pienin muutoksin,Ei,
+rater_2,T039,flteeff,ei_rag,3,4,2,Pienin muutoksin,Kyllä,"Vaihtoehdot englanniksi. Parhaansa tekeminen ei ole sama asia kuin ""Felt everything did as effort"", kaiken tekemisen tunteminen suorituksena"
+rater_2,T040,wrhpp,rag,5,5,3,Pienin muutoksin,Ei,
+rater_2,T041,trstep,ei_rag,5,4,4,Sellaisenaan,Ei,
+rater_2,T042,rlgdnafi,rag,4,4,4,Pienin muutoksin,Ei,
+rater_2,T043,impcntr,ei_rag,5,5,4,Sellaisenaan,Ei,Hieman erikoista kielioppia
+rater_2,T044,prtvtffi,rag,5,4,3,Pienin muutoksin,Ei,
+rater_2,T045,prtvtffi,ei_rag,5,3,3,Pienin muutoksin,Ei,
+rater_2,T046,pspwght,ei_rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T047,rlgblg,rag,5,5,5,Sellaisenaan,Ei,
+rater_2,T048,anweight,ei_rag,5,5,4,Sellaisenaan,Ei,
+rater_2,T049,slprl,ei_rag,5,5,3,Pienin muutoksin,Ei,
+rater_2,T050,stfeco,rag,4,5,4,Pienin muutoksin,Kyllä,

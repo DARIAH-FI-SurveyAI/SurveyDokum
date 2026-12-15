@@ -30,7 +30,7 @@ and were reviewed and run by the authors.
 | `ehdotus_haku/arviointi_lisakoe_gpu.R` -> `tulokset_lisakoe_gpu/` | Repeat on a second computer. The retrieval condition used the default retrieval settings, so only the condition without retrieval is a clean repeat. |
 | `ehdotus_haku/arviointi_lisakoe_sv.R` -> `tulokset_lisakoe_sv/` | Swedish run of Phase 2. |
 | `ehdotus_haku/haku_arviointi.R` -> `tulokset_haku/` | Measurement of retrieval quality (no language model). |
-| `ihmisarviointi/` | Script that built the rating forms (`luo_lomakkeet.py`) and the key that links blinded text identifiers to variable and condition (`rating_key.csv`). |
+| `ihmisarviointi/` | Script that built the rating forms (`luo_lomakkeet.py`), the key that links blinded text identifiers to variable and condition (`rating_key.csv`), and the ratings and comments of the two raters (`human_ratings.csv`, anonymised as rater 1 and 2). |
 | `rag_store/prototype_ragnar.R` | How the retrieval store (ragnar, DuckDB) was built from the ESS11 documents. |
 | `ESS11_muuttujat.csv` | The 44 selected variables and their expected roles, written before any run. |
 
@@ -53,8 +53,8 @@ information, model identifiers), the generated texts (`v_*.txt` or
   (embedding model `embeddinggemma:300m`). The appendix A7 used is edition 4.1.
 - **Retrieved passages.** Files with the text retrieved from the ESS
   documents (`konteksti_*`, `kehote_*_rag_*`) are left out.
-- **Rating forms and free-text ratings.** The Excel forms contain ESS
-  documentation excerpts and are not included.
+- **Rating forms.** The Excel forms contain ESS documentation excerpts and are
+  not included; the ratings are in `ihmisarviointi/human_ratings.csv`.
 
 ## Requirements
 
