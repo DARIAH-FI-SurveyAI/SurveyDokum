@@ -11,7 +11,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/DARIAH-FI-SurveyAI/SurveyDokum/blob/master/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/DARIAH-FI-SurveyAI/SurveyDokum/blob/v0.1.0/DESCRIPTION)
 
 Valaste M (2026). *SurveyDokum: Automated Documentation for Survey
 Datasets*. R package version 0.1.0,
