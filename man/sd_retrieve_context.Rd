@@ -4,7 +4,17 @@
 \alias{sd_retrieve_context}
 \title{Retrieve RAG background context for a dataset's variables}
 \usage{
-sd_retrieve_context(x, store = NULL, top_k = 2, max_chars = 600)
+sd_retrieve_context(
+  x,
+  store = NULL,
+  top_k = 2,
+  max_chars = NULL,
+  own_entry = FALSE,
+  top_k_search = 10,
+  entry_start = "(?m)^\\\\s*\%s - ",
+  entry_end = "\\\\n\\\\s*[A-Za-z][A-Za-z0-9_.]* - [A-Z]",
+  skip_empty = TRUE
+)
 }
 \arguments{
 \item{x}{An \code{sd_data} object (see \code{sd_read()}) or an already-computed
@@ -16,11 +26,41 @@ or \code{NULL} (the default) to skip retrieval entirely and return
 \code{NULL} -- this is what lets \code{store} stay an optional argument
 throughout the rest of the package.}
 
-\item{top_k}{Number of chunks retrieved per variable.}
+\item{top_k}{Number of chunks retrieved per variable (with
+\code{own_entry = TRUE}: number of entries kept per variable).}
 
-\item{max_chars}{Truncates each retrieved chunk to this many
+\item{max_chars}{Truncates each retrieved chunk or entry to this many
 characters before including it, so a handful of long reference
-entries don't dominate the prompt.}
+entries don't dominate the prompt. \code{NULL} (the default) means 600
+characters, or 1500 when \code{own_entry = TRUE}.}
+
+\item{own_entry}{Logical. Reference documents such as codebook
+appendices put the entries of many variables into one chunk, and a
+chunk cut to its first \code{max_chars} characters then often holds the
+\emph{neighbouring} variable's entry. With \code{own_entry = TRUE}, each
+retrieved chunk is searched for the line that starts the variable's
+own entry (\code{entry_start}), and only the text from there up to the
+next entry heading (\code{entry_end}) is used; chunks that do not hold
+the variable's entry are dropped. \code{FALSE} (the default) keeps the
+earlier behaviour.}
+
+\item{top_k_search}{With \code{own_entry = TRUE}, how many chunks are
+retrieved and searched for each variable's entry (the entries are
+then cut down to \code{top_k}).}
+
+\item{entry_start, entry_end}{Perl-style regular expressions used when
+\code{own_entry = TRUE}. \code{entry_start} must contain \verb{\\\%s}, which is
+replaced by the (regex-escaped) variable name; the default matches a
+line starting \verb{name - } (the layout of ESS codebook appendices).
+\code{entry_end} matches the start of the next entry, the default being
+a line starting \code{othername - Capital}.}
+
+\item{skip_empty}{Logical. If \code{TRUE} (the default), no background
+material is retrieved for variables that have no valid values in
+the data (all missing). For such a variable the computed summary
+says there is nothing to describe, and reference material about the
+variable's \emph{possible} codes would make a model describe values the
+data do not contain. The rule is applied in code, not in the prompt.}
 }
 \value{
 A single character string formatted for inclusion in a

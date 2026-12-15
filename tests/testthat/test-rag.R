@@ -80,3 +80,93 @@ test_that("sd_document() ja sd_generate_roxygen() tarkistavat syotteen store = N
   expect_error(sd_document(list(), store = NULL), "sd_data")
   expect_error(sd_generate_roxygen(data.frame(a = 1), "x", store = NULL), "sd_data")
 })
+
+# --- own_entry ja skip_empty -------------------------------------------------
+
+luo_testivarasto_ <- function() {
+  store <- ragnar::ragnar_store_create(
+    embed = \(x) matrix(stats::runif(10 * length(x)), nrow = length(x), ncol = 10),
+    version = 1
+  )
+  ragnar::ragnar_store_insert(
+    store,
+    data.frame(
+      text = paste0(
+        "aaa - Ensimmainen muuttuja\n Type   Code\n Question   Kysymys A\n\n",
+        "  bbb - Toinen muuttuja\n Type   Code\n Question   Kysymys B\n\n",
+        "  ccc - Kolmas muuttuja\n Type   Code\n Question   Kysymys C"
+      ),
+      origin = "liite.pdf",
+      hash = "1"
+    )
+  )
+  ragnar::ragnar_store_build_index(store)
+  store
+}
+
+test_that("sd_retrieve_context(own_entry = TRUE) palauttaa vain muuttujan oman merkinnan", {
+  skip_if_not_installed("ragnar")
+  store <- luo_testivarasto_()
+  x <- new_sd_data(
+    data.frame(bbb = 1:5),
+    meta = list(labels = list(bbb = "Toinen muuttuja"))
+  )
+
+  tausta <- sd_retrieve_context(x, store, top_k = 1, own_entry = TRUE)
+
+  expect_match(tausta, "bbb - Toinen muuttuja", fixed = TRUE)
+  expect_match(tausta, "Kysymys B", fixed = TRUE)
+  expect_match(tausta, "liite.pdf", fixed = TRUE)
+  expect_false(grepl("Kysymys A", tausta, fixed = TRUE))
+  expect_false(grepl("Kysymys C", tausta, fixed = TRUE))
+})
+
+test_that("sd_retrieve_context(own_entry = TRUE) palauttaa NULL, kun merkintaa ei loydy", {
+  skip_if_not_installed("ragnar")
+  store <- luo_testivarasto_()
+  x <- new_sd_data(
+    data.frame(zzz = 1:5),
+    meta = list(labels = list(zzz = "Tuntematon"))
+  )
+  expect_null(sd_retrieve_context(x, store, own_entry = TRUE))
+})
+
+test_that("sd_retrieve_context() ohittaa muuttujat, joilla ei ole voimassa olevia arvoja", {
+  skip_if_not_installed("ragnar")
+  store <- luo_testivarasto_()
+  x <- new_sd_data(
+    data.frame(aaa = 1:5, bbb = NA_integer_),
+    meta = list(labels = list(aaa = "Ensimmainen muuttuja", bbb = "Toinen muuttuja"))
+  )
+
+  oletus <- sd_retrieve_context(x, store, top_k = 1, own_entry = TRUE)
+  expect_match(oletus, "Kysymys A", fixed = TRUE)
+  expect_false(grepl("Kysymys B", oletus, fixed = TRUE))
+
+  kaikki <- sd_retrieve_context(
+    x, store, top_k = 1, own_entry = TRUE, skip_empty = FALSE
+  )
+  expect_match(kaikki, "Kysymys B", fixed = TRUE)
+
+  # Pelkka tyhja muuttuja: ei taustaa lainkaan.
+  vain_tyhja <- new_sd_data(
+    data.frame(bbb = NA_integer_),
+    meta = list(labels = list(bbb = "Toinen muuttuja"))
+  )
+  expect_null(sd_retrieve_context(vain_tyhja, store, own_entry = TRUE))
+})
+
+test_that("sd_retrieve_context() ohittaa tyhjat muuttujat myos sd_summary-oliolla", {
+  skip_if_not_installed("ragnar")
+  store <- luo_testivarasto_()
+  s <- structure(
+    list(variables = list(
+      list(name = "aaa", label = "Ensimmainen muuttuja", n_valid = 5L),
+      list(name = "bbb", label = "Toinen muuttuja", n_valid = 0L)
+    )),
+    class = "sd_summary"
+  )
+  tausta <- sd_retrieve_context(s, store, top_k = 1, own_entry = TRUE)
+  expect_match(tausta, "Kysymys A", fixed = TRUE)
+  expect_false(grepl("Kysymys B", tausta, fixed = TRUE))
+})

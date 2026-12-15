@@ -14,7 +14,9 @@ sd_document(
   save_to = NULL,
   language = "fi",
   store = NULL,
-  top_k = 2
+  top_k = 2,
+  retrieval_args = list(),
+  params = NULL
 )
 }
 \arguments{
@@ -56,6 +58,16 @@ this parameter was added.}
 
 \item{top_k}{Number of chunks retrieved per variable when \code{store} is
 given. Passed on to \code{sd_retrieve_context()}.}
+
+\item{retrieval_args}{Optional named list of further arguments for
+\code{sd_retrieve_context()} (e.g. \code{list(own_entry = TRUE)}), used only
+when \code{store} is given. \code{list()} (the default) keeps the defaults.}
+
+\item{params}{Optional model parameters, created with
+\code{ellmer::params()}, e.g. \code{ellmer::params(temperature = 0.3, seed = 1)}.
+Use them to make runs more repeatable or to pass provider-specific
+options. \code{NULL} (the default) leaves the model's own defaults in
+place -- behaves exactly as before this parameter was added.}
 }
 \value{
 An object of class \code{sd_documentation} with elements \code{text}

@@ -23,6 +23,12 @@
 #' distort both the role detection and the statistics themselves.
 #'
 #' @param x An `sd_data` object.
+#' @param enrich Logical. If `TRUE` (the default), the text report also gives
+#'   percentages (of valid responses) for every category and the value
+#'   labels the data carry, for the codes that occur. This lets a language
+#'   model copy these figures instead of computing percentages or guessing
+#'   labels itself. `FALSE` gives the earlier, plainer report (counts and
+#'   codes only); the computed statistics are the same either way.
 #' @return An object of class `sd_summary`. Use `format()` or `print()` to
 #'   turn it into a text report (also used as the input for
 #'   `sd_build_prompt()`).
@@ -36,7 +42,7 @@
 #' kooste <- sd_summarise(aineisto)
 #' print(kooste)
 #' }
-sd_summarise <- function(x) {
+sd_summarise <- function(x, enrich = TRUE) {
   if (!is_sd_data(x)) {
     stop("`x` ei ole sd_data-olio (ks. sd_read()).", call. = FALSE)
   }
@@ -71,7 +77,8 @@ sd_summarise <- function(x) {
   names(muuttujat) <- names(x$data)
 
   structure(
-    list(variables = muuttujat, paradata = x$meta$paradata),
+    list(variables = muuttujat, paradata = x$meta$paradata,
+         enriched = isTRUE(enrich)),
     class = "sd_summary"
   )
 }
@@ -99,7 +106,7 @@ sd_summarise_var_ <- function(col, name, role, label = NULL, value_labels = NULL
   utils::modifyList(
     list(
       name = name, role = role, label = label,
-      n = n, n_missing = n_missing
+      n = n, n_missing = n_missing, n_valid = length(valid)
     ),
     extra
   )
@@ -123,6 +130,7 @@ sd_summarise_likert_ <- function(valid, value_labels = NULL) {
     sd           = stats::sd(valid),
     median       = stats::median(valid),
     distribution = table(valid),
+    percentages  = round(prop.table(table(valid)) * 100, 1),
     value_labels = value_labels
   )
 }
@@ -159,15 +167,28 @@ sd_summarise_text_ <- function(valid) {
 
 #' @export
 format.sd_summary <- function(x, ...) {
+  rikas <- isTRUE(x$enriched)
   osat <- vapply(
     x$variables,
     sd_format_variable_,
-    character(1)
+    character(1),
+    rikas = rikas
   )
+
+  huomio <- if (rikas) {
+    paste0(
+      "Osuudet on laskettu voimassa olevista vastauksista. Arvoselitteet on ",
+      "annettu vain niille koodeille, joille aineistossa on selite; ",
+      "älä keksi selitteitä muille koodeille.\n\n"
+    )
+  } else {
+    ""
+  }
 
   paste0(
     "=== AINEISTON TIIVISTELMÄ ===\n\n",
     "Muuttujia yhteensä: ", length(x$variables), "\n\n",
+    huomio,
     paste(osat, collapse = "\n\n")
   )
 }
@@ -178,7 +199,7 @@ print.sd_summary <- function(x, ...) {
   invisible(x)
 }
 
-sd_format_variable_ <- function(v) {
+sd_format_variable_ <- function(v, rikas = FALSE) {
   otsikko <- if (!is.null(v$label) && nzchar(v$label)) {
     paste0(v$name, " (", v$label, ")")
   } else {
@@ -188,9 +209,9 @@ sd_format_variable_ <- function(v) {
   runko <- switch(v$role,
     id         = "Tunnistemuuttuja, ei tilastoja.",
     weight     = sd_format_continuous_(v, "Painomuuttuja."),
-    likert     = sd_format_likert_(v),
+    likert     = sd_format_likert_(v, rikas),
     continuous = sd_format_continuous_(v, "Jatkuva muuttuja."),
-    nominal    = sd_format_categorical_(v),
+    nominal    = sd_format_categorical_(v, rikas),
     date       = sprintf("Päivämäärämuuttuja. Vaihteluväli: %s – %s", v$min, v$max),
     text       = sprintf(
       "Avoin tekstimuuttuja. Uniikkeja vastauksia: %d, keskipituus: %.0f merkkiä.",
@@ -212,24 +233,67 @@ sd_format_continuous_ <- function(v, otsikko) {
   )
 }
 
-sd_format_likert_ <- function(v) {
+# Hakee koodeja vastaavat arvoselitteet. `value_labels` on haven-tyylinen
+# nimetty vektori (arvot = koodit, nimet = selitteet). Palauttaa
+# merkkijonovektorin, jossa NA tarkoittaa "tälle koodille ei ole selitettä".
+sd_code_labels_ <- function(koodit, value_labels) {
+  if (is.null(value_labels) || length(value_labels) == 0 ||
+      is.null(names(value_labels))) {
+    return(rep(NA_character_, length(koodit)))
+  }
+  idx <- match(as.character(koodit), as.character(unname(value_labels)))
+  names(value_labels)[idx]
+}
+
+# Jakauman rivit muodossa "koodi = selite: n (osuus %)" (selite vain jos on).
+sd_format_distribution_ <- function(jakauma, osuudet, value_labels) {
+  koodit <- names(jakauma)
+  selitteet <- sd_code_labels_(koodit, value_labels)
+  nimi <- ifelse(is.na(selitteet), koodit, paste0(koodit, " = ", selitteet))
+  paste0(nimi, ": ", as.integer(jakauma), " (", osuudet, " %)",
+         collapse = "; ")
+}
+
+sd_format_likert_ <- function(v, rikas = FALSE) {
   jakauma <- v$distribution
-  jakauma_teksti <- paste(names(jakauma), jakauma, sep = " = ", collapse = ", ")
+  if (!isTRUE(rikas)) {
+    jakauma_teksti <- paste(names(jakauma), jakauma, sep = " = ", collapse = ", ")
+    return(sprintf(
+      "Likert-tyyppinen muuttuja. Jakauma: %s. Keskiarvo: %.2f, keskihajonta: %.2f, mediaani: %.2f",
+      jakauma_teksti, v$mean, v$sd, v$median
+    ))
+  }
+  koodit <- suppressWarnings(as.numeric(names(jakauma)))
+  vaihteluvali <- if (all(!is.na(koodit))) {
+    sprintf("Havaitut koodit: %s–%s (%d luokkaa). ",
+            format(min(koodit)), format(max(koodit)), length(koodit))
+  } else {
+    ""
+  }
   sprintf(
-    "Likert-tyyppinen muuttuja. Jakauma: %s. Keskiarvo: %.2f, keskihajonta: %.2f, mediaani: %.2f",
-    jakauma_teksti, v$mean, v$sd, v$median
+    "Likert-tyyppinen muuttuja. Voimassa olevia vastauksia: %d. %sJakauma (koodi: lukumäärä, osuus): %s. Keskiarvo: %.2f, keskihajonta: %.2f, mediaani: %.2f",
+    v$n_valid, vaihteluvali,
+    sd_format_distribution_(jakauma, v$percentages, v$value_labels),
+    v$mean, v$sd, v$median
   )
 }
 
-sd_format_categorical_ <- function(v) {
+sd_format_categorical_ <- function(v, rikas = FALSE) {
   jakauma <- v$distribution
   osuudet <- v$percentages
-  jakauma_teksti <- paste0(
-    names(jakauma), " (", jakauma, ", ", osuudet, "%)",
-    collapse = "; "
-  )
+  if (!isTRUE(rikas)) {
+    jakauma_teksti <- paste0(
+      names(jakauma), " (", jakauma, ", ", osuudet, "%)",
+      collapse = "; "
+    )
+    return(sprintf(
+      "Kategorinen muuttuja (%d luokkaa). Jakauma: %s",
+      v$n_categories, jakauma_teksti
+    ))
+  }
   sprintf(
-    "Kategorinen muuttuja (%d luokkaa). Jakauma: %s",
-    v$n_categories, jakauma_teksti
+    "Kategorinen muuttuja (%d luokkaa). Voimassa olevia vastauksia: %d. Jakauma (koodi: lukumäärä, osuus): %s",
+    v$n_categories, v$n_valid,
+    sd_format_distribution_(jakauma, osuudet, v$value_labels)
   )
 }

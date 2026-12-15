@@ -368,6 +368,9 @@ sd_roxygen_var_line_ <- function(x, nm, language = "fi") {
 #'   this parameter was added.
 #' @param top_k Number of chunks retrieved per variable when `store` is
 #'   given. Passed on to `sd_retrieve_context()`.
+#' @param retrieval_args Optional named list of further arguments for
+#'   `sd_retrieve_context()` (e.g. `list(own_entry = TRUE)`), used only
+#'   when `store` is given. `list()` (the default) keeps the defaults.
 #'
 #' @section Requirements:
 #' Same as `sd_document()` — a running Ollama installation with `model`
@@ -402,7 +405,8 @@ sd_generate_roxygen <- function(x,
                                  timeout_s = 1200,
                                  language = "fi",
                                  store = NULL,
-                                 top_k = 2) {
+                                 top_k = 2,
+                                 retrieval_args = list()) {
   if (!is_sd_data(x)) {
     stop("`x` ei ole sd_data-olio (ks. sd_read()).", call. = FALSE)
   }
@@ -418,7 +422,10 @@ sd_generate_roxygen <- function(x,
 
   kehote <- sd_build_roxygen_prompt(
     x, object_name, instructions, language,
-    context = sd_retrieve_context(x, store, top_k = top_k)
+    context = do.call(
+      sd_retrieve_context,
+      c(list(x, store, top_k = top_k), retrieval_args)
+    )
   )
 
   system_prompt <- if (identical(language, "en")) {

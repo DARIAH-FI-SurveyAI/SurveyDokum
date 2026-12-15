@@ -15,12 +15,21 @@
 #'   \item{id}{Variable name matches `id`/`tunnus` (whole word or suffix,
 #'     e.g. `vastaaja_id`), OR every non-missing value is unique and there
 #'     are more than 10 respondents.}
-#'   \item{weight}{Variable name matches `paino`/`weight`/`wt` and the
-#'     variable is numeric.}
+#'   \item{weight}{Variable name matches `paino`/`weight`/`wt` (whole word
+#'     or suffix) or ends in `paino`/`weight`/`wght` (e.g. `anweight`,
+#'     `pspwght`), and the variable is numeric.}
+#'   \item{nominal (binary)}{Numeric with exactly two distinct whole-number
+#'     values (e.g. a yes/no or 1/2 coded variable).}
 #'   \item{likert}{Numeric, whole-number values, 2–11 distinct values, and
 #'     a value range of 10 or less. This is a common shape for
 #'     Likert/ordinal scales, but it also matches other small-range counts
-#'     (e.g. number of children) — check the result.}
+#'     (e.g. number of children) — check the result. A scale is also
+#'     recognised when at most two stray codes (e.g. a leftover `55` or
+#'     `99` that has not been set to missing) lie outside an otherwise
+#'     11-point range that holds at least 95 % of the values.}
+#'   \item{nominal (labelled codes)}{Numeric, whole-number values with 12
+#'     or more distinct values, of which at least 80 % have a value label
+#'     (e.g. party or denomination codes).}
 #'   \item{continuous}{Any other numeric variable.}
 #'   \item{text}{Character/factor where more than half the values are
 #'     unique, or the average value length is over 30 characters — a
@@ -35,6 +44,12 @@
 #' sentinel code widens a variable's apparent value range — a 1–5 Likert
 #' item with a handful of `99`s looks like it ranges from 1 to 99, and
 #' gets classified as `"continuous"` instead of `"likert"`.
+#'
+#' @section Known limits:
+#' A fully labelled variable with three or more categories (e.g. "yes",
+#' "no", "not eligible") cannot be told apart from a short ordinal scale
+#' by its labels, and a count with a small range (e.g. household size)
+#' looks like a Likert item. Correct such cases with `sd_set_role()`.
 #'
 #' @param x An `sd_data` object.
 #' @return The same `sd_data` object, with `meta$roles` filled in.
@@ -54,7 +69,7 @@ sd_detect_roles <- function(x) {
   data <- x$data
   roles <- vapply(
     names(data),
-    function(nm) sd_detect_role_(data[[nm]], nm),
+    function(nm) sd_detect_role_(data[[nm]], nm, x$meta$value_labels[[nm]]),
     character(1)
   )
   names(roles) <- names(data)
@@ -77,7 +92,12 @@ sd_detect_roles <- function(x) {
 }
 
 # Yhden muuttujan roolin päättely.
-sd_detect_role_ <- function(col, name) {
+sd_detect_role_ <- function(col, name, value_labels = NULL) {
+  # haven_labelled-sarakkeille ei voi laskea (vctrs-aritmetiikka kaatuu), joten
+  # roolia paatellaan pelkista arvoista; selitteet tulevat value_labels-argumentista.
+  if (inherits(col, "haven_labelled")) {
+    attributes(col) <- NULL
+  }
   valid <- col[!is.na(col)]
   n_unique <- length(unique(valid))
   n_valid <- length(valid)
@@ -99,7 +119,7 @@ sd_detect_role_ <- function(col, name) {
     return("id")
   }
 
-  weight_pattern <- "(^|_)(paino|weight|wt)$"
+  weight_pattern <- "(^|_)(paino|weight|wt)$|(paino|weight|wght)$"
   if (grepl(weight_pattern, name, ignore.case = TRUE) && is.numeric(col)) {
     return("weight")
   }
@@ -114,8 +134,20 @@ sd_detect_role_ <- function(col, name) {
     }
     kokonaisluku <- all(valid == round(valid))
     vaihteluvali <- max(valid) - min(valid)
+    # Kaksiarvoinen muuttuja (kylla/ei, 1/2) on luokitteleva, ei Likert.
+    if (kokonaisluku && n_unique == 2) {
+      return("nominal")
+    }
     if (kokonaisluku && n_unique >= 2 && n_unique <= 11 && vaihteluvali <= 10) {
       return("likert")
+    }
+    if (kokonaisluku && sd_likert_with_stray_codes_(valid)) {
+      return("likert")
+    }
+    # Monta koodia, joista useimmilla on arvoselite (esim. puolue- tai
+    # uskontokoodit): luokitteleva, vaikka koodit ovat numeroita.
+    if (kokonaisluku && n_unique >= 12 && sd_mostly_labelled_(valid, value_labels)) {
+      return("nominal")
     }
     return("continuous")
   }
@@ -134,6 +166,30 @@ sd_detect_role_ <- function(col, name) {
   }
 
   "unknown"
+}
+
+# TRUE, jos lahes kaikki arvot (>= 95 %) mahtuvat 11 pisteen asteikolle ja
+# sen ulkopuolella on vain 1-2 yksittaista koodia (esim. 55 tai 99, jota ei ole
+# asetettu puuttuvaksi). Kokonaisluvut oletetaan tarkistetuiksi kutsujassa.
+sd_likert_with_stray_codes_ <- function(valid) {
+  koodit <- sort(unique(valid))
+  if (length(koodit) < 4 || length(koodit) > 13) {
+    return(FALSE)
+  }
+  osuudet <- vapply(koodit, function(s) mean(valid >= s & valid <= s + 10), numeric(1))
+  i <- which.max(osuudet)
+  ikkuna <- koodit[koodit >= koodit[i] & koodit <= koodit[i] + 10]
+  ulkona <- setdiff(koodit, ikkuna)
+  osuudet[i] >= 0.95 && length(ikkuna) >= 3 && length(ulkona) >= 1 && length(ulkona) <= 2
+}
+
+# TRUE, jos vahintaan 80 % havaituista koodeista on arvoselite.
+sd_mostly_labelled_ <- function(valid, value_labels) {
+  if (is.null(value_labels) || length(value_labels) == 0) {
+    return(FALSE)
+  }
+  koodit <- unique(valid)
+  mean(as.character(koodit) %in% as.character(unname(value_labels))) >= 0.8
 }
 
 #' Manually set the role of one variable

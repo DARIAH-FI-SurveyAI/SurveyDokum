@@ -29,12 +29,21 @@ The heuristic, checked in this order for each variable:
 \item{id}{Variable name matches \code{id}/\code{tunnus} (whole word or suffix,
 e.g. \code{vastaaja_id}), OR every non-missing value is unique and there
 are more than 10 respondents.}
-\item{weight}{Variable name matches \code{paino}/\code{weight}/\code{wt} and the
-variable is numeric.}
+\item{weight}{Variable name matches \code{paino}/\code{weight}/\code{wt} (whole word
+or suffix) or ends in \code{paino}/\code{weight}/\code{wght} (e.g. \code{anweight},
+\code{pspwght}), and the variable is numeric.}
+\item{nominal (binary)}{Numeric with exactly two distinct whole-number
+values (e.g. a yes/no or 1/2 coded variable).}
 \item{likert}{Numeric, whole-number values, 2–11 distinct values, and
 a value range of 10 or less. This is a common shape for
 Likert/ordinal scales, but it also matches other small-range counts
-(e.g. number of children) — check the result.}
+(e.g. number of children) — check the result. A scale is also
+recognised when at most two stray codes (e.g. a leftover \code{55} or
+\code{99} that has not been set to missing) lie outside an otherwise
+11-point range that holds at least 95 \% of the values.}
+\item{nominal (labelled codes)}{Numeric, whole-number values with 12
+or more distinct values, of which at least 80 \% have a value label
+(e.g. party or denomination codes).}
 \item{continuous}{Any other numeric variable.}
 \item{text}{Character/factor where more than half the values are
 unique, or the average value length is over 30 characters — a
@@ -50,6 +59,14 @@ uses sentinel missing-value codes (e.g. \code{99}, \code{-9}). Otherwise a
 sentinel code widens a variable's apparent value range — a 1–5 Likert
 item with a handful of \code{99}s looks like it ranges from 1 to 99, and
 gets classified as \code{"continuous"} instead of \code{"likert"}.
+}
+
+\section{Known limits}{
+
+A fully labelled variable with three or more categories (e.g. "yes",
+"no", "not eligible") cannot be told apart from a short ordinal scale
+by its labels, and a count with a small range (e.g. household size)
+looks like a Likert item. Correct such cases with \code{sd_set_role()}.
 }
 
 \examples{

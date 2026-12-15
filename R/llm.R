@@ -172,6 +172,14 @@ sd_check_language_ <- function(language) {
 #'   this parameter was added.
 #' @param top_k Number of chunks retrieved per variable when `store` is
 #'   given. Passed on to `sd_retrieve_context()`.
+#' @param retrieval_args Optional named list of further arguments for
+#'   `sd_retrieve_context()` (e.g. `list(own_entry = TRUE)`), used only
+#'   when `store` is given. `list()` (the default) keeps the defaults.
+#' @param params Optional model parameters, created with
+#'   `ellmer::params()`, e.g. `ellmer::params(temperature = 0.3, seed = 1)`.
+#'   Use them to make runs more repeatable or to pass provider-specific
+#'   options. `NULL` (the default) leaves the model's own defaults in
+#'   place -- behaves exactly as before this parameter was added.
 #'
 #' @section Requirements:
 #' `sd_document()` needs a running Ollama installation with the chosen
@@ -211,7 +219,9 @@ sd_document <- function(x,
                          save_to = NULL,
                          language = "fi",
                          store = NULL,
-                         top_k = 2) {
+                         top_k = 2,
+                         retrieval_args = list(),
+                         params = NULL) {
   sd_check_language_(language)
 
   if (is_sd_data(x)) {
@@ -252,7 +262,10 @@ sd_document <- function(x,
 
   kehote <- sd_build_prompt(
     summary, instructions, language,
-    context = sd_retrieve_context(summary, store, top_k = top_k)
+    context = do.call(
+      sd_retrieve_context,
+      c(list(summary, store, top_k = top_k), retrieval_args)
+    )
   )
 
   tulos <- sd_ollama_chat_(
@@ -260,7 +273,8 @@ sd_document <- function(x,
     model         = model,
     backend       = backend,
     system_prompt = system_prompt,
-    timeout_s     = timeout_s
+    timeout_s     = timeout_s,
+    params        = params
   )
 
   teksti <- tulos$text
@@ -352,7 +366,8 @@ sd_check_ollama <- function(model = "gemma3:12b", host = "http://localhost:11434
 # virhetilanteiden selkeät suomenkieliset vinkit. Ei viety-luokkaa —
 # tämä on paketin sisäinen apufunktio, ei julkinen rajapinta.
 sd_ollama_chat_ <- function(prompt, model, backend = "ollama",
-                             system_prompt = NULL, timeout_s = 1200) {
+                             system_prompt = NULL, timeout_s = 1200,
+                             params = NULL) {
   backend <- match.arg(backend, c("ollama"))
 
   if (!requireNamespace("ellmer", quietly = TRUE)) {
@@ -374,7 +389,13 @@ sd_ollama_chat_ <- function(prompt, model, backend = "ollama",
   )
 
   chat <- tryCatch(
-    ellmer::chat_ollama(model = model, system = system_prompt),
+    if (is.null(params)) {
+      ellmer::chat_ollama(model = model, system = system_prompt)
+    } else {
+      ellmer::chat_ollama(
+        model = model, system = system_prompt, params = params
+      )
+    },
     error = function(e) {
       stop(
         conditionMessage(e),

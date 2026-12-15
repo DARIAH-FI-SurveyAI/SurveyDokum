@@ -97,3 +97,57 @@ test_that("sd_set_missing() antaa virheen nimeämättömälle koodilistalle", {
   x <- new_sd_data(data.frame(a = 1:3))
   expect_error(sd_set_missing(x, codes = list(99)), "nimi")
 })
+
+# --- Parannettu roolitunnistus (ESS-tyyppiset tapaukset) ---------------------
+
+test_that("painomuuttujat tunnistetaan myos ilman alaviivaa nimessa (anweight, pspwght)", {
+  set.seed(1)
+  df <- data.frame(
+    anweight = runif(20, 0.2, 1.2),
+    pspwght  = runif(20, 0.5, 4),
+    dweight  = runif(20, 0.5, 2)
+  )
+  x <- suppressMessages(sd_detect_roles(new_sd_data(df)))
+  expect_equal(unname(x$meta$roles[c("anweight", "pspwght", "dweight")]), rep("weight", 3))
+})
+
+test_that("kaksiarvoinen numeerinen muuttuja on nominal, ei likert", {
+  df <- data.frame(gndr = rep(1:2, 10), kylla_ei = rep(c(1, 2, 2, 1), 5))
+  x <- suppressMessages(sd_detect_roles(new_sd_data(df)))
+  expect_equal(unname(x$meta$roles[c("gndr", "kylla_ei")]), c("nominal", "nominal"))
+})
+
+test_that("asteikko tunnistetaan likertiksi, vaikka sen ulkopuolella on yksittainen koodi", {
+  koodit <- c(rep(1:5, 40), 55, 55)
+  x <- suppressMessages(sd_detect_roles(new_sd_data(data.frame(ccnthum = koodit))))
+  expect_equal(unname(x$meta$roles["ccnthum"]), "likert")
+})
+
+test_that("jatkuva muuttuja jolla on harva ylisuuri arvo pysyy jatkuvana", {
+  set.seed(2)
+  x <- suppressMessages(sd_detect_roles(new_sd_data(data.frame(
+    minuutit = c(round(runif(200, 0, 300)), 780)
+  ))))
+  expect_equal(unname(x$meta$roles["minuutit"]), "continuous")
+})
+
+test_that("monen koodin muuttuja, jonka koodeilla on arvoselitteet, on nominal", {
+  skip_if_not_installed("haven")
+  set.seed(3)
+  koodit <- sample(1:14, 300, replace = TRUE)
+  sel <- stats::setNames(1:14, paste("Luokka", 1:14))
+  col <- haven::labelled(koodit, labels = sel)
+  x <- suppressMessages(sd_detect_roles(new_sd_data(data.frame(rlgdna = col))))
+  expect_equal(unname(x$meta$roles["rlgdna"]), "nominal")
+
+  # Ilman selitteita sama muuttuja on jatkuva.
+  y <- suppressMessages(sd_detect_roles(new_sd_data(data.frame(rlgdna = koodit))))
+  expect_equal(unname(y$meta$roles["rlgdna"]), "continuous")
+})
+
+test_that("sd_detect_roles() toimii haven_labelled-sarakkeille ilman erillista zap_labels()-kutsua", {
+  skip_if_not_installed("haven")
+  col <- haven::labelled(rep(1:5, 10), labels = c(Eri = 1L, Samaa = 5L))
+  x <- suppressMessages(sd_detect_roles(new_sd_data(data.frame(a = col))))
+  expect_equal(unname(x$meta$roles["a"]), "likert")
+})

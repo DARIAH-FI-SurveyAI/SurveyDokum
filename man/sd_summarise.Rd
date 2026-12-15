@@ -4,10 +4,17 @@
 \alias{sd_summarise}
 \title{Summarise a survey dataset, variable by variable}
 \usage{
-sd_summarise(x)
+sd_summarise(x, enrich = TRUE)
 }
 \arguments{
 \item{x}{An \code{sd_data} object.}
+
+\item{enrich}{Logical. If \code{TRUE} (the default), the text report also gives
+percentages (of valid responses) for every category and the value
+labels the data carry, for the codes that occur. This lets a language
+model copy these figures instead of computing percentages or guessing
+labels itself. \code{FALSE} gives the earlier, plainer report (counts and
+codes only); the computed statistics are the same either way.}
 }
 \value{
 An object of class \code{sd_summary}. Use \code{format()} or \code{print()} to
