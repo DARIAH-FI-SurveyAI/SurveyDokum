@@ -1,8 +1,11 @@
 Package: SurveyDokum
 Title: Automated Documentation for Survey Datasets
-Version: 0.0.0.9000
-Authors@R: 
-    person("Maria", "Valaste", , "maria.valaste@helsinki.fi", role = c("aut", "cre"))
+Version: 0.1.0
+Authors@R: c(
+    person("Maria", "Valaste", , "maria.valaste@helsinki.fi", role = c("aut", "cre")),
+    person("Johanna", "Laiho-Kauranne", role = "ctb"),
+    person("DARIAH-FI", role = c("cph", "fnd"))
+  )
 Description: Automates the documentation of survey datasets through a
     two-stage pipeline: R computes descriptive statistics and detects
     variable roles natively, then a local large language model (via

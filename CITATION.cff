@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SurveyDokum: Automated Documentation for Survey Datasets"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Valaste
+    given-names: Maria
+    email: maria.valaste@helsinki.fi
+    affiliation: "Centre for Social Data Science, University of Helsinki"
+repository-code: "https://github.com/DARIAH-FI-SurveyAI/SurveyDokum"
+url: "https://dariah-fi-surveyai.github.io/SurveyDokum/"
+license: MIT
+abstract: >-
+  An R package that automates the documentation of survey datasets: R computes
+  descriptive statistics and detects variable roles, and a local language model
+  (via Ollama) turns the verified summary into prose. It also exports DDI
+  Codebook and supports retrieval-augmented generation from the survey's own
+  documentation.
+keywords:
+  - survey data
+  - metadata
+  - documentation
+  - large language models
+  - DDI
