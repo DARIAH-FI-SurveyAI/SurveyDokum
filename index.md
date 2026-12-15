@@ -179,3 +179,10 @@ Every function has its own help page, for example
 [`?sd_detect_roles`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_detect_roles.md)
 and
 [`?sd_document`](https://dariah-fi-surveyai.github.io/SurveyDokum/reference/sd_document.md).
+
+## Citation
+
+If you use SurveyDokum, please cite the archived release:
+
+Valaste, M. (2026). *SurveyDokum* (Version 0.1.0) \[Computer software\].
+Zenodo. <https://doi.org/10.5281/zenodo.25246814>
